@@ -60,6 +60,12 @@
 - Verify address, pin, business name, contact and Google Business Profile ownership before publishing NAP data or LocalBusiness schema.
 - Never infer distances, route times or nearby claims. Publish destination guides only after checking facts.
 
+
+## Shared header and typography standards
+- The shared desktop header must render only the desktop navigation; the mobile navigation stays hidden until the menu control is activated at supported breakpoints. Never allow both navigation systems to appear simultaneously.
+- Keep the brand lockup, desktop navigation and enquiry CTA aligned on one row where viewport space permits. At tablet/mobile widths, collapse cleanly to the menu control without clipping, duplicate links or horizontal overflow.
+- Use the approved Google Fonts pairing consistently across all public pages: Poppins for display/headings and navigation, Roboto for body copy and form controls. Keep font weights and line heights readable and consistent.
+
 ## Enquiry, booking-style forms and WhatsApp routing
 - Use custom, website-native forms; do not use embedded Google Forms as the guest-facing enquiry experience.
 - The form UI and sequence should feel like a clean, professional hotel reservation flow: clear sections, logical field order, readable labels, helpful validation, responsive spacing and a clear review/continue action. Keep the experience uncluttered and consistent across the parent and property pages.
