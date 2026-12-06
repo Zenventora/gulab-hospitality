@@ -1,0 +1,1071 @@
+{
+  "generatedAt": "2026-12-06",
+  "repository": "Zenventora/gulab-hospitality",
+  "branch": "feat/gulab-premium-hospitality-rebuild",
+  "sourceTreeSha": "d625209c66aebe1ddc58b903fe0237abed8062c1",
+  "totalImageFiles": 172,
+  "notes": [
+    "Inventory is based on the Git repository tree, not a separate Google Drive ZIP.",
+    "Binary assets require visual inspection before final page assignment and alt-text approval.",
+    "Duplicate content can be detected by identical Git blob SHA; retain originals until visual review."
+  ],
+  "groups": {
+    "gulab": {
+      "count": 2,
+      "files": [
+        {
+          "path": "images/Gulab Hospitality/Gulab Hospitality/Logo/Gulab New Logo.png",
+          "bytes": 1158036,
+          "sha": "d92f76c108d6a98c05bcedc5d08e7ee17d11dce9",
+          "extension": "png"
+        },
+        {
+          "path": "images/Gulab Hospitality/Gulab Hospitality/Logo/Gulab Original Logo from Client.jpg",
+          "bytes": 83383,
+          "sha": "6161e54922bfd3b3ca3e8f6aba58d683617f6759",
+          "extension": "jpg"
+        }
+      ]
+    },
+    "cloudskape": {
+      "count": 85,
+      "files": [
+        {
+          "path": "images/cloudskype/CHEFS STORY RESTAURANT-20261205T053226Z-1-001/CHEFS STORY RESTAURANT/1.avif",
+          "bytes": 150222,
+          "sha": "1122ba9347cd21a25369a7ae2cb327333994bb60",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/CHEFS STORY RESTAURANT-20261205T053226Z-1-001/CHEFS STORY RESTAURANT/2.avif",
+          "bytes": 195170,
+          "sha": "5c53a5fe8babe54cddff864e395f6daee9b708fa",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/CHEFS STORY RESTAURANT-20261205T053226Z-1-001/CHEFS STORY RESTAURANT/3.avif",
+          "bytes": 178993,
+          "sha": "b04febddc1dd14e2d1a8ae606b3af026b482b52d",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/CHEFS STORY RESTAURANT-20261205T053226Z-1-001/CHEFS STORY RESTAURANT/4.avif",
+          "bytes": 163864,
+          "sha": "83535696e2edf9cdef3a309fe044227a4f39ffe0",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/CHEFS STORY RESTAURANT-20261205T053226Z-1-001/CHEFS STORY RESTAURANT/5.avif",
+          "bytes": 454609,
+          "sha": "208d141cd805cc01650fe97121d4f29b536cc7fb",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/CHEFS STORY RESTAURANT-20261205T053226Z-1-001/CHEFS STORY RESTAURANT/6.avif",
+          "bytes": 163864,
+          "sha": "83535696e2edf9cdef3a309fe044227a4f39ffe0",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/FACADE-20261205T053429Z-1-001/FACADE/1.avif",
+          "bytes": 40997,
+          "sha": "a265229487afd3eb0e076a4d61d232699deb13ff",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/FACADE-20261205T053429Z-1-001/FACADE/2.avif",
+          "bytes": 259457,
+          "sha": "f50647a7b511bf70fcd17058125a661b614e6688",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/FACADE-20261205T053429Z-1-001/FACADE/3.avif",
+          "bytes": 248314,
+          "sha": "13f2f2d303898545585d1baaa57570f772226be9",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/FACADE-20261205T053429Z-1-001/FACADE/4.avif",
+          "bytes": 331661,
+          "sha": "372345102b306b21a6a061971b8e1147d4b123be",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/FACADE-20261205T053429Z-1-001/FACADE/5.avif",
+          "bytes": 477410,
+          "sha": "2a7d0badee4ce64f37f24a7e44231837787a4b25",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/FACADE-20261205T053429Z-1-001/FACADE/6.avif",
+          "bytes": 216167,
+          "sha": "6878065d0bb15039a8fcc6f5b60c0e185fa1c361",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/FACADE-20261205T053429Z-1-001/FACADE/7.avif",
+          "bytes": 191657,
+          "sha": "7d678966b09f01336796028d19669c26e0f90251",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/FACADE-20261205T053429Z-1-001/FACADE/8.avif",
+          "bytes": 171673,
+          "sha": "7f0b27d3ccb3e94246f222c6c20e08e9c9c0d81b",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/GAME AREA-20261205T053508Z-1-001/GAME AREA/P3.jpg",
+          "bytes": 336311,
+          "sha": "e4282c1e911a910e3bfe887a0e0c0be5e17c2130",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/cloudskype/GAME AREA-20261205T053508Z-1-001/GAME AREA/PICKLE BALL COURT 1.avif",
+          "bytes": 267673,
+          "sha": "8db2a43ad0b179d9a0b4b036bc735f28228a3ce6",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/GAME AREA-20261205T053508Z-1-001/GAME AREA/PICKLE BALL COURT 2.avif",
+          "bytes": 247806,
+          "sha": "5710fbfd8f6dcdb47f07487bd265c9b25eb42669",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/GARDEN VIEW ROOM-20261205T054010Z-1-001/GARDEN VIEW ROOM/1.avif",
+          "bytes": 101799,
+          "sha": "807cf1c7c87326e8a32f437bb31767735fad12c0",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/GARDEN VIEW ROOM-20261205T054010Z-1-001/GARDEN VIEW ROOM/10.avif",
+          "bytes": 118151,
+          "sha": "c27116038302cf781638f010aa1536e306a51788",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/GARDEN VIEW ROOM-20261205T054010Z-1-001/GARDEN VIEW ROOM/11.avif",
+          "bytes": 79744,
+          "sha": "0b9f66cd115175de9e5589f34688f7b656db0b54",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/GARDEN VIEW ROOM-20261205T054010Z-1-001/GARDEN VIEW ROOM/2.avif",
+          "bytes": 118600,
+          "sha": "fe6a736b7697c88ee558535bb29f4f1dca25cc8d",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/GARDEN VIEW ROOM-20261205T054010Z-1-001/GARDEN VIEW ROOM/3.avif",
+          "bytes": 120447,
+          "sha": "b53462da0dfaeed2a1b9dbc5d6532c7e8d880aa8",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/GARDEN VIEW ROOM-20261205T054010Z-1-001/GARDEN VIEW ROOM/4.avif",
+          "bytes": 136378,
+          "sha": "2cb976c2ff25ac0fec800b3ad15a75b6e0de628d",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/GARDEN VIEW ROOM-20261205T054010Z-1-001/GARDEN VIEW ROOM/5.avif",
+          "bytes": 232073,
+          "sha": "f65462da81754a88dd86347817a83e79599aa53c",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/GARDEN VIEW ROOM-20261205T054010Z-1-001/GARDEN VIEW ROOM/6.avif",
+          "bytes": 201892,
+          "sha": "07fb90fee808e5ab5c977779e5e3d5a5e12e0297",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/GARDEN VIEW ROOM-20261205T054010Z-1-001/GARDEN VIEW ROOM/7.avif",
+          "bytes": 219154,
+          "sha": "2b628a7a0f3f1b23cf70973d18b982f50205799e",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/GARDEN VIEW ROOM-20261205T054010Z-1-001/GARDEN VIEW ROOM/8.avif",
+          "bytes": 120680,
+          "sha": "7d3767e802e1cbaf3bd5f56a70a54fa7d4b25b88",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/GARDEN VIEW ROOM-20261205T054010Z-1-001/GARDEN VIEW ROOM/9.jpg",
+          "bytes": 36698,
+          "sha": "ac0d61ea77a49d9cc7945cf7691bc38cc575d633",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/cloudskype/IGLOO ROOM-20261205T054034Z-1-001/IGLOO ROOM/1.avif",
+          "bytes": 240561,
+          "sha": "533d5e972ca34ea103c499ba94f13eb097c0f509",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/IGLOO ROOM-20261205T054034Z-1-001/IGLOO ROOM/2.avif",
+          "bytes": 259457,
+          "sha": "f50647a7b511bf70fcd17058125a661b614e6688",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/IGLOO ROOM-20261205T054034Z-1-001/IGLOO ROOM/3.avif",
+          "bytes": 206013,
+          "sha": "98eb2f05e861d7f035568352a0f6dd102ee1766a",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/IGLOO ROOM-20261205T054034Z-1-001/IGLOO ROOM/4.avif",
+          "bytes": 80721,
+          "sha": "210e6963106455491a13e824e4a229b247b17782",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/IGLOO ROOM-20261205T054034Z-1-001/IGLOO ROOM/5.avif",
+          "bytes": 111207,
+          "sha": "3877f2b825644ca4f4397be5ab85092ba3763908",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/IGLOO ROOM-20261205T054034Z-1-001/IGLOO ROOM/6.avif",
+          "bytes": 106623,
+          "sha": "5c1da46b13ee89a7fb46159e2ca11600575c0c8b",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/IGLOO ROOM-20261205T054034Z-1-001/IGLOO ROOM/7.avif",
+          "bytes": 109757,
+          "sha": "b91c98ba155915fbc07533b1f8da8bede6e8c48d",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/IGLOO ROOM-20261205T054034Z-1-001/IGLOO ROOM/8.avif",
+          "bytes": 248314,
+          "sha": "13f2f2d303898545585d1baaa57570f772226be9",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/IGLOO ROOM-20261205T054034Z-1-001/IGLOO ROOM/9.avif",
+          "bytes": 81862,
+          "sha": "4685fec2da243281d789fe1fd61d76eaf48ee7db",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/INDOOR GAMES-20261205T054518Z-1-001/INDOOR GAMES/1.avif",
+          "bytes": 294215,
+          "sha": "8451927bebf69d50fe9c014844cfc7b99f2a2213",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/INDOOR GAMES-20261205T054518Z-1-001/INDOOR GAMES/2.avif",
+          "bytes": 124446,
+          "sha": "db1ae3784252b400f7b13573e20e49c5e6412c7b",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/INDOOR GAMES-20261205T054518Z-1-001/INDOOR GAMES/3.avif",
+          "bytes": 111391,
+          "sha": "ae6aed73be21cd040f4437fe8e7f9d0c3955ad07",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/INDOOR GAMES-20261205T054518Z-1-001/INDOOR GAMES/4.avif",
+          "bytes": 258345,
+          "sha": "c8097c757c1d05757c7674548fd419f48ac64980",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/INDOOR GAMES-20261205T054518Z-1-001/INDOOR GAMES/5.avif",
+          "bytes": 263903,
+          "sha": "ab8e802214308f4f3c59c23fef2c0a1cd300b37f",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/INDOOR GAMES-20261205T054518Z-1-001/INDOOR GAMES/6.avif",
+          "bytes": 263903,
+          "sha": "ab8e802214308f4f3c59c23fef2c0a1cd300b37f",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/INDOOR-20261205T054457Z-1-001/INDOOR/1.avif",
+          "bytes": 315620,
+          "sha": "c497dcaa5ce6c67c458d6dbdbbf21b2eae4390ad",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/INDOOR-20261205T054457Z-1-001/INDOOR/2.avif",
+          "bytes": 284934,
+          "sha": "5e749bd1b4b66f5d9fcfb56610ec361a44dd4e6b",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/INDOOR-20261205T054457Z-1-001/INDOOR/3.avif",
+          "bytes": 270812,
+          "sha": "87e988b23b435a36453f92476f5dcbc3d7a5ad03",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/MOUNTAIN VIEW SUITE ROOM-20261205T054533Z-1-001/MOUNTAIN VIEW SUITE ROOM/2.avif",
+          "bytes": 120680,
+          "sha": "7d3767e802e1cbaf3bd5f56a70a54fa7d4b25b88",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/MOUNTAIN VIEW SUITE ROOM-20261205T054533Z-1-001/MOUNTAIN VIEW SUITE ROOM/3.avif",
+          "bytes": 70577,
+          "sha": "48926f1449b25ba4cb2bdf28d5751339d0222f80",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/MOUNTAIN VIEW SUITE ROOM-20261205T054533Z-1-001/MOUNTAIN VIEW SUITE ROOM/4.avif",
+          "bytes": 72710,
+          "sha": "6fe9e9aa9ef6b0f0be50beb25246f7e1bbd1b20a",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/MOUNTAIN VIEW SUITE ROOM-20261205T054533Z-1-001/MOUNTAIN VIEW SUITE ROOM/5.avif",
+          "bytes": 116048,
+          "sha": "0de21dcd92d1b500aab1e302c27d375d7d91b172",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/MOUNTAIN VIEW SUITE ROOM-20261205T054533Z-1-001/MOUNTAIN VIEW SUITE ROOM/6.avif",
+          "bytes": 129433,
+          "sha": "c150e277339908c355c468346fd608f9ce81ac56",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/MOUNTAIN VIEW SUITE ROOM-20261205T054533Z-1-001/MOUNTAIN VIEW SUITE ROOM/7.avif",
+          "bytes": 109040,
+          "sha": "17eb94a6f392dd47b6875d295d89e6a08a619b54",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/MOUNTAIN VIEW SUITE ROOM-20261205T054533Z-1-001/MOUNTAIN VIEW SUITE ROOM/8.avif",
+          "bytes": 210010,
+          "sha": "ccfd555ecdd77715b98389fc967d70b73c224730",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/MOUNTAIN VIEW SUITE ROOM-20261205T054533Z-1-001/MOUNTAIN VIEW SUITE ROOM/9.avif",
+          "bytes": 225147,
+          "sha": "e3e6c2210c65d693c88adcb502aed0804d09274d",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/MOUNTAIN VIEW SUITE ROOM-20261205T054533Z-1-001/MOUNTAIN VIEW SUITE ROOM/SUITE ROOM WITH MOUTAIN VIEW.avif",
+          "bytes": 21317,
+          "sha": "06436a96ba13bc3643006190659c9ec62b2ecc98",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/MOUTAIN VIEW ROOM-20261205T054551Z-1-001/MOUTAIN VIEW ROOM/1.avif",
+          "bytes": 267155,
+          "sha": "e9b57bfdd7b89a54681e455c7a6019b1c3408f4a",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/MOUTAIN VIEW ROOM-20261205T054551Z-1-001/MOUTAIN VIEW ROOM/10.avif",
+          "bytes": 335210,
+          "sha": "93e0c4c0649f4a55779783a7a9f79c0a3b96eb3e",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/MOUTAIN VIEW ROOM-20261205T054551Z-1-001/MOUTAIN VIEW ROOM/2.avif",
+          "bytes": 335210,
+          "sha": "93e0c4c0649f4a55779783a7a9f79c0a3b96eb3e",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/MOUTAIN VIEW ROOM-20261205T054551Z-1-001/MOUTAIN VIEW ROOM/3.avif",
+          "bytes": 64059,
+          "sha": "469b5bcb1226f6485c3f79b951c4aa400fa4aa1f",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/MOUTAIN VIEW ROOM-20261205T054551Z-1-001/MOUTAIN VIEW ROOM/4.avif",
+          "bytes": 69991,
+          "sha": "fb51fe0a4e77148b6f3aa36d29f7f8aaa96bc4d4",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/MOUTAIN VIEW ROOM-20261205T054551Z-1-001/MOUTAIN VIEW ROOM/5.avif",
+          "bytes": 80701,
+          "sha": "e6c2cde77d3a74f633b902d355ff0a84b1d2674b",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/MOUTAIN VIEW ROOM-20261205T054551Z-1-001/MOUTAIN VIEW ROOM/6.avif",
+          "bytes": 154423,
+          "sha": "f640af3e3dda4b4de13b3a18fa4e0fce1950f8f3",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/MOUTAIN VIEW ROOM-20261205T054551Z-1-001/MOUTAIN VIEW ROOM/7.avif",
+          "bytes": 154570,
+          "sha": "f293bccea48cf4fde4b943246f6620a5b6bef454",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/MOUTAIN VIEW ROOM-20261205T054551Z-1-001/MOUTAIN VIEW ROOM/8.avif",
+          "bytes": 95845,
+          "sha": "b21ede7620f8cdaa4d69da2c7eb0c5be5b54b5df",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/MOUTAIN VIEW ROOM-20261205T054551Z-1-001/MOUTAIN VIEW ROOM/9.avif",
+          "bytes": 118151,
+          "sha": "c27116038302cf781638f010aa1536e306a51788",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/PET FRIENDLY ROOM-20261205T054603Z-1-001/PET FRIENDLY ROOM/1.avif",
+          "bytes": 88978,
+          "sha": "3ebefaeba825750c1c80149607a6b557409895d8",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/PET FRIENDLY ROOM-20261205T054603Z-1-001/PET FRIENDLY ROOM/2.avif",
+          "bytes": 79744,
+          "sha": "0b9f66cd115175de9e5589f34688f7b656db0b54",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/PET FRIENDLY ROOM-20261205T054603Z-1-001/PET FRIENDLY ROOM/3.avif",
+          "bytes": 76916,
+          "sha": "ca0625ef9cb5b374330f1c86a11f8be3c8270043",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/PET FRIENDLY ROOM-20261205T054603Z-1-001/PET FRIENDLY ROOM/4.avif",
+          "bytes": 130511,
+          "sha": "c9157dcbeb1fe9b3a3606bfed5fc60c3ca7c04c2",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/PET FRIENDLY ROOM-20261205T054603Z-1-001/PET FRIENDLY ROOM/5.avif",
+          "bytes": 96239,
+          "sha": "2b34f6bb00730afc3c73562f89d596311887f336",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/PET FRIENDLY ROOM-20261205T054603Z-1-001/PET FRIENDLY ROOM/6.avif",
+          "bytes": 83285,
+          "sha": "deb8f5abbfc3f9716765fba04874b385b2c94f45",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/PET FRIENDLY ROOM-20261205T054603Z-1-001/PET FRIENDLY ROOM/7.avif",
+          "bytes": 79744,
+          "sha": "0b9f66cd115175de9e5589f34688f7b656db0b54",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/PET FRIENDLY ROOM-20261205T054603Z-1-001/PET FRIENDLY ROOM/8.avif",
+          "bytes": 130511,
+          "sha": "c9157dcbeb1fe9b3a3606bfed5fc60c3ca7c04c2",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/SUITE WITH LAWN-20261205T054623Z-1-001/SUITE WITH LAWN/1.avif",
+          "bytes": 92929,
+          "sha": "582deb77bba8568c537abcbd3000e0cff0908888",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/SUITE WITH LAWN-20261205T054623Z-1-001/SUITE WITH LAWN/10.avif",
+          "bytes": 299054,
+          "sha": "44695d205c914863a1c10253e06250f0c939d3b4",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/SUITE WITH LAWN-20261205T054623Z-1-001/SUITE WITH LAWN/11.avif",
+          "bytes": 244605,
+          "sha": "a2da5b173284ee5b158d2a8a3d1aecccd21af52a",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/SUITE WITH LAWN-20261205T054623Z-1-001/SUITE WITH LAWN/12.avif",
+          "bytes": 267738,
+          "sha": "737dff8cf496de2c8ca5db97ab6a61a6e4881502",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/SUITE WITH LAWN-20261205T054623Z-1-001/SUITE WITH LAWN/2.avif",
+          "bytes": 175113,
+          "sha": "35f08ef0733848b6ba6d222ebc34e2557fbcf9b5",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/SUITE WITH LAWN-20261205T054623Z-1-001/SUITE WITH LAWN/3.avif",
+          "bytes": 72745,
+          "sha": "f254ed1fc991b9ef1a586689c84441fa68a4b9e5",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/SUITE WITH LAWN-20261205T054623Z-1-001/SUITE WITH LAWN/4.avif",
+          "bytes": 86120,
+          "sha": "0fa5fbfacbc619dee47fd8111766af04f4eb407e",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/SUITE WITH LAWN-20261205T054623Z-1-001/SUITE WITH LAWN/5.avif",
+          "bytes": 101046,
+          "sha": "15ebb5714f7a30344add375fc1934a69ea4265a7",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/SUITE WITH LAWN-20261205T054623Z-1-001/SUITE WITH LAWN/6.avif",
+          "bytes": 137568,
+          "sha": "d31f1ead590bd818b59e188d265669a0003e7c79",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/SUITE WITH LAWN-20261205T054623Z-1-001/SUITE WITH LAWN/7.avif",
+          "bytes": 193789,
+          "sha": "282a83b2d641070a66f02f750aa8142079ed413e",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/SUITE WITH LAWN-20261205T054623Z-1-001/SUITE WITH LAWN/8.avif",
+          "bytes": 165686,
+          "sha": "4d4dead8264d8afcebdaf3c98102cb82e246f08b",
+          "extension": "avif"
+        },
+        {
+          "path": "images/cloudskype/SUITE WITH LAWN-20261205T054623Z-1-001/SUITE WITH LAWN/9.avif",
+          "bytes": 195934,
+          "sha": "f076fa5741f91d5f545d20409cba64469684a82a",
+          "extension": "avif"
+        }
+      ]
+    },
+    "serenity": {
+      "count": 15,
+      "files": [
+        {
+          "path": "images/serenity suites/logo/serenity suites logo.jpeg",
+          "bytes": 12443,
+          "sha": "3f131a5ed4c1f206f362ba875c3f56bc0b0e613e",
+          "extension": "jpeg"
+        },
+        {
+          "path": "images/serenity suites/room/serenityimg1.jpeg",
+          "bytes": 149088,
+          "sha": "bc4479300e203782584369369c43d97334df0930",
+          "extension": "jpeg"
+        },
+        {
+          "path": "images/serenity suites/room/serenityimg10.jpeg",
+          "bytes": 135184,
+          "sha": "a8f62ea2a5e7629766cee441cdd6c50757cdc72a",
+          "extension": "jpeg"
+        },
+        {
+          "path": "images/serenity suites/room/serenityimg11.jpeg",
+          "bytes": 128780,
+          "sha": "482957f15969b4a3f5af64cf00ea39e72596fde8",
+          "extension": "jpeg"
+        },
+        {
+          "path": "images/serenity suites/room/serenityimg12.jpeg",
+          "bytes": 150418,
+          "sha": "ccfebc8eb184439d7fa02b8b706c8379f5e7a6ef",
+          "extension": "jpeg"
+        },
+        {
+          "path": "images/serenity suites/room/serenityimg13.jpeg",
+          "bytes": 315822,
+          "sha": "491eb08500f2bc664cd3f1b4d6f37db41ca4b081",
+          "extension": "jpeg"
+        },
+        {
+          "path": "images/serenity suites/room/serenityimg14.jpeg",
+          "bytes": 164294,
+          "sha": "37458495066b83d087d3c36dfb93a6dd831f9516",
+          "extension": "jpeg"
+        },
+        {
+          "path": "images/serenity suites/room/serenityimg15.jpeg",
+          "bytes": 153512,
+          "sha": "62b28c34e36cf572ee53f8820cd6a1d1159d9151",
+          "extension": "jpeg"
+        },
+        {
+          "path": "images/serenity suites/room/serenityimg2.jpeg",
+          "bytes": 106302,
+          "sha": "210b0b095dc7c026cc98a6895f908a9f700640df",
+          "extension": "jpeg"
+        },
+        {
+          "path": "images/serenity suites/room/serenityimg3.jpeg",
+          "bytes": 354898,
+          "sha": "e02409d21dbd82770bf94c013957809dd295fb06",
+          "extension": "jpeg"
+        },
+        {
+          "path": "images/serenity suites/room/serenityimg4.jpeg",
+          "bytes": 136844,
+          "sha": "3263a3d0f4c13df141a5aa555d36a7721d30b085",
+          "extension": "jpeg"
+        },
+        {
+          "path": "images/serenity suites/room/serenityimg5.jpeg",
+          "bytes": 315822,
+          "sha": "491eb08500f2bc664cd3f1b4d6f37db41ca4b081",
+          "extension": "jpeg"
+        },
+        {
+          "path": "images/serenity suites/room/serenityimg6.jpeg",
+          "bytes": 319584,
+          "sha": "931dc33fde2e00968728acd2e822cc834ea12406",
+          "extension": "jpeg"
+        },
+        {
+          "path": "images/serenity suites/room/serenityimg7.jpeg",
+          "bytes": 123816,
+          "sha": "509214cb396072476ae5612f2cf1db6b3a2e6f7d",
+          "extension": "jpeg"
+        },
+        {
+          "path": "images/serenity suites/room/serenityimg9.jpeg",
+          "bytes": 116194,
+          "sha": "57958b9183136e02b3d2abf45fcf83fad8136a23",
+          "extension": "jpeg"
+        }
+      ]
+    },
+    "desanthosh": {
+      "count": 65,
+      "files": [
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Logo/Cover Images/Facebook cover 851x315.jpg",
+          "bytes": 81271,
+          "sha": "df5cf7c00a86af8cf79eaf2db4f12c5dcefa3162",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Logo/Cover Images/Google Business cover 1024x576.jpg",
+          "bytes": 147250,
+          "sha": "6453669f5f4e2b5297aba526f449ae406535535d",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Logo/Cover Images/Instagram post 1080x1350.jpg",
+          "bytes": 311633,
+          "sha": "a319c131f6fcfc80e20a04aeef136d666a01068b",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Logo/Cover Images/LinkedIn company cover 1512x256.jpg",
+          "bytes": 92109,
+          "sha": "af277fb4933a67e934f531e071152abbec3f32b0",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Logo/Cover Images/Story WhatsApp Instagram Facebook 1080x1920.jpg",
+          "bytes": 416285,
+          "sha": "2b0a151483b714a74e458151e2e87306362e3d84",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Logo/Cover Images/WhatsApp Business cover 1600x900.jpg",
+          "bytes": 301925,
+          "sha": "18852af563622da2caaf3c95ecfdb7af52777b48",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Logo/Cover Images/X Twitter header 1500x500.jpg",
+          "bytes": 176649,
+          "sha": "78536830fb6eaf7fa94fafb67e99afe2611de452",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Logo/Cover Images/YouTube banner 2560x1440.jpg",
+          "bytes": 674469,
+          "sha": "90c72299916d7b6f93250eba2ee1195a3cdd92f1",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Logo/DeSanthosh Logo HQ.png",
+          "bytes": 2322581,
+          "sha": "aedd9b4694edd229d5a8325c62dba47c23aefa9f",
+          "extension": "png"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Logo/Profile Logos/Facebook logo 1080x1080.png",
+          "bytes": 216260,
+          "sha": "af5ccfa8124b8d709d91a894720de16c2e28032e",
+          "extension": "png"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Logo/Profile Logos/Google Business logo 720x720.png",
+          "bytes": 111682,
+          "sha": "0c9032ea0864b1ba88dca9d4d80a1bbe3b8c59ea",
+          "extension": "png"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Logo/Profile Logos/Icon only wings 1080x1080.png",
+          "bytes": 307050,
+          "sha": "e789f602daa27d88f0d1c894b512ad035b76dd88",
+          "extension": "png"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Logo/Profile Logos/Instagram logo 1080x1080.png",
+          "bytes": 216260,
+          "sha": "af5ccfa8124b8d709d91a894720de16c2e28032e",
+          "extension": "png"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Logo/Profile Logos/LinkedIn logo 400x400.png",
+          "bytes": 44498,
+          "sha": "04a5c9606ec5aaaa25c79cf90b30f894207662a1",
+          "extension": "png"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Logo/Profile Logos/Threads logo 1080x1080.png",
+          "bytes": 216260,
+          "sha": "af5ccfa8124b8d709d91a894720de16c2e28032e",
+          "extension": "png"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Logo/Profile Logos/WhatsApp logo 640x640.png",
+          "bytes": 93056,
+          "sha": "744ea1655367c9e1341572a42210d6d2dbe42db5",
+          "extension": "png"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Logo/Profile Logos/X Twitter logo 400x400.png",
+          "bytes": 44498,
+          "sha": "04a5c9606ec5aaaa25c79cf90b30f894207662a1",
+          "extension": "png"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Logo/Profile Logos/YouTube logo 800x800.png",
+          "bytes": 131793,
+          "sha": "ccd7e3d4cea1afab85b863d1ebbf90e5c72a0cd6",
+          "extension": "png"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Logo/Website Icons and OG/background-photo-1920x1080.jpg",
+          "bytes": 530236,
+          "sha": "efda4137c0e1c0f29209707232f58e337a5c5e89",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Logo/Website Icons and OG/background-soft-1920x1080.jpg",
+          "bytes": 150695,
+          "sha": "627f83c5cea97903ebe15bf19134f8f92d3224e7",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Logo/Website Icons and OG/favicon-16x16.png",
+          "bytes": 538,
+          "sha": "5c4dd30c10370ae4f61bf6e166ed0b30da8164b0",
+          "extension": "png"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Logo/Website Icons and OG/favicon-32x32.png",
+          "bytes": 1450,
+          "sha": "e42f50155ba44a2c1442669e7857ea00a8440a8a",
+          "extension": "png"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Logo/Website Icons and OG/favicon-48x48.png",
+          "bytes": 2651,
+          "sha": "69d9e4141535bda69c97a71318fa34a93256d855",
+          "extension": "png"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Logo/Website Icons and OG/favicon.ico",
+          "bytes": 4693,
+          "sha": "5a78405afd4aa69a9528cf852d15b2afdada29e5",
+          "extension": "ico"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Logo/Website Icons and OG/og-image-1200x630.png",
+          "bytes": 186794,
+          "sha": "2aeff93d89d11299600bb6b4166e8a3aaebf327e",
+          "extension": "png"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Logo/Website Icons and OG/save-icon-512x512.png",
+          "bytes": 135635,
+          "sha": "72ba16ef5f661d54d5ab55576075772a11ada454",
+          "extension": "png"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Logo/Website Icons and OG/save-icon-android-192x192.png",
+          "bytes": 25077,
+          "sha": "34f27e16abcb52d2b49f27e3928831eca834801e",
+          "extension": "png"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Logo/Website Icons and OG/save-icon-apple-touch-180x180.png",
+          "bytes": 22519,
+          "sha": "c38d42a9520ad066854721f635ea0043e102510d",
+          "extension": "png"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Deluxe Room 01.jpg",
+          "bytes": 286681,
+          "sha": "d5fd47d86937a08e28d7a283df285aefa7a94d32",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Deluxe Room 02.jpg",
+          "bytes": 389509,
+          "sha": "840375bae518303411244a283fa7ae5c4a0ff423",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Deluxe Room 03.jpg",
+          "bytes": 428473,
+          "sha": "0c42ae8804e1320d524a2bb2bb777b7ece6d2ccf",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Deluxe Room Bathroom 01.jpg",
+          "bytes": 201123,
+          "sha": "8250db2f4fae1fbb5716caff5690028efd216563",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Deluxe Room Bathroom 02.jpg",
+          "bytes": 218593,
+          "sha": "69758f4671fbbc725294b9fe132268f72a2a94f2",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Reception.jpg",
+          "bytes": 312430,
+          "sha": "8d2fe3ceb65d3f43fb4c33f14c8575a1f248dbed",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Semi Deluxe Room 01.jpg",
+          "bytes": 444011,
+          "sha": "c477c8a33abfedf59d37157a317aefebd6bc3f8b",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Semi Deluxe Room 02.jpg",
+          "bytes": 434527,
+          "sha": "381e4fed6f76ac967e2523faae729e679b4b1b2a",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Semi Deluxe Room 03.jpg",
+          "bytes": 448722,
+          "sha": "714faef6801f625990faf023ead3d5758232e52c",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Semi Deluxe Room Bathroom 01.jpg",
+          "bytes": 279292,
+          "sha": "ae657e1db4c9c6396f62a060e51c13ddcad93f1f",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Semi Deluxe Room Bathroom 02.jpg",
+          "bytes": 137470,
+          "sha": "8cc530577032b9991ed5b5f8ffa7a373edc07e5e",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Single Bed Room 01.jpg",
+          "bytes": 457422,
+          "sha": "43cde5fbf14a93edd225aa0e46e5e991745bfb5d",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Single Bed Room 02.jpg",
+          "bytes": 514144,
+          "sha": "3b3e46fb0a229079c80d5a40549fa798f2e2eb4b",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Single Bed Room 03.jpg",
+          "bytes": 437748,
+          "sha": "4d64237b38ce4fe55910ae0d25bdc6d692a684a0",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Single Bed Room Bathroom 01.jpg",
+          "bytes": 230475,
+          "sha": "9f63c7ec2e31026a6cc6a30527731f6b4a361f39",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Single Bed Room Bathroom 02.jpg",
+          "bytes": 166468,
+          "sha": "642c27336a3e0ebebbd35dca6954e5ef41865c0c",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Six Bed Room 01.jpg",
+          "bytes": 499524,
+          "sha": "4d4cab64970674f5789d2d6df9066c898b276017",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Six Bed Room 02.jpg",
+          "bytes": 441560,
+          "sha": "951358ac11c88ad0cf79bd09967fbfb73256285d",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Six Bed Room 03.jpg",
+          "bytes": 426853,
+          "sha": "5a473023089a05bf1d5e78611e7571e76cea88ee",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Six Bed Room 04.jpg",
+          "bytes": 450774,
+          "sha": "2423035d29555fff86a9b21849fd8ee341b3782d",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Six Bed Room Bathroom 01.jpg",
+          "bytes": 250240,
+          "sha": "d573ead7aef0628b2d1e1f08fa6c3b79ea74f520",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Six Bed Room Bathroom 02.jpg",
+          "bytes": 270771,
+          "sha": "741053bf0c39c2a4c45780d0b639f42c1e4cfe0d",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Six Bed Room Bathroom 03.jpg",
+          "bytes": 250543,
+          "sha": "a26aebd1ce892fb2a1b592036f1d146043a9ea54",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Six Bed Room Bathroom 04.jpg",
+          "bytes": 188137,
+          "sha": "d9394cce4d02190f574a89d09b443e6b6e139d28",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Suite Room 01.jpg",
+          "bytes": 477253,
+          "sha": "c513380ab808523e7c23a5b8dfe515a71a423194",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Suite Room 02.jpg",
+          "bytes": 281585,
+          "sha": "070bfa381a30912cba9d49f96e03bd5243b73e83",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Suite Room 03.jpg",
+          "bytes": 424649,
+          "sha": "800880cf4b135775cba7497719a64d9c5787c059",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Suite Room 04.jpg",
+          "bytes": 442448,
+          "sha": "798f91f5bb4d724c0d499f565f65f568760f5220",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Suite Room 05.jpg",
+          "bytes": 432814,
+          "sha": "101eb583017a13ad5d8619774e2afcf5e17fa147",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Suite Room Bathroom 01.jpg",
+          "bytes": 365804,
+          "sha": "e8aedb6ae8d21a9121f4941b770f021943711a63",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Suite Room Bathroom 02.jpg",
+          "bytes": 221221,
+          "sha": "70bedb52aeb96bdc9fa6ec7fe07f703c87340f3a",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Suite Room High Resolution.jpg",
+          "bytes": 4903879,
+          "sha": "23d7fb4a5d1cd7f45aa78e69ddcfdda53b6af5d1",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Super Deluxe Room 01.jpg",
+          "bytes": 383064,
+          "sha": "38ae1c2eab313180a97b86a471095f0e59d70d6f",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Super Deluxe Room 02.jpg",
+          "bytes": 315235,
+          "sha": "866f9c72a0a4a0c811238d7a1410261d104a1e51",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Super Deluxe Room 03.jpg",
+          "bytes": 317084,
+          "sha": "3d1e951ca9b30e92d676cde40bd993f6f443c701",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Super Deluxe Room Bathroom 01.jpg",
+          "bytes": 181195,
+          "sha": "6e96b7b8f836bdb9869c329e9e863c1edb7efb75",
+          "extension": "jpg"
+        },
+        {
+          "path": "images/DeSanthosh Residency/DeSanthosh Residency/Room Photos/Super Deluxe Room Bathroom 02.jpg",
+          "bytes": 226202,
+          "sha": "008c1104c28c46b9c89aa13fd9770c05fba403a4",
+          "extension": "jpg"
+        }
+      ]
+    },
+    "misc": {
+      "count": 5,
+      "files": [
+        {
+          "path": "property-details/Cloudsckape Logo.png",
+          "bytes": 97291,
+          "sha": "994927c7c8bbf345281924271beb5ec34f30f972",
+          "extension": "png"
+        },
+        {
+          "path": "property-details/IMG_6355.PNG",
+          "bytes": 1635625,
+          "sha": "bd2fb3763f5bcd539f991288f7fbb1e594b54805",
+          "extension": "png"
+        },
+        {
+          "path": "property-details/Logo.jpg.jpeg",
+          "bytes": 81408,
+          "sha": "7f47a48b544f811ba3febccb4a3a2612b54dcfcf",
+          "extension": "jpeg"
+        },
+        {
+          "path": "property-details/WhatsApp Image 2026-12-04 at 2.56.02 PM.jpeg",
+          "bytes": 83383,
+          "sha": "6161e54922bfd3b3ca3e8f6aba58d683617f6759",
+          "extension": "jpeg"
+        },
+        {
+          "path": "property-details/ss logo f.PNG",
+          "bytes": 66332,
+          "sha": "3f545552e1d9da09c22b2b5c5cacd891b58e16b0",
+          "extension": "png"
+        }
+      ]
+    }
+  }
+}
