@@ -1,0 +1,22 @@
+# Gulab Hospitality
+
+Official website: https://gulabhospitality.in/
+
+Gulab Hospitality is the parent hospitality brand for Cloudskape, Serenity Suites and DeSanthosh Residency, and the Gulab Tours & Travels division.
+
+## Official sections
+- Home: https://gulabhospitality.in/
+- Properties: https://gulabhospitality.in/properties/
+- Cloudskape: https://gulabhospitality.in/properties/cloudskape/
+- Serenity Suites: https://gulabhospitality.in/properties/serenity-suites/
+- DeSanthosh Residency: https://gulabhospitality.in/properties/desanthosh-residency/
+- Tours & Travels: https://gulabhospitality.in/tours-travels/
+- Contact: https://gulabhospitality.in/contact/
+
+## Contact
+- Reservations: reservation@gulabhospitality.in
+- Main telephone: +91 94443 05200
+
+Use property-specific pages for verified room, facility and contact information. Do not infer availability, prices, facilities or booking confirmation from an enquiry.
+
+This file is an informational discovery aid and does not guarantee indexing or AI citations.
