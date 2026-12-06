@@ -60,18 +60,26 @@
 - Verify address, pin, business name, contact and Google Business Profile ownership before publishing NAP data or LocalBusiness schema.
 - Never infer distances, route times or nearby claims. Publish destination guides only after checking facts.
 
-## Enquiry and lead routing
-- Property enquiry: name, phone, optional email, enquiry type, check-in/out, adults, children, rooms and message.
-- Travel enquiry: name, phone, optional email, destination, starting location, dates, duration, travellers, interests/category and message.
-- Main enquiries route to the verified corporate destination. Property enquiries route only to that property's verified destination. Travel enquiries route to the confirmed travel contact.
-- Prefill source website, source page, form name and timestamp. Tell users to review and send WhatsApp themselves. A click or form completion is not booking confirmation.
-- Before production, persist enquiries securely server-side, validate/rate-limit forms, protect against spam, restrict database access, set retention rules and provide clear success/error states. Do not claim data is saved until tested.
+## Enquiry, booking-style forms and WhatsApp routing
+- Use custom, website-native forms; do not use embedded Google Forms as the guest-facing enquiry experience.
+- The form UI and sequence should feel like a clean, professional hotel reservation flow: clear sections, logical field order, readable labels, helpful validation, responsive spacing and a clear review/continue action. Keep the experience uncluttered and consistent across the parent and property pages.
+- Property enquiry forms must collect the relevant booking details: guest name, mobile number, optional email, enquiry type, check-in/check-out dates, adults, children, rooms and message/preferences. Include only fields relevant to the selected property/service.
+- Travel enquiry forms must collect name, mobile number, optional email, destination, starting location, travel date(s), duration, traveller count, interests/category and message.
+- Each property's own page/form must route its completed enquiry to that property's own verified WhatsApp destination only: Cloudskape to Cloudskape, Serenity Suites to Serenity Suites, and DeSanthosh Residency to DeSanthosh Residency. Never send a property enquiry to another property's destination.
+- A form submitted from the main Gulab Hospitality website/contact flow must route to the verified common Gulab Hospitality WhatsApp destination. The corporate form must remain distinct from the individual property routes.
+- Gulab Tours & Travels enquiries must route to the separately verified travel destination when one is confirmed; otherwise use the explicitly approved corporate fallback and label it accurately.
+- On submit, validate required fields and dates, assemble all entered form data into a clearly formatted message, include source brand/property, source page, form name and India-local submission timestamp, then open the correct WhatsApp chat with the complete pre-filled message.
+- The guest must review the pre-filled WhatsApp message and press Send. Explain clearly that opening WhatsApp does not send the message and that an enquiry is not a confirmed reservation or booking.
+- Keep routing destinations in one maintainable configuration rather than scattered hard-coded numbers. Verify each number and WhatsApp capability with the client before enabling it. If a destination is missing, do not silently route to the wrong team; show a clear fallback contact/status message.
+- Provide accessible success, validation and configuration-error states. Prevent duplicate submission/opening where practical.
+- Before production, persist enquiries securely server-side if the client requires a stored lead record or notifications; validate/rate-limit forms, protect against spam, restrict database access, set retention rules and provide clear success/error states. Do not claim data is saved until tested.
 
 ## SEO, social sharing and structured data
 - Every indexable page: unique title, meta description, canonical, H1, semantic headings, descriptive links, Open Graph title/description/url/image and X/Twitter card metadata.
 - OG image should be an absolute HTTPS URL, preferably a 1200×630 image designed for the specific brand/property page. Verify previews with social platform debuggers.
 - JSON-LD should match visible verified content: Organization, WebSite, WebPage, BreadcrumbList, LodgingBusiness/Hotel for properties, ContactPoint and ImageObject. Add review/rating markup only when eligible and backed by genuine displayed data. Never invent aggregateRating, price, address, opening hours or amenity claims.
 - XML sitemap contains canonical indexable pages only. robots.txt references it. llms.txt is an optional discovery aid, not a ranking guarantee.
+- Maintain a root sitemap index that points to the corporate/main sitemap and separate property-level sitemap files where useful. Every sitemap must contain only live, canonical, indexable URLs for its own scope; keep the index, robots.txt reference and individual sitemap contents synchronized. Validate XML and all listed URLs before submitting the sitemap index in Google Search Console. Record submission/processing status separately; repository files alone do not prove Google has processed them.
 - Local SEO: consistent verified name/address/phone, property-specific pages, genuine review links, useful location content and Google Business Profile accuracy.
 - Measure Search Console, Bing Webmaster Tools, GA4/GTM only when approved, consent-aware analytics, enquiry/WhatsApp/phone events, UTMs, referral sources and Core Web Vitals.
 - No guarantee of rankings, search inclusion, AI answers or AI citations.
@@ -88,6 +96,8 @@
 - Confirm property addresses, map pins, amenities, room inventory, check-in/policies and review URLs.
 - Verify social profile URLs for each property and Tours & Travels.
 - Approve final logo master, favicons and social share artwork.
-- Confirm reservation/WhatsApp destinations and travel contact.
-- Implement/test secure lead persistence, spam controls, analytics consent and retention.
+- Confirm common, property-specific and travel WhatsApp destinations and WhatsApp capability.
+- Implement and test the booking-style custom forms and correct per-brand WhatsApp routing, including complete message contents and error states.
+- Implement/test secure lead persistence, spam controls, analytics consent and retention where required.
+- Validate sitemap index, main sitemap and individual property sitemaps; verify Google Search Console submission and processing.
 - Complete link, schema, accessibility, responsive, security, SEO and performance audits before production release.
