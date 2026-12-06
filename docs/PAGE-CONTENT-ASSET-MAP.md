@@ -21,7 +21,7 @@
 | Serenity Suites | /properties/serenity-suites/ | 15 image files in images/serenity suites/ | 9629704705; serenity@gulabhospitality.in |
 | DeSanthosh Residency | /properties/desanthosh-residency/ | 65 image files in images/DeSanthosh Residency/ | 8667641076; desanthosh@gulabhospitality.in |
 
-Each property landing page currently contains an introduction, image gallery, guest-information caution and enquiry form. Separate About, Rooms, Amenities, Gallery, Location, Reviews, FAQs and Enquiry routes remain in the planned expansion. Room detail pages require confirmed room inventory and content.
+Each property landing page now includes a premium property hero, property section navigation, accommodation/photo collection cards, gallery with accessible lightbox, guest-information section, location search link, enquiry form and general enquiry FAQs. Cloudskape accommodation cards use the room/photo collection labels present in the repository folders. DeSanthosh cards use the room category labels present in the image filenames. Serenity remains photo-led because its repository images do not establish verified room-category names. Dedicated room detail routes, verified amenity pages and genuine review integration remain pending operational confirmation.
 
 ## Asset mapping policy
 - Gulab parent logos: images/Gulab Hospitality/.../Logo/ — awaiting final approved master logo. Current G+rose concept is a design direction, not final vector artwork.
@@ -43,3 +43,12 @@ The 172-file inventory is from the GitHub repository tree. No separate Drive ZIP
 - Main-site enquiries route to main Gulab team; property-site enquiries route to that property.
 - WhatsApp destinations remain disabled in configuration until each number is confirmed WhatsApp-enabled.
 - All enquiry messages must include customer data, enquiry type, selected property/service, source website, source page, form name, timestamp and lead reference once backend lead persistence is implemented.
+
+
+## Latest property-page implementation update
+- Added `assets/css/property-premium.css` for property section navigation, accommodation cards, responsive grids and story layouts.
+- Upgraded all three property pages with a sticky section navigation and accommodation/photo collection cards.
+- Added property-specific FAQ blocks explaining enquiry vs confirmed reservation and directing guests to verify current room details.
+- Upgraded `/properties/` with a richer collection introduction and planning section.
+- These changes are on `feat/gulab-premium-hospitality-rebuild`; they are not live until merged and deployed.
+- No room rates, capacities, amenities, review ratings or availability have been invented.
