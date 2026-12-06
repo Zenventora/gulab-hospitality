@@ -107,3 +107,10 @@
 - Implement/test secure lead persistence, spam controls, analytics consent and retention where required.
 - Validate sitemap index, main sitemap and individual property sitemaps; verify Google Search Console submission and processing.
 - Complete link, schema, accessibility, responsive, security, SEO and performance audits before production release.
+
+## Approved portfolio visual direction (2026-12-06)
+- Use a shared 1280px maximum content container across desktop page sections, header content, gallery and footer; narrower viewports must shrink fluidly without horizontal overflow.
+- Use an editorial/asymmetric composition rather than repeating centered headings and identical card grids. Vary section layouts intentionally: property imagery left with copy right, Tours & Travels copy left with panoramic image right, experience tiles beside a left-aligned introduction, gallery collage beside a title panel, and story image/content split.
+- Maintain one coherent design system across the parent homepage, properties collection, experiences, gallery, Tours & Travels, about, contact and property detail pages: approved Poppins/Roboto typography, forest/ivory/gold palette, consistent spacing, image treatment, buttons and footer/social alignment.
+- The homepage content order is hero, properties, Tours & Travels, experiences, combined property gallery, story/highlights and aligned footer.
+- Preserve original property photography and only publish factual room/amenity/travel claims that are verified. The design system must not imply unverified booking availability or services.
