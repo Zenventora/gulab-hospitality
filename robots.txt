@@ -3,4 +3,4 @@ Allow: /
 Disallow: /admin/
 Disallow: /internal/
 
-Sitemap: https://gulabhospitality.in/sitemap.xml
+Sitemap: https://gulabhospitality.in/sitemap-index.xml
