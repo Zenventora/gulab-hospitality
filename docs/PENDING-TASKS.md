@@ -24,8 +24,9 @@ Status is updated only when work is implemented and verified. A documented requi
 ## Other previously identified launch work
 
 - [ ] Verify social profile URLs and brand-specific footer links.
-- [ ] Migrate typography to Poppins for headings/navigation/buttons and Roboto for body/form content, as previously requested.
-- [ ] Audit and fix responsive alignment across all pages and required viewport widths.
+- [x] Apply the approved Poppins/Roboto Google Fonts pairing through the shared design system.
+- [x] Implement shared 1280px portfolio design system and responsive layout rules across all primary pages and property pages.
+- [ ] Complete browser-based responsive visual QA at 1280px, laptop, tablet and mobile widths; fix any visual regressions.
 - [ ] Validate main sitemap, sitemap index and property-level sitemaps; verify Google Search Console submission/processing.
 - [ ] Complete SEO metadata, structured data, Open Graph and social preview checks.
 - [ ] Complete accessibility, security, performance and full navigation/link testing.
@@ -34,3 +35,13 @@ Status is updated only when work is implemented and verified. A documented requi
 ## Completed documentation action
 
 - [x] Record the booking-style custom form and brand-specific WhatsApp routing requirement in the master website specification and project chat log (2026-12-06). This does not mean the website feature itself is complete.
+
+
+## Portfolio visual implementation — 2026-12-06
+- [x] Implement approved asymmetric homepage design on main.
+- [x] Refresh properties collection, experiences, gallery and Tours & Travels portfolio pages.
+- [x] Apply shared visual system to about, contact, legal and property detail pages.
+- [x] Add Experiences to primary navigation across public pages.
+- [x] Verify local image paths and internal page destinations at source level.
+- [ ] Browser visual QA and interaction testing on desktop/tablet/mobile.
+- [ ] Verify production deployment and live domain after correcting the Render repository connection.
