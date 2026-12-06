@@ -3,13 +3,13 @@
 ## Corporate website (10 routes including 404)
 | Route | Purpose / planned content | Status |
 |---|---|---|
-| / | Premium parent-brand homepage, property discovery, travel division, enquiry CTAs | Initial implementation |
-| /about/ | Brand story, values, corporate overview; leadership claims require approval | Initial draft |
-| /properties/ | Three-property collection and comparison entry point | Initial implementation |
-| /experiences/ | Destination and experience discovery; verified information only | Initial draft |
-| /gallery/ | Property-specific photo galleries | Initial implementation |
-| /tours-travels/ | Travel division overview and travel enquiry | Initial draft |
-| /contact/ | Main corporate contact and enquiry form | Initial draft |
+| / | Premium parent-brand homepage, property discovery, travel division, enquiry CTAs | Implemented on main — visual refresh in progress |
+| /about/ | Brand story, values, corporate overview; leadership claims require approval | Implemented on main — content verification pending |
+| /properties/ | Three-property collection and comparison entry point | Implemented on main — visual refresh in progress |
+| /experiences/ | Destination and experience discovery; verified information only | Implemented on main — content verification pending |
+| /gallery/ | Property-specific photo galleries | Implemented on main — visual refresh in progress |
+| /tours-travels/ | Travel division overview and travel enquiry | Implemented on main — content verification pending |
+| /contact/ | Main corporate contact and enquiry form | Implemented on main — content verification pending |
 | /privacy-policy/ | Privacy and data handling | Draft; legal approval required |
 | /terms-and-conditions/ | Enquiry / reservation terms | Draft; legal approval required |
 | /404.html | Branded not-found experience | To implement |
@@ -50,5 +50,16 @@ The 172-file inventory is from the GitHub repository tree. No separate Drive ZIP
 - Upgraded all three property pages with a sticky section navigation and accommodation/photo collection cards.
 - Added property-specific FAQ blocks explaining enquiry vs confirmed reservation and directing guests to verify current room details.
 - Upgraded `/properties/` with a richer collection introduction and planning section.
-- These changes are on `feat/gulab-premium-hospitality-rebuild`; they are not live until merged and deployed.
+- The property page templates and portfolio refresh are now committed on `main`. Live availability still depends on the production deployment connection and a successful deploy.
 - No room rates, capacities, amenities, review ratings or availability have been invented.
+
+
+## 2026-12-06 — Approved 1280px visual implementation
+- Rebuilt the parent homepage with the approved asymmetric editorial layout: hero, overlapping property portfolio, Tours & Travels split banner, experience tiles, editorial gallery collage, story split, highlights and CTA.
+- Refreshed the properties collection, experiences, gallery and Tours & Travels landing pages with varied left/right editorial compositions and consistent 1280px container rules.
+- Applied the shared design system to about, contact, legal and all three property detail pages.
+- Added Experiences to the shared primary navigation.
+- Preserved existing property image paths and avoided inventing room features, rates, availability or guest reviews.
+- Added assets/css/portfolio-refresh.css; Poppins/Roboto remains the approved Google Fonts pair.
+- Source-level checks: selected pages reference the shared stylesheet, local image paths exist in the repository tree, internal page links resolve, and CSS braces are balanced.
+- Not yet completed: real browser visual QA at desktop/tablet/mobile sizes, full keyboard/accessibility testing, image loading/performance review and live production deployment verification.
