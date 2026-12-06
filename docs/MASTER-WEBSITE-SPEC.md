@@ -6,10 +6,10 @@
 - Separate division: Gulab Tours & Travels
 - Corporate pages share one reusable header/footer. Each property has a consistent property-level template with a clear parent-brand link. Tours & Travels has a distinct division identity under Gulab Hospitality.
 - Do not publish former operator identity, unsupported partnership attribution or invented brand story.
-- Corporate LinkedIn belongs to the parent brand. Do not invent property LinkedIn profiles. Cloudskape Threads is not confirmed; do not show a Threads link unless verified.
+- Corporate LinkedIn belongs to the parent brand only. No property has a LinkedIn profile. Cloudskape has no Threads profile; Serenity Suites and DeSanthosh Residency have Threads profiles. Show only each brand's own verified profile URLs.
 
 ## Public contacts
-- Gulab Hospitality: +91 94443 05200; Daniel@gulabhospitality.in; Abhishek@gulabhospitality.in
+- Gulab Hospitality: +91 94443 05200; reservations@gulabhospitality.in
 - Cloudskape: +91 84368 17949; cloudskape@gulabhospitality.in
 - Serenity Suites: +91 96297 04705; serenity@gulabhospitality.in
 - DeSanthosh Residency: +91 86676 41076; desanthosh@gulabhospitality.in

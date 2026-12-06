@@ -13,3 +13,6 @@
 .gallery-lightbox button{position:absolute;border:1px solid #ffffff55;background:#071c16;color:white;width:42px;height:42px;font-size:1.7rem;cursor:pointer}
 .gallery-lightbox .lightbox-close{top:10px;right:10px}.gallery-lightbox .lightbox-prev{left:10px;top:50%}.gallery-lightbox .lightbox-next{right:10px;top:50%}
 @media(max-width:600px){.gallery-lightbox{padding:50px 42px 20px;width:96vw}.gallery-lightbox figure img{max-height:70vh}.gallery-lightbox button{width:34px;height:38px}.gallery-lightbox .lightbox-prev{left:3px}.gallery-lightbox .lightbox-next{right:3px}}
+
+/* Property-specific lockup keeps the shared header aligned without changing the parent brand system. */
+.property-brand-lockup{min-width:220px;max-width:250px}.property-brand-name{font-size:clamp(.78rem,1.05vw,1rem);letter-spacing:.08em;line-height:1.05;white-space:nowrap}.property-brand-lockup .brand-sub{font-size:.48rem;letter-spacing:.2em}@media(max-width:1100px){.property-brand-lockup{min-width:180px;max-width:205px}.property-brand-name{font-size:.78rem}}
