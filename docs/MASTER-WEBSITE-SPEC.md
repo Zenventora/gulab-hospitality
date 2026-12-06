@@ -1,98 +1,93 @@
-# Gulab Hospitality — Master Website Build Specification
-
-Status: implementation in progress on `feat/gulab-premium-hospitality-rebuild`  
-Repository: `Zenventora/gulab-hospitality`  
-Current approved visual direction: Concept A — deep emerald, champagne gold, single rose and G monogram. Final approved vector logo remains pending; do not treat generated concept artwork as production master.
+# Gulab Hospitality — Production Website Specification
 
 ## Brand architecture
 - Parent: Gulab Hospitality
-- Properties: Cloudskape; Serenity Suites; DeSanthosh Residency
-- Division: Gulab Tours & Travels
-- Never show the excluded former operator/brand identity or “by VOYE HOMES”.
-- Corporate LinkedIn only. No property LinkedIn.
-- Cloudskape has no Threads. Do not render its Threads icon/link.
-- Render only social platforms confirmed for each brand; exact property profile URLs must be verified before linking.
+- Properties: Cloudskape, Serenity Suites and DeSanthosh Residency
+- Separate division: Gulab Tours & Travels
+- Corporate pages share one reusable header/footer. Each property has a consistent property-level template with a clear parent-brand link. Tours & Travels has a distinct division identity under Gulab Hospitality.
+- Do not publish former operator identity, unsupported partnership attribution or invented brand story.
+- Corporate LinkedIn belongs to the parent brand. Do not invent property LinkedIn profiles. Cloudskape Threads is not confirmed; do not show a Threads link unless verified.
 
-## Public contacts (working specification)
-- Main phone: 9444305200
-- Reservations email: reservation@gulabhospitality.in (user supplied)
-- Cloudskape: 8436817949; cloudskape@gulabhospitality.in
-- Serenity Suites: 9629704705; serenity@gulabhospitality.in
-- DeSanthosh Residency: 8667641076; desanthosh@gulabhospitality.in
-- All emails lowercase.
-- Do not display Daniel or Abhishek email addresses.
-- Old property phone numbers in legacy HTML/checklists are superseded and must not be used.
-- Reservation email operational status and WhatsApp capability/numbers need operational verification before launch.
+## Public contacts
+- Gulab Hospitality: +91 94443 05200; Daniel@gulabhospitality.in; Abhishek@gulabhospitality.in
+- Cloudskape: +91 84368 17949; cloudskape@gulabhospitality.in
+- Serenity Suites: +91 96297 04705; serenity@gulabhospitality.in
+- DeSanthosh Residency: +91 86676 41076; desanthosh@gulabhospitality.in
+- Never use superseded old property numbers or an unverified reservation email.
+- Do not call a number a dedicated reservation number unless confirmed. Verify WhatsApp capability before configuring links.
 
-## Routing rules
-- Property subsite enquiry: route to that property's configured WhatsApp destination.
-- Main corporate website enquiry: route to main Gulab Hospitality WhatsApp, including travel enquiries and property enquiries submitted from the main site.
-- Include customer fields, enquiry type, property/destination, source website, source page, form name, timestamp and lead reference in prefilled WhatsApp text.
-- WhatsApp click does not prove message sent. Persist leads to a backend before production; Supabase project ID/connection and schema were not found in prior project context. Do not claim database persistence until integrated and tested.
-- Do not invent WhatsApp numbers; use placeholders/config values until confirmed.
+## Public page inventory
+- / — corporate homepage, brand promise, collection, travel division and enquiry.
+- /about/ — approved company story and brand architecture.
+- /properties/ — collection overview and distinct property pathways.
+- /properties/cloudskape/ — Cloudskape story, rooms, gallery, facilities, location, reviews, FAQs and enquiry.
+- /properties/serenity-suites/ — same reusable property structure with its own assets and verified facts.
+- /properties/desanthosh-residency/ — same reusable property structure with its own assets and verified facts.
+- /experiences/ — verified Nilgiris experiences and destination editorial.
+- /gallery/ — curated property-separated image portfolio.
+- /tours-travels/ — travel division landing page and trip enquiry.
+- /contact/ — parent and property contact paths.
+- /privacy-policy/ and /terms-and-conditions/ — public legal pages.
+- /404.html — helpful recovery navigation.
 
-## Page plan
-Corporate:
-- / (Home)
-- /about/
-- /properties/
-- /experiences/
-- /gallery/
-- /contact/
-- /tours-travels/
-- /privacy-policy/
-- /terms-and-conditions/
-- /404.html
+## Human-first content and search intent
+- Write natural, specific, guest-centred English. No keyword stuffing, generic filler, AI-only hidden text, fabricated amenities, room specs, rates, packages, awards, review quotes or travel distances.
+- Every public page needs distinct search intent, unique title/description/H1, useful copy, clear internal links and a relevant next action.
+- Parent brand searches should land on corporate pages; property and room intent on the matching property page; travel planning on Tours & Travels.
+- Build answer-led FAQs only from confirmed operational information. Give concise factual answers, not repeated keywords.
+- Keep copy aligned with visible facts and client-approved details.
 
-Property pages for each:
-- /properties/{slug}/
-- /properties/{slug}/about/
-- /properties/{slug}/rooms/
-- /properties/{slug}/amenities/
-- /properties/{slug}/gallery/
-- /properties/{slug}/location/
-- /properties/{slug}/reviews/
-- /properties/{slug}/faqs/
-- /properties/{slug}/enquiry/
-- Individual room detail URLs only when confirmed room inventory and unique content justify them.
+## Image and portfolio system
+- The current Git repository image inventory contains 172 image files. This is not a complete Google Drive ZIP inventory.
+- Keep an asset manifest with exact path, brand/property, category, format, dimensions, source/rights status, duplicate group, alt text, intended pages and priority.
+- Visually inspect every image. Detect duplicates by file content/perceptual similarity, not filename. Avoid repeating images in the same view without a design reason.
+- Classify: brand logo, rose mark, favicon, parent hero, property exterior, room category, bathroom, amenity, restaurant/food, experience, staff/story, gallery, social profile, social cover and OG share.
+- Curate each property gallery separately. Parent gallery acts as an editorial portfolio and links into individual property collections.
+- Use genuine property photography for accommodation claims. AI-generated visuals may be used only as clearly illustrative creative assets, never presented as real rooms, facilities, destinations or guest experiences.
+- Produce responsive AVIF/WebP derivatives, explicit dimensions, suitable srcset/sizes, meaningful alt text, lazy loading below fold and priority loading for the hero.
+- Use a keyboard-operable, focus-managed lightbox with close, previous/next and arrow-key controls. Respect reduced motion.
+- Keep brand master logo artwork distinct from generated concept boards. Preserve the original rose motif; final vector artwork requires approval.
 
-Tours:
-- /tours-travels/
-- /tours-travels/categories/
-- /tours-travels/destinations/
-- /tours-travels/custom-trips/
-- /tours-travels/enquiry/
-- /tours-travels/faqs/
+## Guest reviews and testimonials
+- Never fabricate, rewrite as a direct quote, or combine reviews across properties.
+- Each property page should show only that property's genuine Google reviews, with source attribution and link to the correct Google review/profile destination.
+- The parent may feature selected genuine reviews only when each card clearly names the property and links to its original source.
+- Integrate via approved Google Business Profile/API or a verified compliant provider; do not scrape reviews or hardcode stale ratings.
+- If profile IDs/URLs or permissions are unavailable, do not display review cards or star ratings. Keep the component unpublished until verified.
 
-## Design system
-- Premium five-star hospitality editorial direction; emerald/forest green, champagne gold, warm ivory, restrained rose accent.
-- Original single rose motif retained; generated logo is a concept only pending client-approved original logo asset.
-- Corporate header/footer reusable and identical across corporate pages.
-- Each property has a consistent property-specific header/footer template, parent brand link and property identity.
-- Tours & Travels has a consistent division layout.
-- Official social platform marks; Lucide-style consistent UI icons.
-- Cinematic hero, purposeful parallax, scroll reveals, subtle micro-interactions, galleries/lightboxes; avoid motion overload and respect prefers-reduced-motion.
-- Responsive breakpoints and tests: 320, 360, 375, 390, 430, 768, 820, 1024, 1280, 1366, 1440, 1920+.
-- WCAG 2.2 AA target, semantic HTML, alt text, ARIA only where needed, keyboard focus and contrast.
-- Optimize AVIF/WebP, dimensions, lazy loading, hero priority, font loading and Core Web Vitals.
+## Google Maps and local discovery
+- Each property page should show a text address, an accessible Find on Google Maps link to the correct verified pin, and directions. Embed a map only with a verified pin and approved embed/API setup.
+- Verify address, pin, business name, contact and Google Business Profile ownership before publishing NAP data or LocalBusiness schema.
+- Never infer distances, route times or nearby claims. Publish destination guides only after checking facts.
 
-## SEO / AI discoverability
-- Unique title, description, H1, semantic headings, intent map, internal links, canonical, robots meta, OG/Twitter metadata for every indexable page.
-- robots.txt, sitemap index and per-section sitemaps, llms.txt, JSON-LD structured data, breadcrumbs, clean URLs, redirects, image/video metadata, hreflang for actual language versions.
-- Schema based only on verified visible facts. Candidate types: Organization, WebSite, WebPage, Hotel/LodgingBusiness as appropriate, BreadcrumbList, ImageObject, VideoObject, ContactPoint, Article, FAQPage where eligible, TouristTrip where accurate.
-- Crawler policies separately evaluate Googlebot, Bingbot, OAI-SearchBot, GPTBot and Google-Extended; do not confuse search crawling with model-training controls.
-- llms.txt is included as an informational discovery aid, not a ranking or indexing guarantee.
-- Local SEO: accurate individual profiles, NAP consistency, genuine reviews and property attribution.
-- AEO/GEO: answer-led FAQs, factual property entity blocks, source-backed and human-first content. No hidden AI-only text, fake reviews, fabricated amenities, prices, distances or packages.
-- Analytics: GA4, Search Console, Bing Webmaster Tools, Core Web Vitals, form/WhatsApp/phone events, UTM/source attribution and AI referral observations.
+## Enquiry and lead routing
+- Property enquiry: name, phone, optional email, enquiry type, check-in/out, adults, children, rooms and message.
+- Travel enquiry: name, phone, optional email, destination, starting location, dates, duration, travellers, interests/category and message.
+- Main enquiries route to the verified corporate destination. Property enquiries route only to that property's verified destination. Travel enquiries route to the confirmed travel contact.
+- Prefill source website, source page, form name and timestamp. Tell users to review and send WhatsApp themselves. A click or form completion is not booking confirmation.
+- Before production, persist enquiries securely server-side, validate/rate-limit forms, protect against spam, restrict database access, set retention rules and provide clear success/error states. Do not claim data is saved until tested.
 
-## Asset inventory
-See `docs/asset-manifest.json` for every image path in the current Git repository tree. There are 172 image files in the current tree snapshot. This is not evidence of a Drive ZIP inventory. Visual review, duplicate audit and page mapping remain required before final use.
+## SEO, social sharing and structured data
+- Every indexable page: unique title, meta description, canonical, H1, semantic headings, descriptive links, Open Graph title/description/url/image and X/Twitter card metadata.
+- OG image should be an absolute HTTPS URL, preferably a 1200×630 image designed for the specific brand/property page. Verify previews with social platform debuggers.
+- JSON-LD should match visible verified content: Organization, WebSite, WebPage, BreadcrumbList, LodgingBusiness/Hotel for properties, ContactPoint and ImageObject. Add review/rating markup only when eligible and backed by genuine displayed data. Never invent aggregateRating, price, address, opening hours or amenity claims.
+- XML sitemap contains canonical indexable pages only. robots.txt references it. llms.txt is an optional discovery aid, not a ranking guarantee.
+- Local SEO: consistent verified name/address/phone, property-specific pages, genuine review links, useful location content and Google Business Profile accuracy.
+- Measure Search Console, Bing Webmaster Tools, GA4/GTM only when approved, consent-aware analytics, enquiry/WhatsApp/phone events, UTMs, referral sources and Core Web Vitals.
+- No guarantee of rankings, search inclusion, AI answers or AI citations.
 
-## Launch gates
-1. Confirm final Gulab logo artwork and deliver vector/transparent/raster/social variants.
-2. Verify property addresses, actual room inventory, amenities, property social profile URLs, domain canonical and WhatsApp-enabled destinations.
-3. Confirm Reservations email mailbox works.
-4. Connect Supabase and implement/test lead persistence, spam protection and privacy handling.
-5. Run link, form, schema, accessibility, responsive, security, SEO and performance audits.
-6. Deploy only after launch gates are satisfied. No ranking, AI citation or booking confirmation guarantees.
+## Accessibility, performance and security
+- Target WCAG 2.2 AA: semantic landmarks, keyboard access, visible focus, form labels, contrast, alt text, reduced motion and accessible gallery/dialogs.
+- Test widths 320, 360, 375, 390, 430, 768, 820, 1024, 1280, 1366, 1440 and 1920+.
+- Optimize AVIF/WebP, image sizes, font loading, CSS/JS payload, lazy loading and layout stability. Monitor LCP, INP and CLS.
+- Use HTTPS, security headers, server-side validation, spam prevention, least-privilege database access and backups.
+- Internal management tools must remain private. No client admin login is part of this public site.
+
+## Outstanding launch gates
+- Confirm legal operating entity, privacy contact and final legal wording.
+- Confirm property addresses, map pins, amenities, room inventory, check-in/policies and review URLs.
+- Verify social profile URLs for each property and Tours & Travels.
+- Approve final logo master, favicons and social share artwork.
+- Confirm reservation/WhatsApp destinations and travel contact.
+- Implement/test secure lead persistence, spam controls, analytics consent and retention.
+- Complete link, schema, accessibility, responsive, security, SEO and performance audits before production release.
