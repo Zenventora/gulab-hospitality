@@ -26,9 +26,5 @@
 .room-note{font-size:.76rem;line-height:1.8;color:#7a827b;margin-top:24px}
 .property-faq{padding:84px 0;background:#fffdf8}
 .property-faq .faq-list{margin:32px auto 0}
-.property-subnav{position:sticky;top:var(--site-header-height,82px);z-index:30;background:#09271ff2;color:white;backdrop-filter:blur(12px);border-bottom:1px solid #ffffff20}
-.property-subnav .container{display:flex;gap:26px;overflow-x:auto;white-space:nowrap;padding-top:15px;padding-bottom:15px}
-.property-subnav a{font-size:.63rem;letter-spacing:.13em;text-transform:uppercase;color:#f0e9d9}
-.property-subnav a:hover{color:var(--gold-light)}
 @media(max-width:900px){.room-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.property-story-grid{grid-template-columns:1fr}.property-story-image,.property-story-image img{min-height:350px}}
-@media(max-width:620px){.room-grid{grid-template-columns:1fr}.room-card-media{height:260px}.property-subnav .container{gap:20px}.property-story-image,.property-story-image img{min-height:270px}}
+@media(max-width:620px){.room-grid{grid-template-columns:1fr}.room-card-media{height:260px}.property-story-image,.property-story-image img{min-height:270px}}
