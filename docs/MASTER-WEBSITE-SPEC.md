@@ -20,9 +20,9 @@
 - / — corporate homepage, brand promise, collection, travel division and enquiry.
 - /about/ — approved company story and brand architecture.
 - /properties/ — collection overview and distinct property pathways.
-- /properties/cloudskape/ — Cloudskape story, rooms, gallery, facilities, location, reviews, FAQs and enquiry.
-- /properties/serenity-suites/ — same reusable property structure with its own assets and verified facts.
-- /properties/desanthosh-residency/ — same reusable property structure with its own assets and verified facts.
+- /cloudskape/ — Cloudskape story, rooms, gallery, facilities, location, reviews, FAQs and enquiry.
+- /serenity-suites/ — same reusable property structure with its own assets and verified facts.
+- /desanthosh-residency/ — same reusable property structure with its own assets and verified facts.
 - /experiences/ — verified Nilgiris experiences and destination editorial.
 - /gallery/ — curated property-separated image portfolio.
 - /tours-travels/ — travel division landing page and trip enquiry.
@@ -114,3 +114,11 @@
 - Maintain one coherent design system across the parent homepage, properties collection, experiences, gallery, Tours & Travels, about, contact and property detail pages: approved Poppins/Roboto typography, forest/ivory/gold palette, consistent spacing, image treatment, buttons and footer/social alignment.
 - The homepage content order is hero, properties, Tours & Travels, experiences, combined property gallery, story/highlights and aligned footer.
 - Preserve original property photography and only publish factual room/amenity/travel claims that are verified. The design system must not imply unverified booking availability or services.
+
+
+## Canonical property URL and navigation update (2026-12-07)
+- The header uses a Properties dropdown. Hover/focus on desktop reveals Cloudskape, Serenity Suites and DeSanthosh Residency; mobile navigation shows the same three property links in a stacked list.
+- Canonical public property routes are `/cloudskape/`, `/serenity-suites/` and `/desanthosh-residency/`. The `/properties/` page remains the collection overview, not a parent URL prefix for property detail pages.
+- Each property has a root-level static route folder and its own `sitemap.xml`. The sitemap index references those three root-level property sitemaps.
+- Legacy `/properties/<property>/` page URLs are retained as lightweight redirects to the canonical root-level routes. Internal navigation, canonical metadata, Open Graph URLs and Hotel schema IDs use the root-level URLs.
+- Property detail pages use one shared main header; the former secondary property-section bar has been removed to avoid a stacked/double-header appearance.
