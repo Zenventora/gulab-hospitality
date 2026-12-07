@@ -1,0 +1,26 @@
+/* TEAM */
+  Organization: Gulab Hospitality
+  Website: https://gulabhospitality.in/
+  Website design and development: ZenVentora
+  Website platform: Static website
+
+/* SITE */
+  Last updated: 2026-12-07
+  Language: English
+  Standards: HTML5, CSS3, JavaScript
+  Sitemap: https://gulabhospitality.in/sitemap-index.xml
+  Robots: https://gulabhospitality.in/robots.txt
+  AI information: https://gulabhospitality.in/llms.txt
+
+/* BRANDS */
+  Parent brand: Gulab Hospitality
+  Properties: Cloudskape, Serenity Suites, DeSanthosh Residency
+  Travel division: Gulab Tours & Travels
+
+/* CONTACT */
+  Website contact: https://gulabhospitality.in/contact/
+  Parent brand phone: +91 94443 05200
+
+/* NOTES */
+  Guest reviews and property information should be attributed to the relevant property.
+  Contact details and booking enquiries should be verified on the official website.
