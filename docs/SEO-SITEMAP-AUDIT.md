@@ -9,9 +9,9 @@ Branch: main
 The public sitemap index is `https://gulabhospitality.in/sitemap-index.xml` and references six child sitemaps:
 
 1. `/sitemap.xml`
-2. `/properties/cloudskape/sitemap.xml`
-3. `/properties/serenity-suites/sitemap.xml`
-4. `/properties/desanthosh-residency/sitemap.xml`
+2. `/cloudskape/sitemap.xml`
+3. `/serenity-suites/sitemap.xml`
+4. `/desanthosh-residency/sitemap.xml`
 5. `/tours-travels/sitemap.xml`
 6. `/ooty-stays/sitemap.xml`
 
@@ -32,9 +32,9 @@ The public sitemap index is `https://gulabhospitality.in/sitemap-index.xml` and 
 
 ### Property and service sitemaps — 5 URLs
 
-- https://gulabhospitality.in/properties/cloudskape/
-- https://gulabhospitality.in/properties/serenity-suites/
-- https://gulabhospitality.in/properties/desanthosh-residency/
+- https://gulabhospitality.in/cloudskape/
+- https://gulabhospitality.in/serenity-suites/
+- https://gulabhospitality.in/desanthosh-residency/
 - https://gulabhospitality.in/tours-travels/
 - https://gulabhospitality.in/ooty-stays/
 
@@ -126,9 +126,9 @@ The addresses were cross-checked against the corresponding Google Business/local
 | Entity/page | Canonical URL | Open Graph and Twitter image |
 |---|---|---|
 | Gulab Hospitality | https://gulabhospitality.in/ | `/images/Gulab Hospitality/Gulab Hospitality/Logo/Gulab Original Logo from Client.jpg` |
-| Cloudskape | https://gulabhospitality.in/properties/cloudskape/ | `/images/cloudskype/GARDEN VIEW ROOM-20261205T054010Z-1-001/GARDEN VIEW ROOM/9.jpg` |
-| Serenity Suites | https://gulabhospitality.in/properties/serenity-suites/ | `/images/serenity suites/room/serenityimg3.jpeg` |
-| DeSanthosh Residency | https://gulabhospitality.in/properties/desanthosh-residency/ | `/images/DeSanthosh Residency/DeSanthosh Residency/Logo/Website Icons and OG/og-image-1200x630.png` |
+| Cloudskape | https://gulabhospitality.in/cloudskape/ | `/images/cloudskype/GARDEN VIEW ROOM-20261205T054010Z-1-001/GARDEN VIEW ROOM/9.jpg` |
+| Serenity Suites | https://gulabhospitality.in/serenity-suites/ | `/images/serenity suites/room/serenityimg3.jpeg` |
+| DeSanthosh Residency | https://gulabhospitality.in/desanthosh-residency/ | `/images/DeSanthosh Residency/DeSanthosh Residency/Logo/Website Icons and OG/og-image-1200x630.png` |
 
 Each of the three property pages has its own canonical URL, title, description, Open Graph title/description/url/image/alt, Twitter card/title/description/image, Hotel schema, PostalAddress, hasMap, sameAs and parentOrganization reference. The parent homepage Organization schema has the parent brand social profiles and references the three property Hotel entities. Existing image assets are used; dedicated 1200x630 branded social-share images should still be produced for the parent, Cloudskape and Serenity Suites if consistent preview crops are required. DeSanthosh already has an explicitly named 1200x630 OG asset.
 
@@ -147,9 +147,9 @@ There are **7 XML files total**: one sitemap index and six child sitemaps. The i
 
 1. Sitemap index: https://gulabhospitality.in/sitemap-index.xml
 2. Main website sitemap (8 URLs): https://gulabhospitality.in/sitemap.xml
-3. Cloudskape sitemap (1 URL): https://gulabhospitality.in/properties/cloudskape/sitemap.xml
-4. Serenity Suites sitemap (1 URL): https://gulabhospitality.in/properties/serenity-suites/sitemap.xml
-5. DeSanthosh Residency sitemap (1 URL): https://gulabhospitality.in/properties/desanthosh-residency/sitemap.xml
+3. Cloudskape sitemap (1 URL): https://gulabhospitality.in/cloudskape/sitemap.xml
+4. Serenity Suites sitemap (1 URL): https://gulabhospitality.in/serenity-suites/sitemap.xml
+5. DeSanthosh Residency sitemap (1 URL): https://gulabhospitality.in/desanthosh-residency/sitemap.xml
 6. Tours & Travels sitemap (1 URL): https://gulabhospitality.in/tours-travels/sitemap.xml
 7. Ooty Stays sitemap (1 URL): https://gulabhospitality.in/ooty-stays/sitemap.xml
 
@@ -184,3 +184,12 @@ The property pages currently publish these enquiry numbers, while the correspond
 | DeSanthosh Residency | +91 86676 41076 | +91 423 244 5244 |
 
 These may be separate reservation/manager and Google Business contact numbers. They were not changed without owner confirmation. Before treating the local SEO NAP data as fully reconciled, confirm which number should be the public primary number for each property and whether a separate reservation number should also be shown.
+
+
+## Canonical route migration — 2026-12-07
+- Canonical public property detail URLs are now `/cloudskape/`, `/serenity-suites/` and `/desanthosh-residency/`.
+- Canonical property sitemaps are `/cloudskape/sitemap.xml`, `/serenity-suites/sitemap.xml` and `/desanthosh-residency/sitemap.xml`; the sitemap index points to these URLs.
+- `/properties/` remains the collection overview page. The three legacy `/properties/<property>/` HTML routes are retained as client-side/meta-refresh redirects to the canonical root-level routes.
+- Property detail page canonical tags, Open Graph URLs, Hotel `@id`/`url`, parent Organization `subOrganization` references, internal links and footer links must all remain aligned to the new root-level paths.
+- The shared desktop header now uses an accessible hover/focus Properties dropdown; mobile navigation lists the same three properties. The redundant property sub-navigation bar was removed.
+- WhatsApp destination numbers remain intentionally unconfigured until each destination is explicitly confirmed as WhatsApp-enabled. Existing forms must not silently route to another property or the corporate number.
