@@ -8,9 +8,9 @@ Gulab Hospitality is the parent hospitality brand for Cloudskape, Serenity Suite
 - Home: https://gulabhospitality.in/
 - About: https://gulabhospitality.in/about/
 - Properties: https://gulabhospitality.in/properties/
-- Cloudskape: https://gulabhospitality.in/properties/cloudskape/
-- Serenity Suites: https://gulabhospitality.in/properties/serenity-suites/
-- DeSanthosh Residency: https://gulabhospitality.in/properties/desanthosh-residency/
+- Cloudskape: https://gulabhospitality.in/cloudskape/
+- Serenity Suites: https://gulabhospitality.in/serenity-suites/
+- DeSanthosh Residency: https://gulabhospitality.in/desanthosh-residency/
 - Experiences: https://gulabhospitality.in/experiences/
 - Gallery: https://gulabhospitality.in/gallery/
 - Gulab Tours & Travels: https://gulabhospitality.in/tours-travels/
