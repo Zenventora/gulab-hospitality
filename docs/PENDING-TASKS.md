@@ -45,3 +45,17 @@ Status is updated only when work is implemented and verified. A documented requi
 - [x] Verify local image paths and internal page destinations at source level.
 - [ ] Browser visual QA and interaction testing on desktop/tablet/mobile.
 - [ ] Verify production deployment and live domain after correcting the Render repository connection.
+
+
+## Canonical property routing and navigation — 2026-12-07
+- [x] Create root-level canonical property routes: `/cloudskape/`, `/serenity-suites/`, `/desanthosh-residency/`.
+- [x] Retain the `/properties/` collection page and link its property cards to the canonical root routes.
+- [x] Add desktop hover/focus Properties dropdown and matching mobile property links across public pages.
+- [x] Remove the redundant property sub-navigation bar from individual property pages.
+- [x] Update internal property links, canonical tags, Open Graph URLs, Hotel schema identifiers and parent Organization references.
+- [x] Create one sitemap per root property route and update the sitemap index; remove obsolete nested property sitemap files.
+- [x] Keep legacy nested property pages as lightweight client-side/meta-refresh fallbacks to the canonical root routes.
+- [x] Source-level internal-link audit: 525 local href/src references checked across 13 public pages; no missing local file targets found.
+- [ ] Confirm all four WhatsApp destination numbers and WhatsApp capability before enabling booking links/forms.
+- [ ] Complete real-browser visual and interaction QA across desktop, tablet and mobile breakpoints.
+- [ ] Verify the correct production host is connected to `Zenventora/gulab-hospitality` and confirm live canonical routes/sitemaps after deployment.
