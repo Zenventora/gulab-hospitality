@@ -56,6 +56,6 @@ Status is updated only when work is implemented and verified. A documented requi
 - [x] Create one sitemap per root property route and update the sitemap index; remove obsolete nested property sitemap files.
 - [x] Keep legacy nested property pages as lightweight client-side/meta-refresh fallbacks to the canonical root routes.
 - [x] Source-level internal-link audit: 525 local href/src references checked across 13 public pages; no missing local file targets found.
-- [ ] Confirm all four WhatsApp destination numbers and WhatsApp capability before enabling booking links/forms.
+- [x] Configure property-specific WhatsApp enquiry routing using the confirmed contact numbers; main/contact and Tours & Travels use the parent number.
 - [ ] Complete real-browser visual and interaction QA across desktop, tablet and mobile breakpoints.
 - [ ] Verify the correct production host is connected to `Zenventora/gulab-hospitality` and confirm live canonical routes/sitemaps after deployment.
