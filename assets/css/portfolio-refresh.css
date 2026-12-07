@@ -294,3 +294,5 @@ body{font-family:var(--sans);background:var(--ivory);color:var(--ink)}
 .home-page .hero-media{overflow:hidden}
 .home-page .hero-media img{width:100%;height:100%;object-fit:cover;object-position:center 52%;will-change:opacity}
 @media(max-width:760px){.home-page .hero-media img{object-position:center 50%}}
+
+.footer-social-label{margin:14px 0 8px;color:var(--gold-light);font-size:.62rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
