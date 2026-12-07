@@ -70,3 +70,18 @@ After adding a new public page:
 ## Important verification boundary
 
 This audit confirms repository contents on the `main` branch. It does not confirm that Render has deployed these commits, that the live XML endpoints serve the latest files, or that Google has crawled or indexed any URL. The Render service previously identified for this project was connected to a different repository; deployment must not be treated as successful until that connection is corrected and a successful deployment is verified.
+
+## Property social profile correction (7 December 2026)
+
+Updated the three property pages so their footer social links and structured-data `sameAs` values identify the individual property accounts rather than the parent Gulab Hospitality accounts.
+
+| Property | Instagram | Facebook | Threads | X | YouTube |
+|---|---|---|---|---|---|
+| Cloudskape | `@cloudskape__ooty` | Profile ID `61597371743433` | Not supplied; intentionally omitted | `@CloudskapeOoty` | `@Cloudskape` |
+| Serenity Suites | `@theserenitysuites_` | Profile ID `61597235997717` | `@theserenitysuites_` | `@serenity_suit` | `@SerenitySuites-u9t` |
+| DeSanthosh Residency | `@desanthosh_residency` | `de.santhosh.2025` | `@desanthosh_residency` | `@desanthosh_resi` | `@DeSanthoshresidencyresidensy` |
+
+- Cloudskape Threads was omitted because the account is currently unavailable, as reported by the project team.
+- Parent Gulab Hospitality social profiles remain on the parent website and its Organization structured data; property pages now use only the property-specific profiles in their own social footer and `sameAs`.
+- No social account was invented. The property-specific links above were supplied by the project team.
+- The additional YouTube channel URL `https://www.youtube.com/channel/UCdt8EPqstudoBk7nE9yl_xQ` was not assigned because its intended brand/property association was not identified in the supplied message.
