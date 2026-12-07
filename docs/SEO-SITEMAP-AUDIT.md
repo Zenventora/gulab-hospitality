@@ -172,3 +172,15 @@ A sitemap is for URL discovery; it is not a list of every keyword. Keyword visib
 The Render workspace connection was inspected after the repository updates. The only matching Render service visible is `gulab-hospitality-preview` at `https://gulab-hospitality-preview.onrender.com`; it is linked to `https://github.com/samsahabdeenm/gulab-hospitality`, not this project's requested repository `https://github.com/Zenventora/gulab-hospitality`. It has no custom production domain shown in the service details. Its latest listed live deployment is from 5 December 2026, before the current social/schema/address commits.
 
 Therefore, the commits in this audit are on `Zenventora/gulab-hospitality` `main`, but a production deployment to `https://gulabhospitality.in/` has **not** been verified. Do not submit or request indexing for the updated metadata until the correct production hosting service has deployed this repository and the live sitemap/property pages show these changes. The Render preview service was not reconfigured because it may be intentionally separate from production.
+
+### NAP phone-number reconciliation pending
+
+The property pages currently publish these enquiry numbers, while the corresponding local listing lookup returned different phone numbers:
+
+| Property | Current website enquiry number | Local listing number surfaced in audit |
+|---|---|---|
+| Cloudskape | +91 84368 17949 | +91 95396 90660 |
+| Serenity Suites | +91 96297 04705 | +91 96264 52000 |
+| DeSanthosh Residency | +91 86676 41076 | +91 423 244 5244 |
+
+These may be separate reservation/manager and Google Business contact numbers. They were not changed without owner confirmation. Before treating the local SEO NAP data as fully reconciled, confirm which number should be the public primary number for each property and whether a separate reservation number should also be shown.
