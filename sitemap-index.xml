@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <sitemap><loc>https://gulabhospitality.in/sitemap.xml</loc></sitemap>
-  <sitemap><loc>https://gulabhospitality.in/properties/cloudskape/sitemap.xml</loc></sitemap>
-  <sitemap><loc>https://gulabhospitality.in/properties/serenity-suites/sitemap.xml</loc></sitemap>
-  <sitemap><loc>https://gulabhospitality.in/properties/desanthosh-residency/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://gulabhospitality.in/cloudskape/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://gulabhospitality.in/serenity-suites/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://gulabhospitality.in/desanthosh-residency/sitemap.xml</loc></sitemap>
   <sitemap><loc>https://gulabhospitality.in/tours-travels/sitemap.xml</loc></sitemap>
   <sitemap><loc>https://gulabhospitality.in/ooty-stays/sitemap.xml</loc></sitemap>
 </sitemapindex>
