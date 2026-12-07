@@ -26,7 +26,7 @@
 .room-note{font-size:.76rem;line-height:1.8;color:#7a827b;margin-top:24px}
 .property-faq{padding:84px 0;background:#fffdf8}
 .property-faq .faq-list{margin:32px auto 0}
-.property-subnav{position:sticky;top:0;z-index:30;background:#09271ff2;color:white;backdrop-filter:blur(12px);border-bottom:1px solid #ffffff20}
+.property-subnav{position:sticky;top:var(--site-header-height,82px);z-index:30;background:#09271ff2;color:white;backdrop-filter:blur(12px);border-bottom:1px solid #ffffff20}
 .property-subnav .container{display:flex;gap:26px;overflow-x:auto;white-space:nowrap;padding-top:15px;padding-bottom:15px}
 .property-subnav a{font-size:.63rem;letter-spacing:.13em;text-transform:uppercase;color:#f0e9d9}
 .property-subnav a:hover{color:var(--gold-light)}
