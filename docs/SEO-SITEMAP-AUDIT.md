@@ -166,3 +166,9 @@ The six child sitemaps list **13 canonical page URLs** in total (8 + 1 + 1 + 1 +
 7. Recheck after recrawl. Sitemap submission and Request Indexing are requests, not guarantees of indexing or ranking.
 
 A sitemap is for URL discovery; it is not a list of every keyword. Keyword visibility is driven by page content, search intent, quality, crawlability, competition and Google's systems. Do not create duplicate or thin pages just to place more keywords in a sitemap.
+
+### Deployment verification note
+
+The Render workspace connection was inspected after the repository updates. The only matching Render service visible is `gulab-hospitality-preview` at `https://gulab-hospitality-preview.onrender.com`; it is linked to `https://github.com/samsahabdeenm/gulab-hospitality`, not this project's requested repository `https://github.com/Zenventora/gulab-hospitality`. It has no custom production domain shown in the service details. Its latest listed live deployment is from 5 December 2026, before the current social/schema/address commits.
+
+Therefore, the commits in this audit are on `Zenventora/gulab-hospitality` `main`, but a production deployment to `https://gulabhospitality.in/` has **not** been verified. Do not submit or request indexing for the updated metadata until the correct production hosting service has deployed this repository and the live sitemap/property pages show these changes. The Render preview service was not reconfigured because it may be intentionally separate from production.
