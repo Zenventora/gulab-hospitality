@@ -85,3 +85,84 @@ Updated the three property pages so their footer social links and structured-dat
 - Parent Gulab Hospitality social profiles remain on the parent website and its Organization structured data; property pages now use only the property-specific profiles in their own social footer and `sameAs`.
 - No social account was invented. The property-specific links above were supplied by the project team.
 - The additional YouTube channel URL `https://www.youtube.com/channel/UCdt8EPqstudoBk7nE9yl_xQ` was not assigned because its intended brand/property association was not identified in the supplied message.
+
+## Full social, entity schema, location and Search Console handoff (7 December 2026)
+
+### Official account ownership matrix
+
+| Platform | Gulab Hospitality (parent) | Cloudskape | Serenity Suites | DeSanthosh Residency |
+|---|---|---|---|---|
+| Instagram | https://www.instagram.com/gulab_hospitality/ | https://www.instagram.com/cloudskape__ooty/ | https://www.instagram.com/theserenitysuites_/ | https://www.instagram.com/desanthosh_residency/?hl=en |
+| Facebook | https://www.facebook.com/profile.php?id=61597187041636 | https://www.facebook.com/profile.php?id=61597371743433 | https://www.facebook.com/profile.php?id=61597235997717 | https://www.facebook.com/de.santhosh.2025/friends_all/ |
+| Threads | https://www.threads.com/@gulab_hospitality | Not available; omitted | https://www.threads.com/@theserenitysuites_ | https://www.threads.com/@desanthosh_residency |
+| X | https://x.com/GulabHospitali | https://x.com/CloudskapeOoty | https://x.com/serenity_suit | https://x.com/desanthosh_resi |
+| YouTube | https://www.youtube.com/@gulabhospitality-m9h | https://www.youtube.com/@Cloudskape | https://www.youtube.com/@SerenitySuites-u9t | https://www.youtube.com/@DeSanthoshresidencyresidensy |
+| LinkedIn | https://www.linkedin.com/company/gulab-hospitality/ | Not used | Not used | Not used |
+
+The additional channel URL `https://www.youtube.com/channel/UCdt8EPqstudoBk7nE9yl_xQ` was not assigned to an entity because the supplied information already identified one channel for each of the four brands and did not say whether this is an alternate, legacy, or duplicate channel. Do not add it to structured data until its owner is confirmed.
+
+### Website social linking rules implemented
+
+- Parent-brand pages keep Gulab Hospitality's six profiles, including LinkedIn.
+- Each property page footer contains only that property's official social profiles.
+- Property `Hotel.sameAs` now contains that property's own Instagram, Facebook, Threads (where available), X and YouTube links.
+- The erroneous prior nesting of property social URLs inside `parentOrganization.sameAs` has been corrected. Each Hotel now references the parent Organization using its stable `@id`.
+- The homepage Organization entity references the three property Hotel entities by stable `@id`.
+- Cloudskape has no Threads link because the team reported that account is not currently usable.
+- Website-side links and structured data are updated. Social profile bios/about fields cannot be edited by a GitHub website commit; the account owner must manually set the website link in each social platform profile.
+
+### Google Business addresses and location links
+
+| Property | Address used in page and PostalAddress schema | Google Maps search link |
+|---|---|---|
+| Cloudskape | Kadasholai, Ooty, Tamil Nadu 643005, India | https://www.google.com/maps/search/?api=1&query=Cloudskape%2C%20Kadasholai%2C%20Ooty%2C%20Tamil%20Nadu%20643005%2C%20India |
+| Serenity Suites | 100, Mysore Road, Monterosa Colony, Fingerpost, Ooty, Tamil Nadu 643001, India | https://www.google.com/maps/search/?api=1&query=Serenity%20Suites%2C%20100%20Mysore%20Road%2C%20Monterosa%20Colony%2C%20Fingerpost%2C%20Ooty%2C%20Tamil%20Nadu%20643001%2C%20India |
+| DeSanthosh Residency | 137-1, Ettines Road, near Race Course, Davisdale, Ooty, Tamil Nadu 643001, India | https://www.google.com/maps/search/?api=1&query=DeSanthosh%20Residency%2C%20137-1%20Ettines%20Road%2C%20near%20Race%20Course%2C%20Davisdale%2C%20Ooty%2C%20Tamil%20Nadu%20643001%2C%20India |
+
+The addresses were cross-checked against the corresponding Google Business/local listing results during this audit. The website now displays the address and provides a Google Maps search link on each property page. No latitude/longitude values were invented. These are Maps search URLs, not verified direct Place-share URLs; if the property owner has a canonical Google Maps "Share" link for each Business Profile, those can replace the search URLs for an exact pin.
+
+### Property metadata and Open Graph image mapping
+
+| Entity/page | Canonical URL | Open Graph and Twitter image |
+|---|---|---|
+| Gulab Hospitality | https://gulabhospitality.in/ | `/images/Gulab Hospitality/Gulab Hospitality/Logo/Gulab Original Logo from Client.jpg` |
+| Cloudskape | https://gulabhospitality.in/properties/cloudskape/ | `/images/cloudskype/GARDEN VIEW ROOM-20261205T054010Z-1-001/GARDEN VIEW ROOM/9.jpg` |
+| Serenity Suites | https://gulabhospitality.in/properties/serenity-suites/ | `/images/serenity suites/room/serenityimg3.jpeg` |
+| DeSanthosh Residency | https://gulabhospitality.in/properties/desanthosh-residency/ | `/images/DeSanthosh Residency/DeSanthosh Residency/Logo/Website Icons and OG/og-image-1200x630.png` |
+
+Each of the three property pages has its own canonical URL, title, description, Open Graph title/description/url/image/alt, Twitter card/title/description/image, Hotel schema, PostalAddress, hasMap, sameAs and parentOrganization reference. The parent homepage Organization schema has the parent brand social profiles and references the three property Hotel entities. Existing image assets are used; dedicated 1200x630 branded social-share images should still be produced for the parent, Cloudskape and Serenity Suites if consistent preview crops are required. DeSanthosh already has an explicitly named 1200x630 OG asset.
+
+### Internal-link flow
+
+- Parent homepage and parent navigation/footer link to the properties directory and all three property pages.
+- Each property page links back to the parent homepage through its brand lockup and to the properties directory and sibling property pages through its Explore footer.
+- Property pages link to the Tours & Travels page, contact/enquiry page, privacy policy and terms pages.
+- Property-specific social links lead outward to the matching property profiles; parent pages link outward to parent profiles only.
+- Structured data links the parent Organization to each Hotel entity, and each Hotel back to the same parent Organization entity.
+- Google Business Profile website fields and social profile bio website fields still need owner-side verification: set each property's profile website to its own property canonical URL, and set the parent profiles to `https://gulabhospitality.in/`. These third-party profile fields were not edited by the repository update.
+
+### Sitemap inventory for Google Search Console
+
+There are **7 XML files total**: one sitemap index and six child sitemaps. The index lists the six child sitemaps.
+
+1. Sitemap index: https://gulabhospitality.in/sitemap-index.xml
+2. Main website sitemap (8 URLs): https://gulabhospitality.in/sitemap.xml
+3. Cloudskape sitemap (1 URL): https://gulabhospitality.in/properties/cloudskape/sitemap.xml
+4. Serenity Suites sitemap (1 URL): https://gulabhospitality.in/properties/serenity-suites/sitemap.xml
+5. DeSanthosh Residency sitemap (1 URL): https://gulabhospitality.in/properties/desanthosh-residency/sitemap.xml
+6. Tours & Travels sitemap (1 URL): https://gulabhospitality.in/tours-travels/sitemap.xml
+7. Ooty Stays sitemap (1 URL): https://gulabhospitality.in/ooty-stays/sitemap.xml
+
+The six child sitemaps list **13 canonical page URLs** in total (8 + 1 + 1 + 1 + 1 + 1). The sitemap index is the single URL to submit in Search Console; submitting the index allows Google to discover the child sitemaps. The same index is declared in `robots.txt`. The `404.html` page is not in the sitemap.
+
+### Search Console submission checklist
+
+1. Deploy the latest `main` branch to the live host first. GitHub commits do not by themselves prove that production is deployed.
+2. Open the verified Domain property for `gulabhospitality.in` in Google Search Console.
+3. Open **Sitemaps** and submit `sitemap-index.xml` (full URL: `https://gulabhospitality.in/sitemap-index.xml`).
+4. Wait for Google's fetch result; confirm the index is successful and that the six child sitemaps are discovered.
+5. Use URL Inspection on the homepage and each of the three property canonical URLs. Request indexing after the live deployment is confirmed.
+6. Check Pages / Indexing, HTTPS, Core Web Vitals and Enhancements after Google has recrawled the site. Fix any reported issues.
+7. Recheck after recrawl. Sitemap submission and Request Indexing are requests, not guarantees of indexing or ranking.
+
+A sitemap is for URL discovery; it is not a list of every keyword. Keyword visibility is driven by page content, search intent, quality, crawlability, competition and Google's systems. Do not create duplicate or thin pages just to place more keywords in a sitemap.
