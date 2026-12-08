@@ -122,3 +122,13 @@
 - Each property has a root-level static route folder and its own `sitemap.xml`. The sitemap index references those three root-level property sitemaps.
 - Legacy `/properties/<property>/` page URLs are retained as lightweight redirects to the canonical root-level routes. Internal navigation, canonical metadata, Open Graph URLs and Hotel schema IDs use the root-level URLs.
 - Property detail pages use one shared main header; the former secondary property-section bar has been removed to avoid a stacked/double-header appearance.
+
+
+## Final parent-brand identity (8 December 2026)
+
+- The sole approved Gulab Hospitality master logo is `/assets/brand/gulab-hospitality-logo.svg`.
+- Do not use experimental or reconstructed square logo variants as the master brand mark.
+- Header, footer, parent brand references, and Organization structured data must use the approved master SVG.
+- Social preview artwork: `/og-image.svg`; property preview artwork: `/assets/brand/og-cloudskape.svg`, `og-serenity-suites.svg`, and `og-desanthosh-residency.svg`.
+- Browser favicon: `/favicon.svg`, composed from the approved master logo and the existing forest-green / gold palette.
+- Approved palette remains forest green `#062a21`, forest `#104538`, gold `#c79b48`, light gold `#e8cb8d`, and ivory `#f7f2e7`.

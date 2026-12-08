@@ -193,3 +193,8 @@ These may be separate reservation/manager and Google Business contact numbers. T
 - Property detail page canonical tags, Open Graph URLs, Hotel `@id`/`url`, parent Organization `subOrganization` references, internal links and footer links must all remain aligned to the new root-level paths.
 - The shared desktop header now uses an accessible hover/focus Properties dropdown; mobile navigation lists the same three properties. The redundant property sub-navigation bar was removed.
 - WhatsApp destination numbers remain intentionally unconfigured until each destination is explicitly confirmed as WhatsApp-enabled. Existing forms must not silently route to another property or the corporate number.
+
+
+## Brand asset verification — 8 December 2026
+
+The original approved Gulab Hospitality SVG at `assets/brand/gulab-hospitality-logo.svg` remains the single master logo. Parent and property OG SVG artwork now references that logo. All canonical public pages use `/favicon.svg`; the rejected experimental square logo asset was removed. Live deployment and external social crawler rendering still require production verification.
