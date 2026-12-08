@@ -1,5 +1,11 @@
 # Gulab Hospitality — Pending Tasks
 
+## Final parent-brand identity
+- [x] Replace parent-brand header/footer logo lockups with the approved gold Gulab Hospitality SVG across all public and legacy HTML routes.
+- [x] Add responsive logo sizing and unify the site palette with the final gold/forest identity.
+- [x] Add SVG favicon and branded parent/property Open Graph artwork; update page metadata and the parent Organization logo reference.
+- [x] Preserve each property's genuine Hotel schema image while using branded social-sharing artwork for OG/Twitter previews (2026-12-08).
+
 Status is updated only when work is implemented and verified. A documented requirement is not the same as a completed implementation.
 
 ## Enquiry forms and WhatsApp routing
