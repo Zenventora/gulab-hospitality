@@ -7,7 +7,7 @@ document.addEventListener('click',event=>{
  let form=section?.querySelector('[data-enquiry-form]');
  if(!form&&isParentLink){
   const contactUrl=new URL('/contact/',location.origin);
-  if(location.pathname!=='/contact/'){location.href=contactUrl.href;return}
+  if(location.pathname!=='/contact/'){location.href=contactUrl.href+'#enquiry';return}
  }
  if(!form)return;
  event.preventDefault();
@@ -59,5 +59,6 @@ document.addEventListener('click',event=>{
   form.removeAttribute('data-modal-origin');form._ghModalMarker=null;
  };
  dialog.addEventListener('close',restore,{once:true});
-});
+});if(location.pathname==='/contact/'&&location.hash==='#enquiry'){const openParentForm=()=>{const link=document.querySelector('a[href="#enquiry"]');if(link)link.click()};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',openParentForm,{once:true});else openParentForm()}
+
 })();
