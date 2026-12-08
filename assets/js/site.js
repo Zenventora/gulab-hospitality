@@ -59,6 +59,6 @@ document.addEventListener('click',event=>{
   form.removeAttribute('data-modal-origin');form._ghModalMarker=null;
  };
  dialog.addEventListener('close',restore,{once:true});
-});if(location.pathname==='/contact/'&&location.hash==='#enquiry'){const openParentForm=()=>{const link=document.querySelector('a[href="#enquiry"]');if(link)link.click()};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',openParentForm,{once:true});else openParentForm()}
+});if(location.pathname==='/contact/'&&location.hash==='#enquiry'){const openParentForm=()=>{const opener=document.createElement('a');opener.href='#enquiry';opener.hidden=true;document.body.append(opener);opener.click();opener.remove()};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',openParentForm,{once:true});else openParentForm()}
 
 })();
