@@ -11,8 +11,8 @@ Status is updated only when work is implemented and verified. A documented requi
 ## Enquiry forms and WhatsApp routing
 
 - [ ] Replace/avoid any Google Forms guest-facing experience; implement website-native custom forms.
-- [ ] Design a clean, professional hotel-booking-style form flow with clear sections, labels, spacing and responsive layout.
-- [ ] Implement property-specific form fields for guest details, contact, dates, occupancy, rooms and message/preferences.
+- [x] Design a clean, professional hotel-booking-style stay-folio dialog with clear sections, labels, spacing and responsive desktop/mobile layout (source implementation).
+- [x] Implement property-specific form fields for guest details, contact, dates, occupancy, rooms and message/preferences.
 - [ ] Implement travel enquiry fields for destination, starting location, travel dates, duration, travellers, interests and message.
 - [ ] Configure one central routing map for the verified common and property WhatsApp destinations.
 - [ ] Route Cloudskape enquiries only to Cloudskape.
@@ -65,3 +65,17 @@ Status is updated only when work is implemented and verified. A documented requi
 - [x] Configure property-specific WhatsApp enquiry routing using the confirmed contact numbers; main/contact and Tours & Travels use the parent number.
 - [ ] Complete real-browser visual and interaction QA across desktop, tablet and mobile breakpoints.
 - [ ] Verify the correct production host is connected to `Zenventora/gulab-hospitality` and confirm live canonical routes/sitemaps after deployment.
+
+
+## Hero booking experience and page consistency — 2026-12-08
+- [x] Add a consistent check-in, check-out and guest booking strip to the corporate homepage and property collection hero banners.
+- [x] Add the same stay booking strip to Cloudskape, Serenity Suites and DeSanthosh Residency hero banners.
+- [x] Add a destination, travel date and traveller booking strip to the Tours & Travels hero.
+- [x] Connect property booking bars to each property's own stay-folio form and preserve the selected dates/guest count.
+- [x] Connect the parent booking bar to the corporate enquiry form and prefill selected dates/guest count.
+- [x] Adapt the shared enquiry dialog summary and copy for Tours & Travels enquiries.
+- [x] Convert Tours & Travels enquiry section to the same invitation-card pattern and add starting location, duration and interests fields.
+- [x] Keep the redesigned Contact page as the central parent contact experience; remove Our Story from primary desktop/mobile navigation.
+- [x] Add responsive booking-bar styles for tablet and mobile widths.
+- [ ] Complete real-browser interaction and visual QA for all booking bars, modal flows, navigation and form routing at desktop/tablet/mobile breakpoints.
+- [ ] Verify production deployment and live website behavior after the repository deploy completes.
