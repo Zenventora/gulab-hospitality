@@ -712,3 +712,27 @@ body:has(.gh-enquiry-dialog[open]){overflow:hidden}
  .gh-enquiry-dialog .form-grid{gap:9px}
  .gh-enquiry-dialog .field input,.gh-enquiry-dialog .field select{min-height:44px;padding:9px 10px}
 }
+
+/* Keep the stay-planning fields in the same intuitive sequence as the reference */
+.gh-enquiry-dialog .form-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+.gh-enquiry-dialog .form-grid>.field:nth-child(5){order:1;grid-column:span 3}
+.gh-enquiry-dialog .form-grid>.field:nth-child(6){order:2;grid-column:span 3}
+.gh-enquiry-dialog .form-grid>.field:nth-child(7){order:3;grid-column:span 2}
+.gh-enquiry-dialog .form-grid>.field:nth-child(8){order:4;grid-column:span 2}
+.gh-enquiry-dialog .form-grid>.field:nth-child(9){order:5;grid-column:span 2}
+.gh-enquiry-dialog .form-grid>.field:nth-child(1){order:6;grid-column:span 3}
+.gh-enquiry-dialog .form-grid>.field:nth-child(2){order:7;grid-column:span 3}
+.gh-enquiry-dialog .form-grid>.field:nth-child(3){order:8;grid-column:1/-1}
+.gh-enquiry-dialog .form-grid>.field:nth-child(4){order:9;grid-column:1/-1}
+.gh-enquiry-dialog .form-grid>.field:nth-child(10){order:10;grid-column:1/-1}
+.gh-enquiry-dialog .form-grid>.field:nth-child(11){order:11;grid-column:1/-1}
+@media(max-width:800px){
+ .gh-enquiry-dialog .form-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .gh-enquiry-dialog .form-grid>.field:nth-child(5),
+ .gh-enquiry-dialog .form-grid>.field:nth-child(6),
+ .gh-enquiry-dialog .form-grid>.field:nth-child(1),
+ .gh-enquiry-dialog .form-grid>.field:nth-child(2){grid-column:span 1}
+ .gh-enquiry-dialog .form-grid>.field:nth-child(7),
+ .gh-enquiry-dialog .form-grid>.field:nth-child(8),
+ .gh-enquiry-dialog .form-grid>.field:nth-child(9){grid-column:span 1}
+}
