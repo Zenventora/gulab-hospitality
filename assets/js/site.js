@@ -26,7 +26,11 @@ document.addEventListener('click',event=>{
  const property=form.dataset.property||'Gulab Hospitality';
  const route=form.dataset.route||'main';
  const propertyName=dialog.querySelector('.gh-enquiry-property-name');
+ const isTravel=route==='main'&&/Tours & Travels/i.test(property);
  propertyName.textContent=property;
+ dialog.querySelector('.gh-enquiry-aside-title').firstChild.textContent=isTravel?'Your journey with ':'Your stay at ';
+ dialog.querySelector('.gh-enquiry-aside-intro').textContent=isTravel?'Share your destination and travel plans. Our team will help you shape the journey.':'Share your plans and let our hospitality team help shape your stay.';
+ if(isTravel){dialog.querySelector('.gh-enquiry-summary > div:nth-child(1) span').textContent='Travel date';dialog.querySelector('.gh-enquiry-summary > div:nth-child(2) span').textContent='Travellers';dialog.querySelector('.gh-enquiry-summary > div:nth-child(3) span').textContent='Destination';dialog.querySelector('.gh-enquiry-estimate > span').textContent='Journey details';}
  const image=dialog.querySelector('.gh-enquiry-aside-image');
  const source=document.querySelector('.hero-media img,.property-hero img,.hero img,.home-property-tile img,main img');
  if(source){image.src=source.currentSrc||source.src;image.alt=source.alt||property+' property';image.hidden=false}else{image.hidden=true}
@@ -42,8 +46,10 @@ document.addEventListener('click',event=>{
   const data=new FormData(form);
   const checkin=data.get('checkin'),checkout=data.get('checkout');
   const rooms=data.get('rooms'),adults=data.get('adults'),children=data.get('children');
+  const travelDate=data.get('travelDate'),travellers=data.get('travellers'),destination=data.get('destination');
   let duration='—';
   if(checkin&&checkout){const days=Math.round((new Date(checkout+'T00:00:00')-new Date(checkin+'T00:00:00'))/86400000);duration=days>0?days+' Night'+(days===1?'':'s'):'Check dates'}
+  if(isTravel){dialog.querySelector('[data-summary="duration"]').textContent=travelDate||'Date to be confirmed';dialog.querySelector('[data-summary="rooms"]').textContent=travellers?(travellers+' Traveller'+(Number(travellers)===1?'':'s')):'To be confirmed';dialog.querySelector('[data-summary="guests"]').textContent=destination||'Destination to be confirmed';dialog.querySelector('[data-summary="dates"]').textContent=destination||'Share your destination';return}
   dialog.querySelector('[data-summary="duration"]').textContent=duration;
   dialog.querySelector('[data-summary="rooms"]').textContent=rooms?(rooms+' Room'+(Number(rooms)===1?'':'s')):'1 Room';
   const guestCount=(Number(adults)||0)+(Number(children)||0);
