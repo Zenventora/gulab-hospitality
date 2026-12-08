@@ -736,3 +736,39 @@ body:has(.gh-enquiry-dialog[open]){overflow:hidden}
  .gh-enquiry-dialog .form-grid>.field:nth-child(8),
  .gh-enquiry-dialog .form-grid>.field:nth-child(9){grid-column:span 1}
 }
+
+
+/* Property and parent contact sections — compact invitation that opens the shared stay-folio modal */
+.enquiry-invitation{padding-block:clamp(76px,9vw,132px);background:#f1eee3}
+.enquiry-invitation-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(340px,.82fr);gap:clamp(36px,7vw,112px);align-items:center}
+.enquiry-invitation-copy{max-width:680px}
+.enquiry-invitation-copy .eyebrow{margin-bottom:18px}
+.enquiry-invitation-copy .section-title{max-width:650px;font-size:clamp(2.5rem,5vw,4.8rem);line-height:1.04;letter-spacing:-.045em;margin:0 0 22px;color:#102c22}
+.enquiry-invitation-copy .lead{max-width:610px;color:#687067;font-size:1rem;line-height:1.85}
+.enquiry-invitation-contact{display:flex;flex-wrap:wrap;gap:9px 24px;margin-top:28px}
+.enquiry-invitation-contact a{color:#17352a;text-decoration:none;font:500 .92rem "Roboto",sans-serif}
+.enquiry-invitation-contact a:hover{color:#a17d3b;text-decoration:underline;text-underline-offset:4px}
+.enquiry-invitation-card{position:relative;padding:clamp(28px,4vw,48px);border:1px solid rgba(161,125,59,.22);border-radius:22px;background:#fffefa;box-shadow:0 18px 55px rgba(27,39,29,.07)}
+.enquiry-invitation-card:before{content:"";position:absolute;inset:0 auto 0 0;width:4px;border-radius:22px 0 0 22px;background:#c6a052}
+.enquiry-invitation-card>.eyebrow{color:#967744;font-size:.66rem;letter-spacing:.22em;font-weight:700}
+.enquiry-invitation-card h3{max-width:420px;margin:16px 0 12px;color:#102c22;font:500 clamp(1.55rem,2.5vw,2.15rem)/1.2 "Poppins",sans-serif}
+.enquiry-invitation-card>p:not(.enquiry-invitation-note){margin:0;color:#73776e;font:400 .92rem/1.75 "Roboto",sans-serif}
+.enquiry-invitation-button{display:flex;align-items:center;justify-content:space-between;gap:18px;width:100%;margin-top:26px;padding:17px 21px;border:0;border-radius:9px;background:#c5a052;color:#102c22;text-decoration:none;font:700 .78rem "Roboto",sans-serif;letter-spacing:.08em;text-transform:uppercase;transition:background .2s,transform .2s}
+.enquiry-invitation-button:hover{background:#d2b36f;transform:translateY(-2px)}
+.enquiry-invitation-note{margin:14px 0 0;color:#85877d;font:400 .76rem/1.6 "Roboto",sans-serif}
+@media(max-width:850px){
+ .enquiry-invitation{padding-block:66px}
+ .enquiry-invitation-grid{grid-template-columns:1fr;gap:30px}
+ .enquiry-invitation-copy{max-width:720px}
+ .enquiry-invitation-copy .section-title{font-size:clamp(2.3rem,7vw,3.5rem)}
+ .enquiry-invitation-card{max-width:640px}
+}
+@media(max-width:520px){
+ .enquiry-invitation{padding-block:54px}
+ .enquiry-invitation-grid{gap:24px}
+ .enquiry-invitation-copy .section-title{font-size:2.35rem}
+ .enquiry-invitation-copy .lead{font-size:.9rem;line-height:1.75}
+ .enquiry-invitation-contact{flex-direction:column;gap:10px}
+ .enquiry-invitation-card{padding:25px 22px;border-radius:16px}
+ .enquiry-invitation-button{padding:15px 17px}
+}
