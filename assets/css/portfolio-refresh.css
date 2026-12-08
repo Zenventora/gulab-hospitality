@@ -639,3 +639,76 @@ h1,h2,h3,h4,h5,h6,
 .cta-band h2,.home-property-tile span{
   font-family:"Poppins",sans-serif;
 }
+
+
+/* Split stay-folio enquiry experience shared by the parent brand and all properties */
+.gh-enquiry-dialog{width:min(94vw,1288px);max-width:1288px;height:min(94dvh,1000px);max-height:min(94dvh,1000px);padding:0;border:1px solid rgba(197,161,90,.3);border-radius:26px;background:#f5f1e7;color:#152c23;box-shadow:0 32px 110px rgba(0,0,0,.42);overflow:hidden}
+.gh-enquiry-dialog::backdrop{background:rgba(2,17,12,.78);backdrop-filter:blur(8px)}
+.gh-enquiry-layout{display:grid;grid-template-columns:minmax(300px,.82fr) minmax(0,1.18fr);height:100%;min-height:0}
+.gh-enquiry-aside{display:flex;flex-direction:column;min-height:0;padding:clamp(26px,3.2vw,48px);background:#eee9dc;overflow:auto}
+.gh-enquiry-aside-kicker,.gh-enquiry-policy .eyebrow{font-size:.67rem;letter-spacing:.24em;font-weight:700;color:#967744}
+.gh-enquiry-aside-title{font:500 clamp(1.7rem,2.5vw,2.45rem)/1.14 "Poppins",sans-serif;color:#102c22;margin:16px 0 8px}
+.gh-enquiry-aside-intro{font:400 .92rem/1.65 "Roboto",sans-serif;color:#687067;margin:0 0 22px}
+.gh-enquiry-aside-image{display:block;width:100%;height:clamp(155px,22vh,250px);object-fit:cover;border-radius:16px;margin:0 0 22px;background:#d9d5c9}
+.gh-enquiry-aside-image[hidden]{display:none}
+.gh-enquiry-summary{border-top:1px solid #d6d0c2;border-bottom:1px solid #d6d0c2;padding:15px 0;display:grid;gap:13px}
+.gh-enquiry-summary>div{display:flex;justify-content:space-between;gap:14px;align-items:center;font:400 .88rem "Roboto",sans-serif;color:#62685f}
+.gh-enquiry-summary strong{font-weight:600;color:#17352a;text-align:right}
+.gh-enquiry-estimate{padding:18px 0 8px;display:grid;gap:8px}
+.gh-enquiry-estimate>span{font:500 1.15rem "Poppins",sans-serif;color:#17352a}
+.gh-enquiry-estimate>strong{font:600 .9rem "Roboto",sans-serif;color:#967744}
+.gh-enquiry-estimate p,.gh-enquiry-assurance p{margin:0;color:#85877d;font:400 .78rem/1.65 "Roboto",sans-serif}
+.gh-enquiry-assurance{margin-top:auto;padding:16px;border:1px solid #ded8ca;border-radius:15px;background:#f9f7f0}
+.gh-enquiry-assurance strong{display:block;color:#81642e;font:600 .87rem "Roboto",sans-serif;margin-bottom:8px}
+.gh-enquiry-main{position:relative;display:flex;flex-direction:column;min-height:0;padding:clamp(28px,3.5vw,52px);overflow:auto;background:#f7f4ec}
+.gh-enquiry-close{position:absolute;right:24px;top:22px;z-index:3;display:grid;place-items:center;width:42px;height:42px;border:1px solid #deded6;border-radius:50%;background:#fff;color:#4d5b53;font:300 1.65rem/1 "Roboto",sans-serif;cursor:pointer;transition:background .2s,transform .2s}
+.gh-enquiry-close:hover{background:#e9e5d9;transform:rotate(90deg)}
+.gh-enquiry-main-heading{padding:0 54px 20px 0}
+.gh-enquiry-main-heading h2{font:500 clamp(1.8rem,2.6vw,2.5rem)/1.15 "Poppins",sans-serif;color:#102c22;margin:13px 0 8px}
+.gh-enquiry-main-heading p{font:400 .9rem/1.6 "Roboto",sans-serif;color:#73776e;margin:0}
+.gh-enquiry-dialog .enquiry-panel{width:100%;padding:0;border:0;border-radius:0;box-shadow:none;background:transparent}
+.gh-enquiry-dialog .form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 14px}
+.gh-enquiry-dialog .field{min-width:0;display:flex;flex-direction:column;gap:7px}
+.gh-enquiry-dialog .field.full{grid-column:1/-1}
+.gh-enquiry-dialog .field label{font:600 .63rem "Roboto",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#806b42}
+.gh-enquiry-dialog .field input,.gh-enquiry-dialog .field select,.gh-enquiry-dialog .field textarea{width:100%;min-width:0;min-height:52px;padding:13px 15px;border:1px solid #deded8;border-radius:12px;background:#fff;color:#172d24;font:400 .92rem "Roboto",sans-serif;outline:none;transition:border-color .2s,box-shadow .2s}
+.gh-enquiry-dialog .field input:focus,.gh-enquiry-dialog .field select:focus,.gh-enquiry-dialog .field textarea:focus{border-color:#a8894c;box-shadow:0 0 0 3px rgba(168,137,76,.13)}
+.gh-enquiry-dialog .field textarea{min-height:92px;resize:vertical}
+.gh-enquiry-dialog .field button{width:100%;min-height:54px;border:0;border-radius:999px;background:#0d2c22;color:#fff;font:600 .88rem "Roboto",sans-serif;letter-spacing:.02em}
+.gh-enquiry-dialog .field button:hover{background:#1c4938}
+.gh-enquiry-dialog .form-note{margin:10px 0 0;color:#85877d;font:400 .75rem/1.65 "Roboto",sans-serif}
+.gh-enquiry-dialog .status-message{margin-top:9px;padding:10px 13px;border-left:3px solid #c5a15a;border-radius:5px;background:#eee9dc;color:#536055;font:400 .76rem/1.5 "Roboto",sans-serif}
+.gh-enquiry-policy{margin-top:18px;padding:15px 17px;border:1px solid #e1ddd2;border-radius:13px;background:#fbfaf6}
+.gh-enquiry-policy p{margin:7px 0 0;color:#74786f;font:400 .77rem/1.65 "Roboto",sans-serif}
+body:has(.gh-enquiry-dialog[open]){overflow:hidden}
+@media(max-width:800px){
+ .gh-enquiry-dialog{width:calc(100vw - 16px);height:calc(100dvh - 16px);max-height:calc(100dvh - 16px);border-radius:18px}
+ .gh-enquiry-layout{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr);overflow:hidden}
+ .gh-enquiry-aside{padding:18px 20px 15px;display:grid;grid-template-columns:1fr 112px;column-gap:14px;align-items:start;overflow:visible}
+ .gh-enquiry-aside-kicker,.gh-enquiry-aside-title,.gh-enquiry-aside-intro{grid-column:1}
+ .gh-enquiry-aside-kicker{font-size:.58rem}
+ .gh-enquiry-aside-title{font-size:1.35rem;margin:7px 0 4px}
+ .gh-enquiry-aside-intro{font-size:.75rem;line-height:1.4;margin:0}
+ .gh-enquiry-aside-image{grid-column:2;grid-row:1/4;height:100px;margin:0;border-radius:10px}
+ .gh-enquiry-summary,.gh-enquiry-estimate,.gh-enquiry-assurance{display:none}
+ .gh-enquiry-main{padding:20px 20px 22px;overflow:auto}
+ .gh-enquiry-main-heading{padding:0 48px 15px 0}
+ .gh-enquiry-main-heading h2{font-size:1.65rem;margin:8px 0 5px}
+ .gh-enquiry-main-heading p{font-size:.78rem}
+ .gh-enquiry-close{top:16px;right:16px;width:36px;height:36px}
+ .gh-enquiry-dialog .form-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+ .gh-enquiry-dialog .field input,.gh-enquiry-dialog .field select{min-height:47px;padding:11px 12px;font-size:.86rem}
+ .gh-enquiry-dialog .field textarea{min-height:75px}
+ .gh-enquiry-dialog .field.full{grid-column:1/-1}
+ .gh-enquiry-dialog .field label{font-size:.57rem}
+ .gh-enquiry-policy{margin-top:12px;padding:11px 13px}
+ .gh-enquiry-policy p{font-size:.7rem}
+}
+@media(max-width:420px){
+ .gh-enquiry-aside{grid-template-columns:1fr 88px;padding:15px 16px 12px}
+ .gh-enquiry-aside-title{font-size:1.18rem}
+ .gh-enquiry-aside-image{height:86px}
+ .gh-enquiry-main{padding:16px}
+ .gh-enquiry-dialog .form-grid{gap:9px}
+ .gh-enquiry-dialog .field input,.gh-enquiry-dialog .field select{min-height:44px;padding:9px 10px}
+}
