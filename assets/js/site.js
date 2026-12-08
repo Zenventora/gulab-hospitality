@@ -1,21 +1,35 @@
 (()=>{const header=document.querySelector('.site-header');const toggle=document.querySelector('.menu-toggle');const mobile=document.querySelector('.mobile-nav');const onScroll=()=>{if(header)header.classList.toggle('scrolled',window.scrollY>30)};window.addEventListener('scroll',onScroll,{passive:true});onScroll();if(toggle&&mobile){const icon=(open)=>open?'<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 5l14 14M19 5L5 19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>':'<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';const setMenu=(open)=>{mobile.classList.toggle('open',open);document.body.classList.toggle('menu-open',open);toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Close navigation menu':'Open navigation menu');toggle.innerHTML=icon(open)};toggle.innerHTML=icon(false);toggle.addEventListener('click',()=>setMenu(!mobile.classList.contains('open')));mobile.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));document.addEventListener('keydown',e=>{if(e.key==='Escape'&&mobile.classList.contains('open')){setMenu(false);toggle.focus()}});window.addEventListener('resize',()=>{if(window.innerWidth>900)setMenu(false)},{passive:true})}const reveal=()=>{const els=document.querySelectorAll('.reveal');if(!('IntersectionObserver'in window)){els.forEach(e=>e.classList.add('is-visible'));return}const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-visible');io.unobserve(e.target)}}),{threshold:.12});els.forEach(e=>io.observe(e))};reveal();const galleryImages=[...document.querySelectorAll('.gallery-grid img')];if(galleryImages.length){const dialog=document.createElement('dialog');dialog.className='gallery-lightbox';dialog.setAttribute('aria-label','Image gallery');dialog.innerHTML='<button class="lightbox-close" type="button" aria-label="Close image viewer">×</button><button class="lightbox-prev" type="button" aria-label="Previous image">‹</button><figure><img alt=""><figcaption></figcaption></figure><button class="lightbox-next" type="button" aria-label="Next image">›</button>';document.body.append(dialog);const img=dialog.querySelector('img'),caption=dialog.querySelector('figcaption');let index=0;const show=i=>{index=(i+galleryImages.length)%galleryImages.length;const source=galleryImages[index];img.src=source.currentSrc||source.src;img.alt=source.alt||'Property photograph';caption.textContent=source.alt||'Property photograph'};galleryImages.forEach((source,i)=>{source.tabIndex=0;source.setAttribute('role','button');source.setAttribute('aria-label','Open image: '+(source.alt||'Property photograph'));source.addEventListener('click',()=>{show(i);dialog.showModal()});source.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show(i);dialog.showModal()}})});dialog.querySelector('.lightbox-close').addEventListener('click',()=>dialog.close());dialog.querySelector('.lightbox-prev').addEventListener('click',()=>show(index-1));dialog.querySelector('.lightbox-next').addEventListener('click',()=>show(index+1));dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});dialog.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(index-1);if(e.key==='ArrowRight')show(index+1)})}const homeHero=document.querySelector('.home-page .hero-media img');if(homeHero){const slides=[{src:'/images/cloudskype/FACADE-20261205T053429Z-1-001/FACADE/5.avif',name:'Cloudskape',alt:'Cloudskape property exterior'},{src:'/images/cloudskype/FACADE-20261205T053429Z-1-001/FACADE/2.avif',name:'Cloudskape',alt:'Cloudskape property view'},{src:'/images/cloudskype/FACADE-20261205T053429Z-1-001/FACADE/7.avif',name:'Cloudskape',alt:'Cloudskape hospitality property'},{src:'/images/serenity%20suites/room/serenityimg3.jpeg',name:'Serenity Suites',alt:'Serenity Suites accommodation'},{src:'/images/serenity%20suites/room/serenityimg2.jpeg',name:'Serenity Suites',alt:'Serenity Suites room'},{src:'/images/serenity%20suites/room/serenityimg4.jpeg',name:'Serenity Suites',alt:'Serenity Suites stay'},{src:'/images/DeSanthosh%20Residency/DeSanthosh%20Residency/Room%20Photos/Suite%20Room%2001.jpg',name:'DeSanthosh Residency',alt:'DeSanthosh Residency suite room'},{src:'/images/DeSanthosh%20Residency/DeSanthosh%20Residency/Room%20Photos/Deluxe%20Room%2001.jpg',name:'DeSanthosh Residency',alt:'DeSanthosh Residency deluxe room'},{src:'/images/DeSanthosh%20Residency/DeSanthosh%20Residency/Room%20Photos/Reception.jpg',name:'DeSanthosh Residency',alt:'DeSanthosh Residency reception'}];let slideIndex=0;const label=document.createElement('span');label.className='hero-property-label';label.setAttribute('aria-live','polite');label.textContent=slides[0].name;const caption=document.querySelector('.home-page .hero-caption');if(caption)caption.insertAdjacentElement('beforebegin',label);if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){slides.slice(1).forEach(slide=>{const preload=new Image();preload.src=slide.src});const changeSlide=()=>{const nextIndex=(slideIndex+1)%slides.length;const slide=slides[nextIndex];const preload=new Image();preload.onload=()=>{homeHero.classList.add('hero-slide-changing');window.setTimeout(()=>{homeHero.src=slide.src;homeHero.alt=slide.alt;requestAnimationFrame(()=>homeHero.classList.remove('hero-slide-changing'))},350)};preload.src=slide.src;slideIndex=nextIndex;label.textContent=slide.name};window.setInterval(changeSlide,6000)}};document.querySelectorAll('[data-enquiry-form]').forEach(form=>form.addEventListener('submit',e=>{e.preventDefault();if(!form.reportValidity())return;const data=new FormData(form);const cfg=window.GULAB_CONFIG||{};const fields=[['Name',data.get('name')],['Mobile',data.get('phone')],['Email',data.get('email')],['Enquiry type',data.get('enquiryType')||'General enquiry'],['Property / service',form.dataset.property||'Not specified'],['Check-in',data.get('checkin')],['Check-out',data.get('checkout')],['Adults',data.get('adults')],['Children',data.get('children')],['Rooms',data.get('rooms')],['Destination',data.get('destination')],['Travel date',data.get('travelDate')],['Duration',data.get('duration')],['Starting location',data.get('startLocation')],['Travellers',data.get('travellers')],['Interests',data.get('interests')],['Message',data.get('message')],['Source website',form.dataset.brand||'Gulab Hospitality'],['Source page',location.pathname],['Form',form.dataset.formName||'Website enquiry'],['Submitted at',new Date().toLocaleString('en-IN',{timeZone:'Asia/Kolkata'})]];const message='NEW WEBSITE ENQUIRY\n\n'+fields.filter(x=>x[1]!==null&&x[1]!==undefined&&String(x[1]).trim()!=='').map(x=>x[0]+': '+x[1]).join('\n');const phone=cfg.whatsapp?.[form.dataset.route||'main'];const status=form.querySelector('.status-message');if(!phone){if(status)status.textContent='The enquiry destination is not configured yet. Please use the phone or email contact shown on this page. No message has been sent.';return}const url='https://wa.me/'+String(phone).replace(/\D/g,'')+'?text='+encodeURIComponent(message);window.open(url,'_blank','noopener,noreferrer');if(status)status.textContent='WhatsApp opened with your enquiry details. Review the message and press Send. Your enquiry is not confirmed until the team responds.'}))
 document.addEventListener('click',event=>{
- const trigger=event.target.closest('a[href="#enquiry"]');
+ const trigger=event.target.closest('a[href="#enquiry"],a[href="/contact/"],a[href="/contact/#enquiry"]');
  if(!trigger)return;
- const section=document.querySelector('#enquiry');
- const form=section?.querySelector('[data-enquiry-form]');
+ const isParentLink=trigger.getAttribute('href')==='/contact/'||trigger.getAttribute('href')==='/contact/#enquiry';
+ let section=document.querySelector('#enquiry');
+ let form=section?.querySelector('[data-enquiry-form]');
+ if(!form&&isParentLink){
+  const contactUrl=new URL('/contact/',location.origin);
+  if(location.pathname!=='/contact/'){location.href=contactUrl.href;return}
+ }
  if(!form)return;
  event.preventDefault();
  let dialog=document.querySelector('.gh-enquiry-dialog');
  if(!dialog){
   dialog=document.createElement('dialog');
   dialog.className='gh-enquiry-dialog';
-  dialog.setAttribute('aria-label','Send a property enquiry');
-  dialog.innerHTML='<div class="gh-enquiry-shell"><div class="gh-enquiry-heading"><div><span class="eyebrow">PLAN YOUR STAY</span><h2>Send us your enquiry</h2><p>Share your details and the property team will follow up with you.</p></div><button class="gh-enquiry-close" type="button" aria-label="Close enquiry form">×</button></div><div class="gh-enquiry-form-slot"></div></div>';
+  dialog.setAttribute('aria-label','Plan your stay and send an enquiry');
+  dialog.innerHTML='<div class="gh-enquiry-layout"><aside class="gh-enquiry-aside"><div class="gh-enquiry-aside-kicker">STAY FOLIO</div><h2 class="gh-enquiry-aside-title">Your stay at <span class="gh-enquiry-property-name">Gulab Hospitality</span></h2><p class="gh-enquiry-aside-intro">Share your plans and let our hospitality team help shape your stay.</p><img class="gh-enquiry-aside-image" alt="" /><div class="gh-enquiry-summary"><div><span>Duration of stay</span><strong data-summary="duration">—</strong></div><div><span>Rooms</span><strong data-summary="rooms">1 Room</strong></div><div><span>Guests</span><strong data-summary="guests">To be confirmed</strong></div></div><div class="gh-enquiry-estimate"><span>Stay details</span><strong data-summary="dates">Choose your dates</strong><p>Availability and final rates are confirmed by the property team.</p></div><div class="gh-enquiry-assurance"><strong>♧ &nbsp; Concierge assurance</strong><p>Your enquiry is reviewed by the relevant team. No reservation is confirmed until availability and details are verified.</p></div></aside><section class="gh-enquiry-main"><button class="gh-enquiry-close" type="button" aria-label="Close enquiry form">×</button><div class="gh-enquiry-main-heading"><span class="eyebrow">PLAN YOUR STAY</span><h2>Send us your enquiry</h2><p>Tell us a little about your visit. Our team will get back to you.</p></div><div class="gh-enquiry-form-slot"></div><div class="gh-enquiry-policy"><span class="eyebrow">A NOTE FROM OUR TEAM</span><p>Sending an enquiry does not confirm a reservation. The property team will confirm availability, applicable rates and the next steps with you.</p></div></section></div>';
   document.body.append(dialog);
   dialog.querySelector('.gh-enquiry-close').addEventListener('click',()=>dialog.close());
   dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
+  dialog.addEventListener('keydown',e=>{if(e.key==='Escape')dialog.close()});
  }
+ const property=form.dataset.property||'Gulab Hospitality';
+ const route=form.dataset.route||'main';
+ const propertyName=dialog.querySelector('.gh-enquiry-property-name');
+ propertyName.textContent=property;
+ const image=dialog.querySelector('.gh-enquiry-aside-image');
+ const source=document.querySelector('.hero-media img,.property-hero img,.hero img,.home-property-tile img,main img');
+ if(source){image.src=source.currentSrc||source.src;image.alt=source.alt||property+' property';image.hidden=false}else{image.hidden=true}
+ dialog.querySelector('.gh-enquiry-aside-title').setAttribute('aria-label','Your stay at '+property);
  if(!form.dataset.modalOrigin){
   const marker=document.createComment('Gulab enquiry form position');
   form.parentNode.insertBefore(marker,form);
@@ -23,15 +37,26 @@ document.addEventListener('click',event=>{
   form._ghModalMarker=marker;
  }
  dialog.querySelector('.gh-enquiry-form-slot').append(form);
- if(typeof dialog.showModal==='function')dialog.showModal();
- else dialog.setAttribute('open','');
- const first=form.querySelector('input,select,textarea,button');
- if(first)first.focus();
+ const updateSummary=()=>{
+  const data=new FormData(form);
+  const checkin=data.get('checkin'),checkout=data.get('checkout');
+  const rooms=data.get('rooms'),adults=data.get('adults'),children=data.get('children');
+  let duration='—';
+  if(checkin&&checkout){const days=Math.round((new Date(checkout+'T00:00:00')-new Date(checkin+'T00:00:00'))/86400000);duration=days>0?days+' Night'+(days===1?'':'s'):'Check dates'}
+  dialog.querySelector('[data-summary="duration"]').textContent=duration;
+  dialog.querySelector('[data-summary="rooms"]').textContent=rooms?(rooms+' Room'+(Number(rooms)===1?'':'s')):'1 Room';
+  const guestCount=(Number(adults)||0)+(Number(children)||0);
+  dialog.querySelector('[data-summary="guests"]').textContent=guestCount?guestCount+' Guest'+(guestCount===1?'':'s'):'To be confirmed';
+  dialog.querySelector('[data-summary="dates"]').textContent=checkin&&checkout?checkin+' — '+checkout:'Choose your dates';
+ };
+ if(!form.dataset.summaryBound){form.addEventListener('input',updateSummary);form.addEventListener('change',updateSummary);form.dataset.summaryBound='true'}
+ updateSummary();
+ if(typeof dialog.showModal==='function')dialog.showModal();else dialog.setAttribute('open','');
+ const first=form.querySelector('input,select,textarea,button');if(first)first.focus();
  const restore=()=>{
   const marker=form._ghModalMarker;
   if(marker?.parentNode){marker.parentNode.insertBefore(form,marker);marker.remove()}
-  form.removeAttribute('data-modal-origin');
-  form._ghModalMarker=null;
+  form.removeAttribute('data-modal-origin');form._ghModalMarker=null;
  };
  dialog.addEventListener('close',restore,{once:true});
 });
