@@ -101,7 +101,7 @@
 - Confirm legal operating entity, privacy contact and final legal wording.
 - Confirm property addresses, map pins, amenities, room inventory, check-in/policies and review URLs.
 - Verify social profile URLs for each property and Tours & Travels.
-- Approve final logo master, favicons and social share artwork.
+- [x] Approve and implement final logo master, favicon and branded social share artwork (2026-12-08).
 - Confirm common, property-specific and travel WhatsApp destinations and WhatsApp capability.
 - Implement and test the booking-style custom forms and correct per-brand WhatsApp routing, including complete message contents and error states.
 - Implement/test secure lead persistence, spam controls, analytics consent and retention where required.
