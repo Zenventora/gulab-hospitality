@@ -899,3 +899,41 @@ body:has(.gh-enquiry-dialog[open]){overflow:hidden}
 .hero-booking-field:focus-within{border-color:#c9ad72;box-shadow:0 0 0 2px rgba(201,173,114,.18)}
 .hero-booking-field input[type="date"]:focus-visible,.hero-booking-field select:focus-visible{outline:0}
 @media(max-width:600px){.hero-content>.hero-booking-bar,.property-hero .hero-content>.hero-booking-bar,.page-editorial-hero .container>.hero-booking-bar{margin-top:19px}}
+
+
+/* Refined property-menu chevron: crisp, aligned and consistent across headers */
+.nav-dropdown-trigger{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+}
+.nav-dropdown-trigger > span[aria-hidden="true"]{
+  display:inline-block;
+  width:8px;
+  height:8px;
+  flex:0 0 8px;
+  margin: -4px 1px 0 0;
+  padding:0;
+  border:0;
+  border-right:1.6px solid currentColor;
+  border-bottom:1.6px solid currentColor;
+  font-size:0;
+  line-height:0;
+  transform:rotate(45deg);
+  transform-origin:center;
+  transition:transform .22s ease, color .22s ease;
+  opacity:.9;
+}
+.nav-dropdown:hover .nav-dropdown-trigger > span[aria-hidden="true"],
+.nav-dropdown:focus-within .nav-dropdown-trigger > span[aria-hidden="true"]{
+  transform:rotate(225deg);
+  color:var(--gold-light);
+}
+.nav-dropdown-trigger:focus-visible{
+  outline:2px solid var(--gold-light);
+  outline-offset:6px;
+  border-radius:2px;
+}
+@media(prefers-reduced-motion:reduce){
+  .nav-dropdown-trigger > span[aria-hidden="true"]{transition:none}
+}
