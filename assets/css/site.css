@@ -46,3 +46,31 @@ html, body { max-width: 100%; overflow-x: clip; }
 
 /* Header/navigation correction: keep the mobile menu hidden until explicitly opened. */
 .mobile-nav{display:none}.main-nav{white-space:nowrap;line-height:1.25}.main-nav>a{display:inline-flex;align-items:center;white-space:nowrap;line-height:1.25}.nav-shell{min-width:0}.brand-lockup,.property-brand-lockup{flex-shrink:0}.main-nav{flex:0 1 auto;min-width:0}.nav-action{flex-shrink:0}@media(min-width:901px){.mobile-nav{display:none!important}.main-nav{gap:clamp(12px,1.65vw,26px)}.main-nav>a{font-size:clamp(.58rem,.62vw,.68rem);letter-spacing:.1em}}@media(max-width:1100px) and (min-width:901px){.nav-shell{gap:18px}.brand-lockup,.property-brand-lockup{min-width:0}.main-nav{gap:12px}}
+
+/* Reliable mobile navigation drawer: viewport-fixed, independently scrollable, above all page content. */
+@media (max-width: 900px) {
+  .site-header { z-index: 1100; }
+  .site-header .nav-shell { position: relative; z-index: 1102; }
+  .site-header .menu-toggle { position: relative; z-index: 1103; min-width: 44px; min-height: 44px; touch-action: manipulation; }
+  body > .mobile-nav {
+    display: none;
+    position: fixed !important;
+    inset: var(--mobile-nav-top, 76px) 0 0 !important;
+    z-index: 1101 !important;
+    width: 100%;
+    height: auto;
+    max-height: none;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+    touch-action: pan-y;
+    padding: 18px 24px max(28px, env(safe-area-inset-bottom));
+    background: #08271efc;
+    flex-direction: column;
+    align-items: stretch;
+  }
+  body > .mobile-nav.open { display: flex !important; }
+  body.menu-open { overflow: hidden; }
+  body.menu-open .site-header.scrolled { backdrop-filter: none; -webkit-backdrop-filter: none; }
+}
