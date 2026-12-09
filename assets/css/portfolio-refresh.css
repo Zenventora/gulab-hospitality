@@ -880,3 +880,22 @@ body:has(.gh-enquiry-dialog[open]){overflow:hidden}
  .property-hero-secondary{margin-top:12px}
 }
 @media(prefers-reduced-motion:reduce){.hero-booking-bar>button{transition:none}}
+
+
+/* Hero hierarchy: heading, short description, then the single primary enquiry action */
+.home-hero-actions,.property-hero-secondary{display:none!important}
+.hero-content>h1,.property-hero .hero-content>h1{margin-bottom:16px}
+.hero-content>.hero-copy,.property-hero .hero-content>.hero-copy{margin-top:14px;margin-bottom:0}
+.hero-content>.hero-booking-bar,.property-hero .hero-content>.hero-booking-bar{margin-top:22px}
+.page-editorial-hero .container>h1{margin-bottom:16px}
+.page-editorial-hero .container>.hero-copy,.page-editorial-hero .container>p{margin-top:14px;margin-bottom:0}
+.page-editorial-hero .container>.hero-booking-bar{margin-top:22px}
+
+/* Make the complete date and guest field surfaces interactive, not just native icons */
+.hero-booking-field{cursor:pointer;position:relative;isolation:isolate}
+.hero-booking-field input[type="date"],.hero-booking-field select{display:block;position:relative;z-index:1;width:100%;min-height:25px;cursor:pointer;pointer-events:auto;touch-action:manipulation}
+.hero-booking-field input[type="date"]::-webkit-calendar-picker-indicator{cursor:pointer;opacity:.9;padding:3px}
+.hero-booking-field select{appearance:none;-webkit-appearance:none;padding-right:25px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23c9ad72' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 2px center;background-size:15px}
+.hero-booking-field:focus-within{border-color:#c9ad72;box-shadow:0 0 0 2px rgba(201,173,114,.18)}
+.hero-booking-field input[type="date"]:focus-visible,.hero-booking-field select:focus-visible{outline:0}
+@media(max-width:600px){.hero-content>.hero-booking-bar,.property-hero .hero-content>.hero-booking-bar,.page-editorial-hero .container>.hero-booking-bar{margin-top:19px}}
