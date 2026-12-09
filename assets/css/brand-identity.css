@@ -39,7 +39,7 @@
   .mobile-nav.open { display: flex !important; }
   .mobile-nav a { display: flex; align-items: center; min-height: 52px; padding: 14px 4px; border-bottom: 1px solid rgba(255,255,255,.14); color: #fff; font-size: .82rem; letter-spacing: .09em; }
   .mobile-nav .mobile-property-link { padding-left: 22px; color: #e8cb8d; font-size: .76rem; }
-  body.menu-open { overflow: hidden; touch-action: none; }
+  body.menu-open { overflow: hidden; }
 }
 @media (max-width: 380px) {
   .nav-shell { padding-inline: 12px; }
