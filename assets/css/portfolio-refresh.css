@@ -937,3 +937,25 @@ body:has(.gh-enquiry-dialog[open]){overflow:hidden}
 @media(prefers-reduced-motion:reduce){
   .nav-dropdown-trigger > span[aria-hidden="true"]{transition:none}
 }
+
+
+/* Booking form fixes: premium guest picker, reliable form order and date affordances. */
+.gh-enquiry-dialog .form-grid>.field:last-child{order:12;grid-column:1/-1}
+.gh-enquiry-dialog .field input[type="date"]{color-scheme:light}
+.gh-enquiry-dialog .field input[type="date"]:invalid{border-color:#b66b58}
+.hero-booking-field{overflow:visible}
+.booking-custom-select{position:relative;width:100%;min-width:0}
+.booking-custom-select-trigger{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:28px;padding:0 24px 0 0;border:0;background:transparent;color:#f7f4eb;text-align:left;font:400 .94rem "Roboto",sans-serif;cursor:pointer}
+.booking-custom-select-trigger:after{content:"";position:absolute;right:2px;top:50%;width:8px;height:8px;border-right:1.5px solid #c9ad72;border-bottom:1.5px solid #c9ad72;transform:translateY(-70%) rotate(45deg);pointer-events:none}
+.booking-custom-select-trigger:focus-visible{outline:2px solid #e8cb8d;outline-offset:4px;border-radius:3px}
+.booking-custom-select-list{position:absolute;top:calc(100% + 12px);left:-12px;right:-12px;z-index:1200;max-height:min(320px,45vh);overflow:auto;padding:7px;border:1px solid rgba(199,155,72,.55);border-radius:12px;background:#f7f2e7;box-shadow:0 18px 42px rgba(0,0,0,.28)}
+.booking-custom-select-list[hidden]{display:none}
+.booking-custom-select-option{display:flex;align-items:center;width:100%;min-height:44px;padding:10px 13px;border:0;border-radius:7px;background:transparent;color:#173126;text-align:left;font:500 .92rem "Roboto",sans-serif;cursor:pointer}
+.booking-custom-select-option:hover,.booking-custom-select-option:focus-visible{outline:0;background:#e9e1cf}
+.booking-custom-select-option[aria-selected="true"]{background:#e5d8b8;color:#082b20;font-weight:700}
+.booking-native-select{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important;opacity:0!important;pointer-events:none!important}
+@media(max-width:600px){
+ .booking-custom-select-trigger{font-size:.84rem;min-height:26px}
+ .booking-custom-select-list{left:-10px;right:-10px;max-height:42vh}
+ .booking-custom-select-option{min-height:46px;font-size:.9rem}
+}
