@@ -29,7 +29,6 @@ const setDatePair=(form,requirePair=false)=>{
   return true;
  };
 };
-const customBookingSelects=[];
 document.querySelectorAll('.hero-booking-bar select[name="adults"]').forEach(select=>{
  if(select.dataset.customized)return;select.dataset.customized='true';
  const wrap=document.createElement('div');wrap.className='booking-custom-select';
@@ -43,7 +42,7 @@ document.querySelectorAll('.hero-booking-bar select[name="adults"]').forEach(sel
  list.addEventListener('keydown',event=>{const current=options.indexOf(document.activeElement);if(event.key==='Escape'){event.preventDefault();close();trigger.focus()}else if(event.key==='ArrowDown'){event.preventDefault();options[Math.min(options.length-1,current+1)]?.focus()}else if(event.key==='ArrowUp'){event.preventDefault();if(current<=0){close();trigger.focus()}else options[current-1]?.focus()}});
  document.addEventListener('click',event=>{if(!wrap.contains(event.target))close()});
  select.addEventListener('change',refresh);
- select.classList.add('booking-native-select');select.parentNode.insertBefore(wrap,select);wrap.append(trigger,list,select);refresh();
+ select.classList.add('booking-native-select');select.tabIndex=-1;select.setAttribute('aria-hidden','true');select.parentNode.insertBefore(wrap,select);wrap.append(trigger,list,select);refresh();
 });
 document.querySelectorAll('[data-quick-booking]').forEach(quick=>{
  const checkDates=setDatePair(quick,true);
