@@ -6,7 +6,7 @@ const setDatePair=(form,requirePair=false)=>{
  const checkin=form.elements.namedItem('checkin'),checkout=form.elements.namedItem('checkout'),travelDate=form.elements.namedItem('travelDate');
  const today=localToday();
  if(travelDate){travelDate.min=today;travelDate.setCustomValidity('')}
- if(!checkin||!checkout)return;
+ if(!checkin||!checkout){return ()=>{if(travelDate&&travelDate.value&&travelDate.value<today){travelDate.setCustomValidity('Travel date cannot be in the past.');return false}return true}}
  checkin.min=today;
  const sync=()=>{
   const minCheckout=checkin.value?addIsoDays(checkin.value,1):addIsoDays(today,1);
@@ -50,7 +50,7 @@ document.querySelectorAll('[data-quick-booking]').forEach(quick=>{
  quick.addEventListener('submit',event=>{
   event.preventDefault();
   const values=new FormData(quick),kind=quick.dataset.quickKind;
-  if(!checkDates()||!quick.reportValidity())return;
+  const datesValid=checkDates();if(!quick.reportValidity()||!datesValid)return;
   if(kind==='parent'){const params=new URLSearchParams();['checkin','checkout','adults'].forEach(key=>{const value=values.get(key);if(value)params.set(key,value)});location.href='/contact/?'+params.toString()+'#enquiry';return}
   const section=document.querySelector(kind==='travel'?'#travel-enquiry':'#enquiry');
   const target=section?.querySelector('[data-enquiry-form]');if(!target)return;
@@ -64,7 +64,7 @@ document.querySelectorAll('[data-enquiry-form]').forEach(form=>{
  const checkDates=setDatePair(form,false);
  form.addEventListener('submit',e=>{
   e.preventDefault();
-  if(!checkDates()||!form.reportValidity()){const status=form.querySelector('.status-message');if(status)status.textContent='Please check your travel dates. Past dates are unavailable and check-out must be after check-in.';return}
+  const datesValid=checkDates();if(!form.reportValidity()||!datesValid){const status=form.querySelector('.status-message');if(status)status.textContent='Please check your travel dates. Past dates are unavailable and check-out must be after check-in.';return}
   const data=new FormData(form),cfg=window.GULAB_CONFIG||{};
   const fields=[['Name',data.get('name')],['Mobile',data.get('phone')],['Email',data.get('email')],['Enquiry type',data.get('enquiryType')||'General enquiry'],['Property',form.dataset.property||'Not specified'],['Check-in',data.get('checkin')],['Check-out',data.get('checkout')],['Adults',data.get('adults')],['Children',data.get('children')],['Rooms',data.get('rooms')],['Destination',data.get('destination')],['Travel date',data.get('travelDate')],['Duration',data.get('duration')],['Starting location',data.get('startLocation')],['Travellers',data.get('travellers')],['Interests',data.get('interests')],['Message',data.get('message')]];
   const message='NEW WEBSITE ENQUIRY\n\n'+fields.filter(x=>x[1]!==null&&x[1]!==undefined&&String(x[1]).trim()!=='').map(x=>x[0]+': '+x[1]).join('\n');
@@ -118,7 +118,7 @@ document.addEventListener('click',event=>{
   form._ghModalMarker=marker;
  }
  dialog.querySelector('.gh-enquiry-form-slot').append(form);
- const query=new URLSearchParams(location.search);[['checkin','checkin'],['checkout','checkout'],['adults','adults']].forEach(([param,name])=>{const field=form.elements.namedItem(name);if(field&&query.get(param)&&!field.value)field.value=query.get(param)});const updateSummary=()=>{
+ const query=new URLSearchParams(location.search);[['checkin','checkin'],['checkout','checkout'],['adults','adults']].forEach(([param,name])=>{const field=form.elements.namedItem(name);if(field&&query.get(param)&&!field.value){field.value=query.get(param);field.dispatchEvent(new Event('change',{bubbles:true}))}});const updateSummary=()=>{
   const data=new FormData(form);
   const checkin=data.get('checkin'),checkout=data.get('checkout');
   const rooms=data.get('rooms'),adults=data.get('adults'),children=data.get('children');
