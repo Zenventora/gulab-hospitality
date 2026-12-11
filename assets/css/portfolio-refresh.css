@@ -963,3 +963,8 @@ body:has(.gh-enquiry-dialog[open]){overflow:hidden}
 /* Keep the enquiry dialog close glyph optically centred in its circular control. */
 .gh-enquiry-close{padding:0;line-height:0;font-size:0}
 .gh-enquiry-close::before{content:"";display:block;width:14px;height:14px;background:linear-gradient(45deg,transparent 46%,#4d5b53 47%,#4d5b53 53%,transparent 54%),linear-gradient(-45deg,transparent 46%,#4d5b53 47%,#4d5b53 53%,transparent 54%)}
+
+/* Shared line-icon treatment for the five hospitality feature highlights. */
+.home-highlight-mark{display:inline-grid;place-items:center;flex:0 0 30px;width:30px;height:30px;font-size:0;color:#9a6a22}
+.home-highlight-mark svg{display:block;width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:760px){.home-highlight-mark{flex-basis:28px;width:28px;height:28px}.home-highlight-mark svg{width:23px;height:23px}}
