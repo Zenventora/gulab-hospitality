@@ -6,7 +6,7 @@ const setDatePair=(form,requirePair=false)=>{
  const checkin=form.elements.namedItem('checkin'),checkout=form.elements.namedItem('checkout'),travelDate=form.elements.namedItem('travelDate');
  const today=localToday();
  if(travelDate){travelDate.min=today;travelDate.setCustomValidity('')}
- if(!checkin||!checkout){return ()=>{if(travelDate&&travelDate.value&&travelDate.value<today){travelDate.setCustomValidity('Travel date cannot be in the past.');return false}return true}}
+ if(!checkin||!checkout){return ()=>{if(travelDate)travelDate.setCustomValidity(travelDate.value&&travelDate.value<localToday()?'Travel date cannot be in the past.':'');return !travelDate||!travelDate.validationMessage}}
  checkin.min=today;
  const sync=()=>{
   const minCheckout=checkin.value?addIsoDays(checkin.value,1):addIsoDays(today,1);
