@@ -29,20 +29,24 @@ const setDatePair=(form,requirePair=false)=>{
   return true;
  };
 };
-document.querySelectorAll('.hero-booking-bar select[name="adults"]').forEach(select=>{
- if(select.dataset.customized)return;select.dataset.customized='true';
- const wrap=document.createElement('div');wrap.className='booking-custom-select';
- const trigger=document.createElement('button');trigger.type='button';trigger.className='booking-custom-select-trigger';trigger.setAttribute('aria-haspopup','listbox');trigger.setAttribute('aria-expanded','false');
- const list=document.createElement('div');list.className='booking-custom-select-list';list.setAttribute('role','listbox');list.hidden=true;
- const options=[...select.options].map(option=>{const item=document.createElement('button');item.type='button';item.className='booking-custom-select-option';item.setAttribute('role','option');item.setAttribute('aria-selected',String(option.value===select.value));item.textContent=option.textContent;item.addEventListener('click',()=>{select.value=option.value;select.dispatchEvent(new Event('change',{bubbles:true}));close();trigger.focus()});list.append(item);return item});
- const refresh=()=>{trigger.textContent=select.selectedOptions[0]?.textContent||'Choose guests';options.forEach((item,i)=>item.setAttribute('aria-selected',String(select.options[i].value===select.value)))};
- const close=()=>{list.hidden=true;trigger.setAttribute('aria-expanded','false');wrap.classList.remove('is-open')};
- trigger.addEventListener('click',()=>{const open=list.hidden;list.hidden=!open;trigger.setAttribute('aria-expanded',String(open));wrap.classList.toggle('is-open',open)});
- trigger.addEventListener('keydown',event=>{if(['ArrowDown','Enter',' '].includes(event.key)){event.preventDefault();list.hidden=false;trigger.setAttribute('aria-expanded','true');options[0]?.focus()}});
- list.addEventListener('keydown',event=>{const current=options.indexOf(document.activeElement);if(event.key==='Escape'){event.preventDefault();close();trigger.focus()}else if(event.key==='ArrowDown'){event.preventDefault();options[Math.min(options.length-1,current+1)]?.focus()}else if(event.key==='ArrowUp'){event.preventDefault();if(current<=0){close();trigger.focus()}else options[current-1]?.focus()}});
- document.addEventListener('click',event=>{if(!wrap.contains(event.target))close()});
- select.addEventListener('change',refresh);
- select.classList.add('booking-native-select');select.tabIndex=-1;select.setAttribute('aria-hidden','true');select.parentNode.insertBefore(wrap,select);wrap.append(trigger,list,select);refresh();
+/* Replace fixed guest/traveller option lists with unrestricted numeric-entry fields. */
+document.querySelectorAll('.hero-booking-bar select[name="adults"],.hero-booking-bar select[name="travellers"]').forEach(select=>{
+ const input=document.createElement('input');
+ input.type='text';
+ input.name=select.name;
+ input.id=select.id;
+ input.className=select.className;
+ input.value=select.value||'2';
+ input.placeholder=select.name==='travellers'?'Enter travellers':'Enter guests';
+ input.inputMode='numeric';
+ input.pattern='[1-9][0-9]*';
+ input.required=true;
+ input.autocomplete='off';
+ input.setAttribute('aria-label',select.name==='travellers'?'Number of travellers':'Number of guests');
+ input.title='Enter a whole number greater than zero.';
+ input.addEventListener('input',()=>{input.value=input.value.replace(/[^0-9]/g,'')});
+ input.addEventListener('change',()=>{input.value=input.value.replace(/^0+/, '')});
+ select.replaceWith(input);
 });
 document.querySelectorAll('[data-quick-booking]').forEach(quick=>{
  const checkDates=setDatePair(quick,true);
