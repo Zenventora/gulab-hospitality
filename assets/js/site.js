@@ -44,7 +44,7 @@ document.querySelectorAll('.hero-booking-bar select[name="adults"],.hero-booking
  input.autocomplete='off';
  input.setAttribute('aria-label',select.name==='travellers'?'Number of travellers':'Number of guests');
  input.title='Enter a whole number greater than zero.';
- input.addEventListener('input',()=>{input.value=input.value.replace(/[^0-9]/g,'')});
+ let lastValidValue=input.value;input.addEventListener('input',()=>{if(/^\\d*$/.test(input.value)){lastValidValue=input.value}else{input.value=lastValidValue}});
  input.addEventListener('change',()=>{input.value=input.value.replace(/^0+/, '')});
  select.replaceWith(input);
 });
