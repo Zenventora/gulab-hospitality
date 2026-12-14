@@ -307,7 +307,7 @@ img{height:auto}
 .gh-tour-body>p{font-size:.82rem;line-height:1.8;color:#6c6b65;margin:0 0 19px;min-height:88px}
 .gh-tour-highlights{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
 .gh-tour-highlights span{padding:7px 11px;border:1px solid #e3e0d8;border-radius:24px;background:#faf9f6;color:#66665f;font-size:.65rem;line-height:1.25}
-.gh-tour-foot{margin-top:auto;padding-top:20px;border-top:1px solid #e3dfd5;display:flex;align-items:end;justify-content:space-between;gap:12px}
+.gh-tour-foot{margin-top:auto;padding-top:20px;border-top:1px solid #e3dfd5;display:flex;align-items:end;justify-content:flex-end;gap:12px}
 .gh-tour-foot>div{min-width:0}
 .gh-tour-foot small{display:block;font-size:.52rem;letter-spacing:.13em;color:#8a806e;margin-bottom:7px}
 .gh-tour-foot strong{font:400 clamp(1.25rem,1.8vw,1.65rem)/1 var(--serif);color:#272a24;white-space:nowrap}
