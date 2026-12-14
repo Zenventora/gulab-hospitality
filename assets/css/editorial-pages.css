@@ -18,3 +18,31 @@
 @media(prefers-reduced-motion:reduce){.gh-gallery-grid img,.gh-experience-feature-media img,.gh-moment-card img,.gh-contact-property-image img{transition:none}}
 /* Mobile-only refinement: remove the decorative frame that reads as a hard box on narrow screens. */
 @media(max-width:620px){.property-hero .hero-frame{display:none!important}.property-hero{overflow:hidden}.property-hero .hero-content{width:100%;max-width:100%;padding-inline:17px}.property-hero .hero-booking-bar{width:100%;max-width:100%;box-sizing:border-box}.property-hero .hero-booking-field{min-width:0}.property-hero .hero-booking-field input,.property-hero .hero-booking-field select{min-width:0;max-width:100%}}
+
+/* Contact-inspired image-led heroes for Experiences and Gallery. */
+.gh-editorial-visual-hero.gh-experiences-hero,.gh-editorial-visual-hero.gh-gallery-hero{min-height:0;height:auto;padding:142px 0 76px;background:linear-gradient(135deg,#f7f2e7,#eee8da);color:#173528;display:block}
+.gh-editorial-visual-hero .gh-contact-hero-grid{grid-template-columns:.95fr 1.05fr;gap:56px;align-items:center}
+.gh-editorial-visual-hero .gh-contact-copy h1{color:#173528;font-size:clamp(3.2rem,6.4vw,6rem);margin:20px 0}
+.gh-editorial-visual-hero .gh-contact-copy>p{color:#657168}
+.gh-editorial-visual-hero .gh-contact-visual{min-height:530px}
+.gh-editorial-visual-hero .gh-contact-photo{border-color:#f7f2e7}
+.gh-editorial-visual-hero .gh-contact-visual-note{color:#fff}
+.gh-editorial-visual-hero .gh-contact-assurance{color:#8a7b5b}
+.gh-property-experience-details{padding:clamp(76px,8vw,112px) 0;background:#f7f2e7}
+.gh-property-details-heading{max-width:780px;margin:0 0 56px}
+.gh-property-details-heading h2{font:400 clamp(2.8rem,5.4vw,5rem)/.98 var(--serif);letter-spacing:-.045em;color:#173528;margin:16px 0}
+.gh-property-details-heading h2 em,.gh-property-detail-intro h3 em{font-family:Georgia,serif;font-weight:400}
+.gh-property-details-heading p{max-width:660px;color:#68736b;line-height:1.9;font-size:.88rem}
+.gh-property-detail-block{display:grid;grid-template-columns:.72fr 1.28fr;gap:42px;padding:44px 0;border-top:1px solid #ded9cd;align-items:center}
+.gh-property-detail-intro h3{font:400 clamp(2rem,3.6vw,3.3rem)/1 var(--serif);letter-spacing:-.04em;color:#173528;margin:16px 0}
+.gh-property-detail-intro p{color:#68736b;font-size:.82rem;line-height:1.9;max-width:400px}
+.gh-property-detail-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.gh-property-detail-cards article{min-width:0;background:#fffdf8;border:1px solid #e8e2d7;padding-bottom:18px}
+.gh-property-detail-cards img{width:100%;height:190px;object-fit:cover}
+.gh-property-detail-cards article>span{display:block;margin:16px 18px 7px;color:#a17e48;font-size:.53rem;letter-spacing:.17em}
+.gh-property-detail-cards h4{margin:0 18px;color:#20392d;font:400 1.25rem/1.2 var(--serif)}
+.gh-property-detail-serenity{background:#efede5;padding-inline:28px;margin:0 -28px}
+.gh-property-detail-serenity .gh-property-detail-cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+.gh-property-detail-serenity .gh-property-detail-cards img{height:170px}
+@media(max-width:900px){.gh-editorial-visual-hero.gh-experiences-hero,.gh-editorial-visual-hero.gh-gallery-hero{padding:124px 0 64px}.gh-editorial-visual-hero .gh-contact-hero-grid{grid-template-columns:1fr;gap:30px}.gh-editorial-visual-hero .gh-contact-visual{min-height:480px;max-width:680px;width:100%;margin:auto}.gh-property-detail-block{grid-template-columns:1fr;gap:26px}.gh-property-detail-intro p{max-width:680px}}
+@media(max-width:620px){.gh-editorial-visual-hero.gh-experiences-hero,.gh-editorial-visual-hero.gh-gallery-hero{padding:112px 0 48px}.gh-editorial-visual-hero .gh-contact-copy h1{font-size:clamp(2.9rem,12vw,4.2rem)}.gh-editorial-visual-hero .gh-contact-visual{min-height:350px}.gh-property-experience-details{padding:66px 0}.gh-property-details-heading{margin-bottom:32px}.gh-property-detail-block{padding:32px 0}.gh-property-detail-cards,.gh-property-detail-serenity .gh-property-detail-cards{grid-template-columns:1fr 1fr;gap:9px}.gh-property-detail-cards img,.gh-property-detail-serenity .gh-property-detail-cards img{height:132px}.gh-property-detail-cards article>span{margin:12px 12px 6px;font-size:.46rem}.gh-property-detail-cards h4{margin:0 12px;font-size:1.05rem}.gh-property-detail-serenity{padding-inline:14px;margin-inline:-14px}}
