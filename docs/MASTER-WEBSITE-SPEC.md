@@ -139,3 +139,16 @@
 - Social preview artwork: `/og-image.svg`; property preview artwork: `/assets/brand/og-cloudskape.svg`, `og-serenity-suites.svg`, and `og-desanthosh-residency.svg`.
 - Browser favicon: `/favicon.svg`, composed from the approved master logo and the existing forest-green / gold palette.
 - Approved palette remains forest green `#062a21`, forest `#104538`, gold `#c79b48`, light gold `#e8cb8d`, and ivory `#f7f2e7`.
+
+
+## Premium property identities and owner feedback (14 December 2026)
+
+- Parent brand remains Gulab Hospitality with the approved gold master logo, forest-green/gold/ivory identity and Poppins/Roboto typography.
+- Individual property pages must not look like copies of one hotel template. Keep a shared navigation, enquiry and accessibility foundation while allowing each property its own art direction:
+  - Cloudskape: immersive nature-led photography, moss/forest tones and warm brass accents.
+  - Serenity Suites: contemporary boutique presentation, stone/slate neutrals and champagne accents.
+  - DeSanthosh Residency: classic city-hospitality presentation, burgundy and warm ivory.
+- Use genuine property-specific photography from the repository. Never represent generated or unrelated imagery as real rooms or facilities.
+- Room and amenity copy must be supported by the actual photo inventory or client-confirmed operational facts.
+- Tours & Travels should be a visible business division with destination discovery and journey-style enquiry pathways. Do not present journey-style preferences as fixed packages. Fixed packages, destinations, routes, itineraries, inclusions, transport and prices require confirmation by the travel team before publication.
+- Preserve canonical URLs, booking bars, enquiry forms, property-specific routing, structured data, social metadata and existing functional behavior during visual refinements.
