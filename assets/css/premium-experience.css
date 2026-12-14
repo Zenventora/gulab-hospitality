@@ -274,3 +274,49 @@ img{height:auto}
     padding-top: 124px;
   }
 }
+
+/* Curated tours and pilgrimage collection — editorial card system */
+.gh-tour-packages{padding:clamp(76px,8vw,116px) 0;background:#f4f0e8;color:#202720}
+.gh-tour-heading{display:grid;grid-template-columns:1fr .72fr;gap:48px;align-items:end;margin-bottom:58px}
+.gh-tour-heading .eyebrow,.gh-tour-group-label>span{font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:#9b7845}
+.gh-tour-heading h2{font:400 clamp(2.8rem,5.4vw,5rem)/.98 var(--serif);letter-spacing:-.045em;margin:16px 0 0;color:#1c3027}
+.gh-tour-heading h2 em{font-weight:400;color:#a9824d}
+.gh-tour-heading>p{max-width:540px;margin:0 0 4px;color:#687168;font-size:.9rem;line-height:1.95}
+.gh-tour-group-label{margin:0 0 24px;padding-bottom:17px;border-bottom:1px solid #dcd5c8}
+.gh-tour-group-label h3{font:400 clamp(1.8rem,3vw,2.65rem)/1.1 var(--serif);color:#20372b;margin:9px 0 6px}
+.gh-tour-group-label p{font-size:.82rem;line-height:1.8;color:#687168;margin:0}
+.gh-tour-pilgrimage-label{margin-top:76px}
+.gh-tour-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}
+.gh-tour-card{min-width:0;background:#fff;border:1px solid #e4dfd5;box-shadow:0 12px 36px rgba(35,38,29,.055);display:flex;flex-direction:column;transition:transform .28s ease,box-shadow .28s ease}
+.gh-tour-card:hover{transform:translateY(-5px);box-shadow:0 22px 48px rgba(35,38,29,.11)}
+.gh-tour-image,.gh-tour-art{height:250px;position:relative;overflow:hidden;background:#d7ded0}
+.gh-tour-image:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,25,19,.26),transparent 42%,rgba(7,25,19,.34))}
+.gh-tour-image img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
+.gh-tour-card:hover .gh-tour-image img{transform:scale(1.045)}
+.gh-tour-tag{position:absolute;z-index:2;top:18px;left:18px;padding:8px 14px;border-radius:30px;background:rgba(21,53,41,.88);color:#fff;font-size:.58rem;letter-spacing:.17em}
+.gh-tour-image-caption,.gh-tour-art-caption{position:absolute;z-index:2;left:20px;bottom:18px;color:#fff;font-size:.58rem;letter-spacing:.2em;text-shadow:0 2px 12px #000;text-transform:uppercase}
+.gh-tour-art{display:flex;align-items:center;justify-content:center;background:linear-gradient(140deg,#d9d5c6,#8e9c83)}
+.gh-tour-art svg{position:absolute;inset:0;width:100%;height:100%}
+.gh-tour-art-sacred{background:linear-gradient(135deg,#d8c5a4,#7e8c75)}
+.gh-tour-art-palani{background:linear-gradient(135deg,#e1c69c,#84957b)}
+.gh-tour-art-nilgiris-temple{background:linear-gradient(135deg,#c9d2bc,#54735d)}
+.gh-tour-art .gh-tour-tag{background:rgba(109,67,39,.92)}
+.gh-tour-body{padding:27px 26px 23px;display:flex;flex-direction:column;flex:1}
+.gh-tour-duration{font-size:.62rem;letter-spacing:.19em;color:#77766e;text-transform:uppercase;margin-bottom:15px}
+.gh-tour-body h3{font:400 clamp(1.45rem,2vw,1.9rem)/1.12 var(--serif);letter-spacing:-.025em;color:#242720;margin:0 0 13px}
+.gh-tour-body>p{font-size:.82rem;line-height:1.8;color:#6c6b65;margin:0 0 19px;min-height:88px}
+.gh-tour-highlights{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
+.gh-tour-highlights span{padding:7px 11px;border:1px solid #e3e0d8;border-radius:24px;background:#faf9f6;color:#66665f;font-size:.65rem;line-height:1.25}
+.gh-tour-foot{margin-top:auto;padding-top:20px;border-top:1px solid #e3dfd5;display:flex;align-items:end;justify-content:space-between;gap:12px}
+.gh-tour-foot>div{min-width:0}
+.gh-tour-foot small{display:block;font-size:.52rem;letter-spacing:.13em;color:#8a806e;margin-bottom:7px}
+.gh-tour-foot strong{font:400 clamp(1.25rem,1.8vw,1.65rem)/1 var(--serif);color:#272a24;white-space:nowrap}
+.gh-tour-foot strong i{font:400 .72rem/1.2 var(--sans);color:#77766e}
+.gh-tour-foot .gh-tour-custom{font-style:italic;white-space:normal}
+.gh-tour-foot>a{flex:0 0 auto;display:inline-flex;align-items:center;gap:14px;justify-content:center;min-width:124px;padding:15px 16px;border:1px solid #c9c6bd;color:#262a25;font-size:.62rem;font-weight:600;letter-spacing:.16em;text-decoration:none;transition:background .2s,border-color .2s,color .2s}
+.gh-tour-foot>a:hover{background:#17372b;border-color:#17372b;color:#fff}
+.gh-tour-foot>a span{font-size:.9rem}
+.gh-tour-disclaimer{margin:32px 0 0;padding:17px 20px;border-left:2px solid #b38b52;background:#ebe6da;color:#6d6b62;font-size:.72rem;line-height:1.85}
+@media(max-width:1000px){.gh-tour-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.gh-tour-heading{grid-template-columns:1fr .9fr;gap:28px}.gh-tour-body>p{min-height:0}}
+@media(max-width:640px){.gh-tour-packages{padding:66px 0}.gh-tour-heading{grid-template-columns:1fr;gap:18px;margin-bottom:42px}.gh-tour-grid{grid-template-columns:1fr;gap:18px}.gh-tour-image,.gh-tour-art{height:230px}.gh-tour-body{padding:23px 21px 20px}.gh-tour-body h3{font-size:1.65rem}.gh-tour-foot{align-items:center}.gh-tour-foot>a{min-width:112px;padding:14px 12px}.gh-tour-pilgrimage-label{margin-top:56px}}
+@media(prefers-reduced-motion:reduce){.gh-tour-card,.gh-tour-image img,.gh-tour-foot>a{transition:none}.gh-tour-card:hover,.gh-tour-card:hover .gh-tour-image img{transform:none}}
