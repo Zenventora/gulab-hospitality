@@ -79,3 +79,21 @@ Status is updated only when work is implemented and verified. A documented requi
 - [x] Add responsive booking-bar styles for tablet and mobile widths.
 - [ ] Complete real-browser interaction and visual QA for all booking bars, modal flows, navigation and form routing at desktop/tablet/mobile breakpoints.
 - [ ] Verify production deployment and live website behavior after the repository deploy completes.
+
+
+## 2026-12-14 — Premium brand experience implementation
+
+- [x] Add a scoped premium visual layer without replacing existing shared site logic.
+- [x] Upgrade parent homepage first impression with a three-property visual rail using existing property assets.
+- [x] Give Cloudskape, Serenity Suites and DeSanthosh Residency distinct page-level art direction under the Gulab parent identity.
+- [x] Add photo-led property signature storytelling using existing repository images.
+- [x] Add Cloudskape dining / recreation photo showcase, with availability caveat.
+- [x] Add Serenity room, amenity and policy confirmation content without unsupported facility claims.
+- [x] Add DeSanthosh reception, room and bathroom storytelling from supplied assets.
+- [x] Expand Tours & Travels with Ooty / Nilgiris destination enquiry panels and journey-style enquiry cards.
+- [ ] Obtain confirmed Tours & Travels packages, destination list, itineraries, inclusions, transport details and prices before publishing fixed package cards.
+- [ ] Confirm Serenity Suites amenities and room categories before naming or promising facilities.
+- [ ] Confirm property-specific amenity lists, room occupancy, room inclusions and policies.
+- [ ] Run browser-based visual and functional QA at mobile, tablet, laptop and desktop breakpoints.
+- [ ] Verify all booking bars, stay-folio forms, travel enquiry fields and property-specific WhatsApp routes end-to-end.
+- [ ] Verify production hosting is connected to Zenventora/gulab-hospitality and confirm the live domain after deployment.
