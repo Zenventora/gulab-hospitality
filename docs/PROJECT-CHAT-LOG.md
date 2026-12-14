@@ -59,3 +59,29 @@ This file records project-specific requirements, decisions, corrections and appr
 - Source-level check passed for local image references and internal page targets on selected pages; shared stylesheet references are present and CSS braces are balanced.
 - Browser-based visual testing has not yet been performed.
 - Render account inspection found the only Gulab preview static site is connected to `samsahabdeenm/gulab-hospitality`, not the authoritative `Zenventora/gulab-hospitality` repository. It is therefore not safe to claim this push triggered the correct Render deployment. Production/live reflection remains unverified until the correct deployment connection is configured.
+
+
+## 2026-12-14 — Property-owner premium brand and website feedback
+
+**Owner feedback**
+- The existing base structure is acceptable, but the website should feel substantially more premium and distinctive.
+- Strengthen the parent brand, typography, visual hierarchy, layouts and homepage first impression.
+- Give Cloudskape, Serenity Suites and DeSanthosh Residency separate visual identities while retaining their connection to Gulab Hospitality.
+- Add more depth to room presentation, amenities, property experiences, Tours & Travels packages and destinations.
+- Avoid a conventional, repeated hotel-template appearance.
+
+**Implementation on main**
+- Added assets/css/premium-experience.css as a scoped visual layer; preserved the existing shared header, navigation, booking bars, enquiry forms, routing, schema and canonical page routes.
+- Upgraded the homepage hero with a curated three-property image rail using repository photography.
+- Applied distinct visual directions: Cloudskape (nature / moss / brass), Serenity Suites (contemporary / stone / slate), DeSanthosh Residency (classic city hospitality / burgundy / ivory).
+- Added photo-led signature sections to all three property pages.
+- Added Cloudskape photographed dining and recreation spaces using the supplied Chef's Story Restaurant, Game Area and Indoor Games folders.
+- Added Serenity guest-information prompts for room options, amenities and policies without claiming unverified facilities.
+- Added DeSanthosh reception, bathroom and room-detail storytelling using the supplied property images.
+- Expanded Tours & Travels with Ooty and Nilgiris destination enquiry panels and journey-style selectors based on the existing enquiry preferences.
+
+**Content and launch safeguards**
+- No rates, room capacities, amenity guarantees, travel routes, package inclusions, fixed itineraries, transport services or review quotes were invented.
+- The repository contains no verified Tours & Travels package catalogue or itinerary/price sheet. Journey-style cards are enquiry preferences, not fixed bookable packages. Publish package names, destinations beyond Ooty/Nilgiris, inclusions and rates only after the travel team confirms them.
+- All new photographs use existing repository asset paths. Existing booking/form/WhatsApp logic and SEO route architecture were retained.
+- Source-level verification is required after these changes; browser-based desktop/tablet/mobile and live production deployment checks remain launch gates.
