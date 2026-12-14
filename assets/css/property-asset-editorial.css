@@ -31,3 +31,59 @@
  .gh-asset-photo{aspect-ratio:1.15}
  .gh-asset-photo figcaption{font-size:.52rem;padding:28px 8px 8px}
 }
+
+/* Focused UI corrections: property FAQs and photo-collection cards. */
+.gh-property-page .property-faq .faq-list{
+  width:min(100%,850px);
+  max-width:850px;
+  margin:24px 0 0 !important;
+}
+.gh-property-page .property-faq .faq-list details,
+.gh-property-page .property-faq .faq-list summary,
+.gh-property-page .property-faq .faq-list details p{
+  min-width:0;
+  text-align:left;
+}
+.gh-property-page .property-faq .faq-list details p{
+  max-width:100%;
+  margin:12px 0 0;
+}
+.gh-property-page .room-grid,
+.gh-property-page .room-card,
+.gh-property-page .room-card>a,
+.gh-property-page .room-card-media,
+.gh-property-page .room-card-copy{min-width:0;}
+.gh-property-page .room-card-copy h3,
+.gh-property-page .room-card-copy p{max-width:100%;overflow-wrap:anywhere;}
+.gh-cloudskape-page .room-card:nth-child(6),
+.gh-cloudskape-page .room-card:nth-child(7){grid-column:span 6;}
+.gh-serenity-page .room-card{height:100%;overflow:hidden;}
+.gh-serenity-page .room-card>a{
+  display:grid;
+  grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);
+  align-items:stretch;
+  width:100%;
+  height:100%;
+  min-width:0;
+}
+.gh-serenity-page .room-card-media{height:100%;min-height:245px;overflow:hidden;}
+.gh-serenity-page .room-card-media img{width:100%;height:100%;min-height:245px;object-fit:cover;}
+.gh-serenity-page .room-card-copy{min-width:0;padding:clamp(18px,2vw,30px);overflow-wrap:anywhere;}
+.gh-serenity-page .room-card-copy .eyebrow{overflow-wrap:anywhere;}
+@media(max-width:900px){
+  .gh-cloudskape-page .room-card:nth-child(6),
+  .gh-cloudskape-page .room-card:nth-child(7){grid-column:span 3;}
+  .gh-serenity-page .room-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .gh-serenity-page .room-card>a{grid-template-columns:1fr;}
+  .gh-serenity-page .room-card-media,
+  .gh-serenity-page .room-card-media img{height:230px;min-height:230px;}
+}
+@media(max-width:620px){
+  .gh-cloudskape-page .room-card:nth-child(6),
+  .gh-cloudskape-page .room-card:nth-child(7){grid-column:auto;}
+  .gh-serenity-page .room-grid{grid-template-columns:1fr;}
+  .gh-serenity-page .room-card>a{grid-template-columns:minmax(0,1fr);}
+  .gh-serenity-page .room-card-media,
+  .gh-serenity-page .room-card-media img{height:250px;min-height:250px;}
+  .gh-serenity-page .room-card-copy{padding:22px;}
+}
