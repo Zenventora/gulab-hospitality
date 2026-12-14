@@ -97,3 +97,14 @@ Status is updated only when work is implemented and verified. A documented requi
 - [ ] Run browser-based visual and functional QA at mobile, tablet, laptop and desktop breakpoints.
 - [ ] Verify all booking bars, stay-folio forms, travel enquiry fields and property-specific WhatsApp routes end-to-end.
 - [ ] Verify production hosting is connected to Zenventora/gulab-hospitality and confirm the live domain after deployment.
+
+## 2026-12-14 — Post-refresh source audit
+- [x] Audited all 12 canonical public HTML pages plus the branded 404 page on `main`.
+- [x] Checked 223 repository tree entries and verified every local HTML `src` / `href` asset reference resolves to a tracked file or directory route.
+- [x] Checked page-level anchor targets and duplicate HTML IDs; no broken in-page anchors or duplicate IDs were found in the 12 canonical public pages.
+- [x] Parsed all existing JSON-LD blocks on the homepage, three property pages, Tours & Travels and Ooty Stays; no JSON parse errors were found.
+- [x] Checked shared and premium stylesheet brace balance; no unmatched CSS braces were found.
+- [ ] Browser-based interaction, visual and responsive QA remains required at 320–1920px, including navigation, date pickers, booking dialogs, forms, lightbox, WhatsApp routes and reduced-motion behavior.
+- [ ] Production deployment and live-domain verification remain pending; GitHub main alone does not prove the production host has deployed these changes.
+- [ ] Tours & Travels fixed package cards remain pending verified package names, destinations, itineraries, inclusions, transport details and prices. Current destination/journey panels are enquiry-led, not bookable packages.
+- [ ] Confirm public parent contact number discrepancy in source records before changing it: master spec lists +91 94443 05200 while current website configuration lists +91 94430 52000.
