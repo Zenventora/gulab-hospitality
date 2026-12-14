@@ -230,3 +230,47 @@ img{height:auto}
  .gh-journey-grid{grid-template-columns:1fr 1fr}
  .gh-journey-card{min-height:150px;padding:18px 14px}
 }
+
+/* Homepage hero position correction: restore the original left-aligned editorial copy.
+   The three-property collection rail is intentionally untouched. */
+@media (min-width: 1101px) {
+  .gh-home-page .hero-content {
+    width: min(900px, calc(100% - 360px));
+    max-width: 900px;
+    margin-left: max(32px, calc((100vw - 1600px) / 2));
+    margin-right: auto;
+    padding-top: 94px;
+  }
+  .gh-home-page .hero h1 {
+    max-width: 900px;
+    font-size: clamp(3.6rem, 5.5vw, 6rem);
+    line-height: .98;
+  }
+}
+@media (min-width: 901px) and (max-width: 1100px) {
+  .gh-home-page .hero-content {
+    width: 64%;
+    max-width: 680px;
+    margin-left: 32px;
+    margin-right: auto;
+    padding-top: 94px;
+  }
+  .gh-home-page .hero h1 {
+    font-size: clamp(3.35rem, 5.4vw, 4.8rem);
+    line-height: .98;
+  }
+}
+@media (max-width: 900px) {
+  .gh-home-page .hero-content {
+    width: auto;
+    margin-inline: auto;
+    padding-top: 116px;
+  }
+}
+@media (max-width: 620px) {
+  .gh-home-page .hero-content {
+    width: auto;
+    margin-inline: auto;
+    padding-top: 124px;
+  }
+}
