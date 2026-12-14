@@ -1,0 +1,113 @@
+/* Property-specific structural tuning.
+   Shared Gulab header, footer, enquiry controls and core components remain unchanged.
+   Only room/story/experience composition varies by property. */
+
+/* Cloudskape — landscape-led, irregular room collage and wider recreation feature. */
+.gh-cloudskape-page .gh-signature-grid{
+  grid-template-columns:.82fr 1.18fr;
+  gap:clamp(38px,7vw,96px);
+}
+.gh-cloudskape-page .gh-signature-mosaic{
+  grid-template-columns:1.25fr .75fr;
+  grid-template-rows:245px 205px;
+  gap:14px;
+}
+.gh-cloudskape-page .room-grid{
+  grid-template-columns:repeat(12,minmax(0,1fr));
+  gap:18px;
+}
+.gh-cloudskape-page .room-card:nth-child(1){grid-column:span 7}
+.gh-cloudskape-page .room-card:nth-child(2){grid-column:span 5}
+.gh-cloudskape-page .room-card:nth-child(3){grid-column:span 5}
+.gh-cloudskape-page .room-card:nth-child(4){grid-column:span 3}
+.gh-cloudskape-page .room-card:nth-child(5){grid-column:span 4}
+.gh-cloudskape-page .room-card:nth-child(1) .room-card-media,
+.gh-cloudskape-page .room-card:nth-child(3) .room-card-media{height:330px}
+.gh-cloudskape-page .gh-experience-grid{grid-template-columns:1.15fr 1fr .85fr;align-items:stretch}
+.gh-cloudskape-page .gh-experience-card:nth-child(1) img{height:310px}
+.gh-cloudskape-page .gh-experience-card:nth-child(2){margin-top:30px}
+.gh-cloudskape-page .gh-experience-card:nth-child(3){margin-top:58px}
+
+/* Serenity Suites — calm, symmetrical boutique rhythm with a stepped experience row. */
+.gh-serenity-page .gh-signature-grid{
+  grid-template-columns:1.04fr .96fr;
+  gap:clamp(34px,5.5vw,76px);
+}
+.gh-serenity-page .gh-signature-mosaic{
+  grid-template-columns:.9fr 1.1fr;
+  grid-template-rows:205px 205px;
+  gap:10px;
+}
+.gh-serenity-page .room-grid{
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:22px;
+}
+.gh-serenity-page .room-card:nth-child(2){transform:translateY(24px)}
+.gh-serenity-page .room-card:nth-child(1) .room-card-media{height:330px}
+.gh-serenity-page .room-card:nth-child(2) .room-card-media{height:285px}
+.gh-serenity-page .room-card:nth-child(3) .room-card-media{height:310px}
+.gh-serenity-page .gh-experience-grid{grid-template-columns:1fr 1.08fr .92fr;align-items:start}
+.gh-serenity-page .gh-experience-card:nth-child(2){margin-top:34px}
+.gh-serenity-page .gh-experience-card:nth-child(3){margin-top:12px}
+
+/* DeSanthosh Residency — practical room catalogue, clear comparison and reception-led details. */
+.gh-desanthosh-page .gh-signature-grid{
+  grid-template-columns:.88fr 1.12fr;
+  gap:clamp(34px,5vw,70px);
+}
+.gh-desanthosh-page .gh-signature-mosaic{
+  grid-template-columns:1fr 1fr;
+  grid-template-rows:190px 190px;
+  gap:10px;
+}
+.gh-desanthosh-page .room-grid{
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:14px;
+}
+.gh-desanthosh-page .room-card a{
+  display:grid;
+  grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);
+  min-height:220px;
+}
+.gh-desanthosh-page .room-card-media{height:100%;min-height:220px}
+.gh-desanthosh-page .room-card-copy{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  padding:22px;
+}
+.gh-desanthosh-page .room-card-copy h3{font-size:clamp(1.35rem,2vw,1.8rem)}
+.gh-desanthosh-page .gh-experience-grid{grid-template-columns:1.15fr 1fr 1fr;align-items:stretch}
+.gh-desanthosh-page .gh-experience-card:nth-child(1) img{height:300px}
+
+@media(max-width:900px){
+  .gh-cloudskape-page .room-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .gh-cloudskape-page .room-card:nth-child(n){grid-column:span 3}
+  .gh-cloudskape-page .gh-experience-grid,
+  .gh-serenity-page .gh-experience-grid,
+  .gh-desanthosh-page .gh-experience-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .gh-cloudskape-page .gh-experience-card:nth-child(n),
+  .gh-serenity-page .gh-experience-card:nth-child(n),
+  .gh-desanthosh-page .gh-experience-card:nth-child(n){margin-top:0}
+  .gh-serenity-page .room-card:nth-child(2){transform:none}
+  .gh-desanthosh-page .room-grid{grid-template-columns:1fr}
+}
+@media(max-width:620px){
+  .gh-cloudskape-page .gh-signature-grid,
+  .gh-serenity-page .gh-signature-grid,
+  .gh-desanthosh-page .gh-signature-grid{grid-template-columns:1fr}
+  .gh-cloudskape-page .room-grid,
+  .gh-serenity-page .room-grid,
+  .gh-desanthosh-page .room-grid{grid-template-columns:1fr}
+  .gh-cloudskape-page .room-card:nth-child(n){grid-column:auto}
+  .gh-cloudskape-page .room-card:nth-child(n) .room-card-media,
+  .gh-serenity-page .room-card:nth-child(n) .room-card-media{height:250px}
+  .gh-desanthosh-page .room-card a{grid-template-columns:1fr}
+  .gh-desanthosh-page .room-card-media{height:235px;min-height:0}
+  .gh-cloudskape-page .gh-experience-grid,
+  .gh-serenity-page .gh-experience-grid,
+  .gh-desanthosh-page .gh-experience-grid{grid-template-columns:1fr}
+  .gh-cloudskape-page .gh-experience-card:nth-child(n) img{height:240px}
+  .gh-serenity-page .gh-experience-card:nth-child(n) img,
+  .gh-desanthosh-page .gh-experience-card:nth-child(n) img{height:240px}
+}
