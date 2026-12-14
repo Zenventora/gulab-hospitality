@@ -289,18 +289,12 @@ img{height:auto}
 .gh-tour-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}
 .gh-tour-card{min-width:0;background:#fff;border:1px solid #e4dfd5;box-shadow:0 12px 36px rgba(35,38,29,.055);display:flex;flex-direction:column;transition:transform .28s ease,box-shadow .28s ease}
 .gh-tour-card:hover{transform:translateY(-5px);box-shadow:0 22px 48px rgba(35,38,29,.11)}
-.gh-tour-image,.gh-tour-art{height:250px;position:relative;overflow:hidden;background:#d7ded0}
+.gh-tour-image{height:250px;position:relative;overflow:hidden;background:#d7ded0}
 .gh-tour-image:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,25,19,.26),transparent 42%,rgba(7,25,19,.34))}
 .gh-tour-image img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
 .gh-tour-card:hover .gh-tour-image img{transform:scale(1.045)}
 .gh-tour-tag{position:absolute;z-index:2;top:18px;left:18px;padding:8px 14px;border-radius:30px;background:rgba(21,53,41,.88);color:#fff;font-size:.58rem;letter-spacing:.17em}
-.gh-tour-image-caption,.gh-tour-art-caption{position:absolute;z-index:2;left:20px;bottom:18px;color:#fff;font-size:.58rem;letter-spacing:.2em;text-shadow:0 2px 12px #000;text-transform:uppercase}
-.gh-tour-art{display:flex;align-items:center;justify-content:center;background:linear-gradient(140deg,#d9d5c6,#8e9c83)}
-.gh-tour-art svg{position:absolute;inset:0;width:100%;height:100%}
-.gh-tour-art-sacred{background:linear-gradient(135deg,#d8c5a4,#7e8c75)}
-.gh-tour-art-palani{background:linear-gradient(135deg,#e1c69c,#84957b)}
-.gh-tour-art-nilgiris-temple{background:linear-gradient(135deg,#c9d2bc,#54735d)}
-.gh-tour-art .gh-tour-tag{background:rgba(109,67,39,.92)}
+.gh-tour-image-caption{position:absolute;z-index:2;left:20px;bottom:18px;color:#fff;font-size:.58rem;letter-spacing:.2em;text-shadow:0 2px 12px #000;text-transform:uppercase}
 .gh-tour-body{padding:27px 26px 23px;display:flex;flex-direction:column;flex:1}
 .gh-tour-duration{font-size:.62rem;letter-spacing:.19em;color:#77766e;text-transform:uppercase;margin-bottom:15px}
 .gh-tour-body h3{font:400 clamp(1.45rem,2vw,1.9rem)/1.12 var(--serif);letter-spacing:-.025em;color:#242720;margin:0 0 13px}
@@ -317,6 +311,10 @@ img{height:auto}
 .gh-tour-foot>a:hover{background:#17372b;border-color:#17372b;color:#fff}
 .gh-tour-foot>a span{font-size:.9rem}
 .gh-tour-disclaimer{margin:32px 0 0;padding:17px 20px;border-left:2px solid #b38b52;background:#ebe6da;color:#6d6b62;font-size:.72rem;line-height:1.85}
+.gh-tour-photo-credits{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin:18px 0 0;padding:15px 0;border-top:1px solid #e3dfd5;color:#77766e;font-size:.62rem;line-height:1.6}
+.gh-tour-photo-credits>span{flex-basis:100%;color:#8a806e;font-size:.55rem;letter-spacing:.18em;font-weight:600}
+.gh-tour-photo-credits a{color:#647365;text-decoration:underline;text-decoration-color:#c6cbbf;text-underline-offset:3px}
+.gh-tour-photo-credits a:hover{color:#17372b}
 @media(max-width:1000px){.gh-tour-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.gh-tour-heading{grid-template-columns:1fr .9fr;gap:28px}.gh-tour-body>p{min-height:0}}
-@media(max-width:640px){.gh-tour-packages{padding:66px 0}.gh-tour-heading{grid-template-columns:1fr;gap:18px;margin-bottom:42px}.gh-tour-grid{grid-template-columns:1fr;gap:18px}.gh-tour-image,.gh-tour-art{height:230px}.gh-tour-body{padding:23px 21px 20px}.gh-tour-body h3{font-size:1.65rem}.gh-tour-foot{align-items:center}.gh-tour-foot>a{min-width:112px;padding:14px 12px}.gh-tour-pilgrimage-label{margin-top:56px}}
+@media(max-width:640px){.gh-tour-packages{padding:66px 0}.gh-tour-heading{grid-template-columns:1fr;gap:18px;margin-bottom:42px}.gh-tour-grid{grid-template-columns:1fr;gap:18px}.gh-tour-image{height:230px}.gh-tour-body{padding:23px 21px 20px}.gh-tour-body h3{font-size:1.65rem}.gh-tour-foot{align-items:center}.gh-tour-foot>a{min-width:112px;padding:14px 12px}.gh-tour-pilgrimage-label{margin-top:56px}}
 @media(prefers-reduced-motion:reduce){.gh-tour-card,.gh-tour-image img,.gh-tour-foot>a{transition:none}.gh-tour-card:hover,.gh-tour-card:hover .gh-tour-image img{transform:none}}
