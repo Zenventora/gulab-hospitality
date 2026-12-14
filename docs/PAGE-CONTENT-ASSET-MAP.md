@@ -73,3 +73,8 @@ The 172-file inventory is from the GitHub repository tree. No separate Drive ZIP
 - DeSanthosh Residency: 65-image source library includes named room categories, bathrooms, reception, logos and brand collateral. Existing room-category names can be used; exact capacity/inclusions still require confirmation.
 - Tours & Travels: existing approved scope confirms Ooty and The Nilgiris as areas served and existing enquiry preferences (Nature & sightseeing, Family holiday, Adventure & outdoors, Relaxed getaway, Custom itinerary). No verified fixed package catalogue, itineraries, inclusions or prices were found in the repository.
 - Added premium signature/experience sections and page-specific design direction through assets/css/premium-experience.css.
+
+
+### Visual review note — Serenity Suites
+- A sample-by-sample visual review of the numbered Serenity image set identified photographs of guest rooms, the property exterior, outdoor seating/lounge, a table-tennis setup and an open-air green terrace.
+- The page now showcases these as photographed spaces. Current operation, guest access, inclusions and availability remain subject to direct property confirmation.
