@@ -18,16 +18,16 @@
   const count=()=>window.innerWidth<=600?34:window.innerWidth<=1024?58:88;
 
   function makeFlake(initial){
-    const radius=rand(.9,3.0);
+    const radius=rand(1.3,4.1);
     return {
       x:rand(0,Math.max(1,width)),
       y:initial?rand(-height, height):rand(-35,-5),
       radius,
-      speed:rand(.38,1.12),
+      speed:rand(.62,1.58),
       drift:rand(-.38,.38),
       phase:rand(0,Math.PI*2),
-      opacity:rand(.38,.82),
-      crystal:radius>1.75&&Math.random()>.48
+      opacity:rand(.46,.88),
+      crystal:radius>2.25&&Math.random()>.42
     };
   }
   function resize(){
@@ -47,12 +47,12 @@
       ctx.translate(f.x,f.y);
       ctx.rotate(f.phase);
       ctx.strokeStyle='rgba(255,255,255,.9)';
-      ctx.lineWidth=.9;
+      ctx.lineWidth=1.05;
       ctx.beginPath();
       for(let arm=0;arm<3;arm++){
         const a=arm*Math.PI/3;
-        const dx=Math.cos(a)*f.radius*2.05;
-        const dy=Math.sin(a)*f.radius*1.7;
+        const dx=Math.cos(a)*f.radius*2.25;
+        const dy=Math.sin(a)*f.radius*1.95;
         ctx.moveTo(-dx,-dy);ctx.lineTo(dx,dy);
       }
       ctx.stroke();
