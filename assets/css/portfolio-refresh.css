@@ -957,3 +957,42 @@ body:has(.gh-enquiry-dialog[open]){overflow:hidden}
 .home-highlight-mark{display:inline-grid;place-items:center;flex:0 0 30px;width:30px;height:30px;font-size:0;color:#9a6a22}
 .home-highlight-mark svg{display:block;width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
 @media(max-width:760px){.home-highlight-mark{flex-basis:28px;width:28px;height:28px}.home-highlight-mark svg{width:23px;height:23px}}
+
+
+/* Focused enquiry-form alignment guardrails across desktop, tablet and mobile. */
+.enquiry-panel,.gh-enquiry-dialog,.gh-enquiry-dialog .gh-enquiry-shell,
+.gh-enquiry-dialog .gh-enquiry-main,.gh-enquiry-dialog .enquiry-panel,
+.gh-enquiry-dialog .form-grid,.gh-enquiry-dialog .field{box-sizing:border-box;min-width:0;}
+.enquiry-panel{width:100%;max-width:100%;}
+.form-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+.field input,.field select,.field textarea{display:block;width:100%;max-width:100%;min-width:0;box-sizing:border-box;}
+.gh-enquiry-dialog{
+  width:min(94vw,1288px);
+  max-width:calc(100vw - 24px);
+  max-height:calc(100dvh - 24px);
+  margin:auto;
+  overflow-x:hidden;
+  overflow-y:auto;
+  box-sizing:border-box;
+}
+.gh-enquiry-dialog .gh-enquiry-shell{width:100%;max-width:100%;}
+.gh-enquiry-dialog .form-grid{width:100%;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px;}
+.gh-enquiry-dialog .form-grid>.field{order:initial;grid-column:auto;}
+.gh-enquiry-dialog .form-grid>.field.full,
+.gh-enquiry-dialog .form-grid>.field:last-child{grid-column:1/-1;}
+.gh-enquiry-dialog .field input,
+.gh-enquiry-dialog .field select,
+.gh-enquiry-dialog .field textarea{width:100%;min-width:0;max-width:100%;}
+@media(max-width:600px){
+  .gh-enquiry-dialog{width:calc(100vw - 20px);max-width:calc(100vw - 20px);max-height:calc(100dvh - 20px);}
+  .gh-enquiry-dialog .gh-enquiry-shell{padding:20px 16px 22px;}
+  .gh-enquiry-dialog .gh-enquiry-heading{align-items:flex-start;}
+  .gh-enquiry-dialog .form-grid{grid-template-columns:minmax(0,1fr);gap:13px;}
+  .gh-enquiry-dialog .form-grid>.field,
+  .gh-enquiry-dialog .form-grid>.field.full,
+  .gh-enquiry-dialog .form-grid>.field:last-child{grid-column:1/-1;}
+  .gh-enquiry-dialog .field label{font-size:.62rem;}
+  .gh-enquiry-dialog .field input,
+  .gh-enquiry-dialog .field select{min-height:48px;font-size:16px;}
+  .gh-enquiry-dialog .field textarea{min-height:100px;font-size:16px;}
+}
