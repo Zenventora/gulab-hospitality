@@ -63,3 +63,13 @@ The 172-file inventory is from the GitHub repository tree. No separate Drive ZIP
 - Added assets/css/portfolio-refresh.css; Poppins/Roboto remains the approved Google Fonts pair.
 - Source-level checks: selected pages reference the shared stylesheet, local image paths exist in the repository tree, internal page links resolve, and CSS braces are balanced.
 - Not yet completed: real browser visual QA at desktop/tablet/mobile sizes, full keyboard/accessibility testing, image loading/performance review and live production deployment verification.
+
+
+## 2026-12-14 — Premium visual identity and property storytelling
+
+- Parent homepage uses the existing three property photographs as a premium editorial entry rail; no external or generated property photography is presented as real.
+- Cloudskape: 85-image source library includes facade, Garden View Room, Mountain View Room, Igloo Room, Suite with Lawn, Chef's Story Restaurant, Game Area / Pickleball Court and Indoor Games folders. Amenity/service availability must still be confirmed.
+- Serenity Suites: 15-image source library is a numbered room/property photo collection. Current page remains photo-led; do not invent room-category names or amenities until confirmed.
+- DeSanthosh Residency: 65-image source library includes named room categories, bathrooms, reception, logos and brand collateral. Existing room-category names can be used; exact capacity/inclusions still require confirmation.
+- Tours & Travels: existing approved scope confirms Ooty and The Nilgiris as areas served and existing enquiry preferences (Nature & sightseeing, Family holiday, Adventure & outdoors, Relaxed getaway, Custom itinerary). No verified fixed package catalogue, itineraries, inclusions or prices were found in the repository.
+- Added premium signature/experience sections and page-specific design direction through assets/css/premium-experience.css.
