@@ -7,12 +7,12 @@
   z-index:40;
   display:block;
   pointer-events:none;
-  opacity:.58;
+  opacity:.82;
   contain:strict;
   transform:translateZ(0);
 }
 @media (max-width:600px){
-  .gh-snowfall-canvas{opacity:.48}
+  .gh-snowfall-canvas{opacity:.72}
 }
 @media (prefers-reduced-motion:reduce){
   .gh-snowfall-canvas{display:none!important}
