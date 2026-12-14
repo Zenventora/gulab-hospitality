@@ -1,0 +1,232 @@
+/* Gulab Hospitality — premium brand experience layer
+   Scoped visual refinements only. Existing booking, navigation, schema and form logic stay intact. */
+:root{
+  --gh-gold:#c79b48;--gh-gold-soft:#e8cb8d;--gh-forest:#062a21;
+  --gh-ink:#17251f;--gh-paper:#fffdf8;--gh-muted:#66746b;
+}
+html{scroll-behavior:smooth}
+img{height:auto}
+:focus-visible{outline:2px solid var(--gh-gold);outline-offset:4px}
+
+/* Parent brand — cinematic editorial first impression */
+.gh-home-page .hero{
+  min-height:720px;height:min(900px,94svh);
+  background:#071f18;
+}
+.gh-home-page .hero-media img{
+  object-position:center 50%;transform:scale(1.035);
+  filter:saturate(.92) contrast(1.04);
+}
+.gh-home-page .hero-shade{
+  background:linear-gradient(90deg,rgba(3,22,16,.92) 0%,rgba(3,22,16,.72) 42%,rgba(3,22,16,.18) 76%,rgba(3,22,16,.12) 100%),linear-gradient(0deg,rgba(3,22,16,.62),transparent 56%);
+}
+.gh-home-page .hero-content{max-width:740px;padding-top:116px}
+.gh-home-page .hero h1{
+  max-width:760px;font-size:clamp(3.6rem,6.5vw,6.8rem);
+  line-height:.94;font-weight:400;letter-spacing:-.055em;
+}
+.gh-home-page .hero h1 em{color:var(--gh-gold-soft);font-weight:300}
+.gh-home-page .hero-copy{max-width:540px;font-size:1.02rem;line-height:1.9;color:#f0eee6}
+.gh-home-page .hero .eyebrow{color:var(--gh-gold-soft)}
+.gh-home-page .hero-booking-bar{
+  margin-top:34px;max-width:720px;padding:10px;
+  border:1px solid rgba(232,203,141,.48);border-radius:18px;
+  background:rgba(5,35,27,.78);backdrop-filter:blur(14px);
+  box-shadow:0 24px 65px rgba(0,0,0,.22);
+}
+.gh-home-page .hero-booking-field{border-color:rgba(232,203,141,.32);background:rgba(255,255,255,.045);border-radius:11px}
+.gh-home-page .hero-booking-bar>button{border-radius:10px;min-height:68px}
+.gh-home-collection-rail{
+  position:absolute;z-index:3;right:max(32px,calc((100vw - 1280px)/2));
+  top:50%;transform:translateY(-20%);width:292px;display:grid;gap:10px;
+}
+.gh-home-rail-card{
+  display:grid;grid-template-columns:104px 1fr;align-items:center;gap:14px;
+  padding:8px;border:1px solid rgba(232,203,141,.34);border-radius:12px;
+  color:#fff;background:rgba(5,31,24,.74);backdrop-filter:blur(12px);
+  box-shadow:0 14px 34px rgba(0,0,0,.18);transition:transform .25s,border-color .25s,background .25s;
+}
+.gh-home-rail-card:hover{transform:translateX(-5px);border-color:var(--gh-gold-soft);background:rgba(5,31,24,.92)}
+.gh-home-rail-card img{width:104px;height:76px;object-fit:cover;border-radius:7px}
+.gh-home-rail-card small{display:block;color:var(--gh-gold-soft);font-size:.55rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:5px}
+.gh-home-rail-card strong{font:500 1rem/1.15 var(--serif)}
+.gh-home-page .home-collection{padding-block:clamp(78px,9vw,126px)}
+.gh-home-page .home-property-tile{height:320px;border-radius:5px;border-width:4px;box-shadow:0 22px 48px #10281b25}
+.gh-home-page .home-property-tile:nth-child(1){transform:rotate(-2deg)}
+.gh-home-page .home-property-tile:nth-child(2){transform:translateY(-18px)}
+.gh-home-page .home-property-tile:nth-child(3){transform:rotate(2deg)}
+.gh-home-page .home-property-tile span{font-size:1.35rem;letter-spacing:-.02em}
+.gh-home-page .home-collection-copy{border-left:1px solid var(--gh-gold);padding-left:34px}
+.gh-home-page .home-travel{min-height:440px}
+.gh-home-page .home-travel-image{min-height:440px;border-radius:220px 0 0 0}
+.gh-home-page .home-gallery{padding-block:90px}
+.gh-home-page .cta-band{background:linear-gradient(115deg,#062a21,#174637)}
+@media(max-width:1100px){
+ .gh-home-collection-rail{right:24px;width:250px}
+ .gh-home-rail-card{grid-template-columns:82px 1fr}
+ .gh-home-rail-card img{width:82px;height:66px}
+ .gh-home-page .hero-content{max-width:64%}
+}
+@media(max-width:900px){
+ .gh-home-collection-rail{display:none}
+ .gh-home-page .hero-content{max-width:760px}
+ .gh-home-page .hero{min-height:700px;height:auto;padding-bottom:72px}
+ .gh-home-page .home-property-tile{height:250px}
+}
+@media(max-width:620px){
+ .gh-home-page .hero{min-height:760px;padding-bottom:52px}
+ .gh-home-page .hero-content{max-width:none;padding-top:124px}
+ .gh-home-page .hero h1{font-size:clamp(3rem,12vw,4.35rem);line-height:.98}
+ .gh-home-page .hero-copy{font-size:.91rem}
+ .gh-home-page .hero-booking-bar{margin-top:25px}
+ .gh-home-page .home-property-tile{height:190px;border-width:3px;margin-right:-8px}
+ .gh-home-page .home-property-tile span{font-size:.95rem;left:8px;bottom:10px}
+ .gh-home-page .home-collection-copy{padding:22px 0 0}
+ .gh-home-page .home-travel,.gh-home-page .home-story{grid-template-columns:1fr}
+ .gh-home-page .home-travel-image{min-height:260px;border-radius:110px 0 0 0}
+}
+
+/* Three individual property identities — connected by parent brand, never cloned. */
+.gh-property-page{--property-accent:#b8955e;--property-deep:#142a21;--property-paper:#f5f1e8;--property-line:#d8c8a7}
+.gh-property-page .property-hero{isolation:isolate}
+.gh-property-page .property-hero .hero-shade{z-index:0}
+.gh-property-page .property-hero .hero-content{z-index:2}
+.gh-property-page .property-hero .hero-frame{inset:22px;border-color:color-mix(in srgb,var(--property-accent) 55%,transparent)}
+.gh-property-page .property-hero .eyebrow{color:var(--property-accent)}
+.gh-property-page .property-hero h1{max-width:900px;letter-spacing:-.055em}
+.gh-property-page .property-hero .hero-copy{max-width:620px}
+.gh-property-page .intro-block{padding:clamp(72px,8vw,116px) 0}
+.gh-property-page .intro-block .section-title{max-width:900px}
+.gh-property-page .room-showcase{background:var(--property-paper)}
+.gh-property-page .room-card{border-radius:3px;box-shadow:0 18px 44px rgba(25,30,24,.09)}
+.gh-property-page .room-card-media{height:290px}
+.gh-property-page .room-card-copy{padding:26px 27px 30px}
+.gh-property-page .room-card-copy .eyebrow{color:var(--property-accent)}
+.gh-property-page .property-story{background:var(--property-paper)}
+.gh-property-page .property-faq{background:#fffdfa}
+.gh-property-page .cta-band{background:var(--property-deep)}
+.gh-property-page .hero-booking-bar{border:1px solid color-mix(in srgb,var(--property-accent) 55%,transparent);background:rgba(7,28,22,.78);backdrop-filter:blur(12px);border-radius:14px;padding:9px}
+.gh-property-page .hero-booking-field{border-radius:8px}
+.gh-property-page .hero-booking-bar>button{border-radius:8px}
+
+/* Cloudskape — immersive nature retreat, moss, stone and warm brass. */
+.gh-cloudskape-page{--property-accent:#d0ae70;--property-deep:#102c22;--property-paper:#f0f0e7;--property-line:#c8c9b6}
+.gh-cloudskape-page .property-hero{min-height:680px;height:82vh}
+.gh-cloudskape-page .property-hero .hero-media img{object-position:center 48%;filter:saturate(.9) contrast(1.06)}
+.gh-cloudskape-page .property-hero .hero-shade{background:linear-gradient(90deg,rgba(4,25,18,.9),rgba(4,25,18,.55) 48%,rgba(4,25,18,.08)),linear-gradient(0deg,rgba(4,25,18,.65),transparent 54%)}
+.gh-cloudskape-page .property-hero h1{font-size:clamp(4.2rem,8vw,7.5rem)}
+.gh-cloudskape-page .room-showcase{background:#e9ece2}
+.gh-cloudskape-page .room-card{background:#fbfaf4}
+.gh-cloudskape-page .property-story{background:linear-gradient(135deg,#f1f1e8,#e4e9df)}
+.gh-cloudskape-page .property-story .story-heading{color:#183326}
+
+/* Serenity Suites — contemporary boutique mood, stone, slate and champagne. */
+.gh-serenity-page{--property-accent:#d9c5a1;--property-deep:#252d34;--property-paper:#f1efeb;--property-line:#d3d0c8}
+.gh-serenity-page .property-hero{min-height:650px;height:78vh}
+.gh-serenity-page .property-hero .hero-media img{object-position:center 52%;filter:saturate(.78) contrast(1.02)}
+.gh-serenity-page .property-hero .hero-shade{background:linear-gradient(90deg,rgba(20,27,33,.88),rgba(20,27,33,.5) 48%,rgba(20,27,33,.08)),linear-gradient(0deg,rgba(20,27,33,.5),transparent 58%)}
+.gh-serenity-page .property-hero h1{font-size:clamp(3.8rem,7vw,6.4rem);font-weight:400}
+.gh-serenity-page .room-showcase{background:#eeece7}
+.gh-serenity-page .room-card{background:#fbfaf7;border:1px solid #dedbd4;box-shadow:0 18px 48px rgba(35,42,48,.07)}
+.gh-serenity-page .room-card-media{height:310px}
+.gh-serenity-page .property-story{background:#f5f3ef}
+.gh-serenity-page .property-story .story-heading{color:#29323a}
+.gh-serenity-page .cta-band{background:linear-gradient(120deg,#252d34,#3b4650)}
+
+/* DeSanthosh Residency — classic city hospitality, burgundy and warm ivory. */
+.gh-desanthosh-page{--property-accent:#d4b17b;--property-deep:#38212a;--property-paper:#f5eee7;--property-line:#d9c5b8}
+.gh-desanthosh-page .property-hero{min-height:650px;height:78vh}
+.gh-desanthosh-page .property-hero .hero-media img{object-position:center 48%;filter:saturate(.88) contrast(1.05)}
+.gh-desanthosh-page .property-hero .hero-shade{background:linear-gradient(90deg,rgba(43,20,28,.9),rgba(43,20,28,.56) 48%,rgba(43,20,28,.1)),linear-gradient(0deg,rgba(43,20,28,.6),transparent 56%)}
+.gh-desanthosh-page .property-hero h1{font-size:clamp(3.6rem,7vw,6.2rem)}
+.gh-desanthosh-page .room-showcase{background:#f0e8e1}
+.gh-desanthosh-page .room-card{background:#fffaf5;border:1px solid #e2d5ca}
+.gh-desanthosh-page .room-card-copy h3{color:#432631}
+.gh-desanthosh-page .property-story{background:linear-gradient(135deg,#f7f0e9,#eee2d8)}
+.gh-desanthosh-page .property-story .story-heading{color:#432631}
+.gh-desanthosh-page .cta-band{background:linear-gradient(120deg,#38212a,#5a3440)}
+
+/* Signature editorial sections use real repository photography only. */
+.gh-signature-section{padding:clamp(72px,8vw,116px) 0;background:var(--property-paper);color:#1b2b23}
+.gh-signature-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(32px,6vw,82px);align-items:center}
+.gh-signature-copy .eyebrow{color:var(--property-accent)}
+.gh-signature-copy h2{font:400 clamp(2.7rem,5.2vw,5rem)/.98 var(--serif);letter-spacing:-.045em;margin:18px 0 22px;color:var(--property-deep)}
+.gh-signature-copy p{max-width:580px;color:#66736b;line-height:1.95;font-size:.94rem}
+.gh-signature-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.gh-signature-meta span{padding:9px 13px;border:1px solid var(--property-line);color:var(--property-deep);font-size:.62rem;letter-spacing:.1em;text-transform:uppercase}
+.gh-signature-mosaic{display:grid;grid-template-columns:1.15fr .85fr;grid-template-rows:220px 220px;gap:12px}
+.gh-signature-mosaic img{width:100%;height:100%;object-fit:cover;min-height:0}
+.gh-signature-mosaic img:first-child{grid-row:span 2}
+.gh-signature-caption{font-size:.65rem;letter-spacing:.15em;text-transform:uppercase;color:#8b795d;margin-top:12px}
+.gh-experience-section{padding:clamp(72px,8vw,112px) 0;background:#fffdfa}
+.gh-experience-section .gh-section-head{display:flex;align-items:end;justify-content:space-between;gap:28px;margin-bottom:34px}
+.gh-section-head h2{font:400 clamp(2.6rem,4.8vw,4.4rem)/1 var(--serif);letter-spacing:-.04em;margin:12px 0;color:var(--property-deep)}
+.gh-section-head p{max-width:470px;color:#69756d;line-height:1.85;font-size:.86rem}
+.gh-experience-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gh-experience-card{min-width:0;background:#f5f2eb;border:1px solid rgba(30,40,32,.08)}
+.gh-experience-card img{width:100%;height:270px;object-fit:cover}
+.gh-experience-card-copy{padding:20px 22px 24px}
+.gh-experience-card-copy span{font-size:.58rem;letter-spacing:.17em;text-transform:uppercase;color:var(--property-accent)}
+.gh-experience-card-copy h3{font:400 1.5rem/1.1 var(--serif);margin:9px 0;color:var(--property-deep)}
+.gh-experience-card-copy p{font-size:.78rem;line-height:1.8;color:#68746b;margin:0}
+.gh-confirmation-note{margin-top:24px;padding:16px 20px;border-left:2px solid var(--property-accent);background:rgba(255,255,255,.55);font-size:.76rem;line-height:1.8;color:#647168}
+.gh-detail-strip{padding:clamp(54px,6vw,82px) 0;background:var(--property-deep);color:#fff}
+.gh-detail-strip-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.16)}
+.gh-detail-item{padding:28px;background:var(--property-deep)}
+.gh-detail-item span{font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;color:var(--property-accent)}
+.gh-detail-item h3{font:400 1.45rem/1.1 var(--serif);margin:12px 0 8px}
+.gh-detail-item p{font-size:.78rem;line-height:1.8;color:#d0d8d1;margin:0}
+.gh-section-cta{display:inline-flex;margin-top:24px;padding:13px 18px;background:var(--property-accent);color:#18261e;font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700}
+
+/* Tours & Travels — its own journey-led editorial identity under Gulab. */
+.gh-travel-page .page-editorial-hero{min-height:690px;padding:160px 0 90px;background-position:center 52%}
+.gh-travel-page .page-editorial-hero:before{background:linear-gradient(90deg,rgba(5,26,23,.9),rgba(5,26,23,.55) 55%,rgba(5,26,23,.12)),linear-gradient(0deg,rgba(5,26,23,.6),transparent 58%)}
+.gh-travel-page .page-editorial-hero h1{font-size:clamp(3.8rem,7vw,6.8rem);max-width:800px;letter-spacing:-.05em}
+.gh-travel-page .page-editorial-hero .eyebrow{color:#e3c18a}
+.gh-travel-page .page-editorial-hero p{max-width:650px;font-size:1rem;line-height:1.9}
+.gh-travel-page .intro-block{padding:clamp(72px,8vw,110px) 0;background:#f5f1e8}
+.gh-travel-page .intro-block .section-title{max-width:900px}
+.gh-travel-destinations{padding:clamp(72px,8vw,108px) 0;background:#092c25;color:#fff}
+.gh-travel-destinations .eyebrow{color:#e1c18c}
+.gh-travel-destinations h2{font:400 clamp(2.8rem,5.4vw,5rem)/.98 var(--serif);letter-spacing:-.045em;max-width:780px;margin:16px 0}
+.gh-travel-destinations .gh-travel-intro{max-width:690px;color:#d5dfd8;line-height:1.9}
+.gh-destination-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:38px}
+.gh-destination-card{position:relative;min-height:260px;padding:30px;display:flex;flex-direction:column;justify-content:end;overflow:hidden;border:1px solid rgba(230,204,153,.35);background:linear-gradient(135deg,#183d32,#254e40)}
+.gh-destination-card:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 82% 18%,rgba(224,194,138,.24),transparent 36%),linear-gradient(145deg,transparent 30%,rgba(0,0,0,.2))}
+.gh-destination-card>*{position:relative}
+.gh-destination-card span{font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:#e4c38d}
+.gh-destination-card h3{font:400 clamp(2rem,3.4vw,3.2rem)/1 var(--serif);margin:12px 0 8px}
+.gh-destination-card p{max-width:420px;color:#e1e8e2;font-size:.82rem;line-height:1.8;margin:0}
+.gh-journey-styles{padding:clamp(72px,8vw,108px) 0;background:#f4efe5}
+.gh-journey-styles .gh-section-head h2{color:#1b3027}
+.gh-journey-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:32px}
+.gh-journey-card{min-height:190px;padding:22px 18px;background:#fffdf8;border:1px solid #e2d9c8;display:flex;flex-direction:column;justify-content:space-between;transition:transform .25s,border-color .25s,box-shadow .25s}
+.gh-journey-card:hover{transform:translateY(-5px);border-color:#c79b48;box-shadow:0 18px 36px rgba(25,37,28,.08)}
+.gh-journey-card b{font:400 1.2rem/1.15 var(--serif);color:#18372b}
+.gh-journey-card span{font-size:.58rem;letter-spacing:.16em;text-transform:uppercase;color:#9a7845}
+.gh-travel-note{margin-top:26px;padding:18px 22px;border-left:2px solid #c79b48;background:#fffaf0;color:#5f6c62;font-size:.78rem;line-height:1.85}
+.gh-travel-page .enquiry-invitation{background:#eee8dc}
+@media(max-width:900px){
+ .gh-signature-grid{grid-template-columns:1fr}
+ .gh-signature-mosaic{grid-template-rows:190px 190px}
+ .gh-experience-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .gh-journey-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .gh-detail-strip-grid{grid-template-columns:1fr}
+ .gh-travel-page .page-editorial-hero{min-height:620px}
+}
+@media(max-width:620px){
+ .gh-property-page .property-hero{min-height:760px;height:auto;padding-bottom:44px}
+ .gh-property-page .property-hero .hero-content{padding-top:140px;padding-bottom:20px}
+ .gh-property-page .property-hero h1{font-size:clamp(3.2rem,13vw,4.6rem)}
+ .gh-property-page .hero-booking-bar{margin-top:24px}
+ .gh-signature-mosaic{grid-template-rows:160px 160px;gap:8px}
+ .gh-experience-section .gh-section-head{display:block}
+ .gh-experience-grid{grid-template-columns:1fr}
+ .gh-experience-card img{height:240px}
+ .gh-travel-page .page-editorial-hero{min-height:680px;padding:140px 0 58px}
+ .gh-travel-page .page-editorial-hero h1{font-size:clamp(3.2rem,13vw,4.5rem)}
+ .gh-destination-grid{grid-template-columns:1fr}
+ .gh-destination-card{min-height:210px}
+ .gh-journey-grid{grid-template-columns:1fr 1fr}
+ .gh-journey-card{min-height:150px;padding:18px 14px}
+}
