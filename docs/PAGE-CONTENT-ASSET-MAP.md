@@ -78,3 +78,14 @@ The 172-file inventory is from the GitHub repository tree. No separate Drive ZIP
 ### Visual review note — Serenity Suites
 - A sample-by-sample visual review of the numbered Serenity image set identified photographs of guest rooms, the property exterior, outdoor seating/lounge, a table-tennis setup and an open-air green terrace.
 - The page now showcases these as photographed spaces. Current operation, guest access, inclusions and availability remain subject to direct property confirmation.
+
+## 2026-12-14 — Property-specific asset-led page expansion
+
+- Applied one shared editorial gallery system with property-specific colour tokens and independent content groups; the three properties do not share a cloned content template.
+- Cloudskape: all 75 unique property-photo assets are now represented across the property page, including facade, Garden View Room, Igloo Room, Mountain View Room, Mountain View Suite Room, Pet Friendly Room, Suite with Lawn, Chef's Story Restaurant, Game Area / Pickleball Court, Indoor Games and Indoor Spaces. The room overview now contains seven source-backed collection cards.
+- Serenity Suites: all 13 unique room/property photographs are represented. Numbered images remain photo-led; no unverified room-category names or amenity claims have been added.
+- DeSanthosh Residency: 36 room/reception photographs are represented across the six source-named room categories and reception. The 4.9 MB Suite Room High Resolution.jpg is intentionally held back pending image optimisation to avoid an unnecessarily heavy page load.
+- All new gallery images use lazy loading and async decoding. New image paths were checked against the repository asset manifest; no missing local asset references or duplicate HTML IDs were found in the three property pages.
+- Property-specific photo evidence is not treated as proof of current operating status, guest access, complimentary inclusion, capacity or policy. Only verified descriptions are published.
+- Remaining content dependency: owner-approved room specifications, exact occupancy/capacity, amenity lists, policies, rates and package details are not established by the image folders. Obtain a property-wise written specification sheet before publishing these claims.
+- Deployment caveat: the available Render service gulab-hospitality-preview is configured for samsahabdeenm/gulab-hospitality on main, whereas these commits are in Zenventora/gulab-hospitality. The Render preview therefore will not auto-deploy these commits until its Git source is aligned. No Render source setting was changed during this update.
