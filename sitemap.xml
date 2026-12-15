@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://gulabhospitality.in/</loc></url>
-  <url><loc>https://gulabhospitality.in/properties/</loc></url>
-  <url><loc>https://gulabhospitality.in/experiences/</loc></url>
-  <url><loc>https://gulabhospitality.in/gallery/</loc></url>
-  <url><loc>https://gulabhospitality.in/contact/</loc></url>
+  <url><loc>https://gulabhospitality.in/properties/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://gulabhospitality.in/experiences/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://gulabhospitality.in/gallery/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://gulabhospitality.in/contact/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://gulabhospitality.in/privacy-policy/</loc></url>
   <url><loc>https://gulabhospitality.in/terms-and-conditions/</loc></url>
 </urlset>
