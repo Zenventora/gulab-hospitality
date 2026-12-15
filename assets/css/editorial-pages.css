@@ -85,3 +85,14 @@
  .gh-gallery-grid img:nth-child(1){grid-column:span 2;grid-row:span 2}
  .gh-gallery-grid img:nth-child(4n){grid-column:span 2;grid-row:span 1}
 }
+
+/* Explicitly override legacy gallery span rules so the desktop mosaic remains consistent. */
+@media(min-width:621px){
+ .gh-gallery-grid.gh-gallery-grid-cloud img:nth-child(1),
+ .gh-gallery-grid.gh-gallery-grid-serenity img:nth-child(1),
+ .gh-gallery-grid.gh-gallery-grid-desanthosh img:nth-child(1){grid-column:span 6;grid-row:span 4}
+ .gh-gallery-grid.gh-gallery-grid-cloud img:nth-child(4){grid-column:span 3}
+ .gh-gallery-grid.gh-gallery-grid-serenity img:nth-child(5),
+ .gh-gallery-grid.gh-gallery-grid-desanthosh img:nth-child(5){grid-column:span 3}
+}
+.gh-gallery-grid:hover img{transform:scale(1.035)}
