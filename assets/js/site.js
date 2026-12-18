@@ -71,7 +71,8 @@ document.querySelectorAll('[data-enquiry-form]').forEach(form=>{
   const data=new FormData(form),cfg=window.GULAB_CONFIG||{};
   const fields=[['Name',data.get('name')],['Mobile',data.get('phone')],['Email',data.get('email')],['Enquiry type',data.get('enquiryType')||'General enquiry'],['Property',form.dataset.property||'Not specified'],['Check-in',data.get('checkin')],['Check-out',data.get('checkout')],['Adults',data.get('adults')],['Children',data.get('children')],['Rooms',data.get('rooms')],['Destination',data.get('destination')],['Travel date',data.get('travelDate')],['Duration',data.get('duration')],['Starting location',data.get('startLocation')],['Travellers',data.get('travellers')],['Interests',data.get('interests')],['Message',data.get('message')]];
   const message='NEW WEBSITE ENQUIRY\n\n'+fields.filter(x=>x[1]!==null&&x[1]!==undefined&&String(x[1]).trim()!=='').map(x=>x[0]+': '+x[1]).join('\n');
-  const phone=cfg.whatsapp?.[form.dataset.route||'main'],status=form.querySelector('.status-message');
+  const route=form.dataset.route||'main';
+  const phone=cfg.whatsapp?.[route] || (route==='cloudskape'?'919092552000':route==='serenity'?'919626452000':route==='desanthosh'?'919442075000':cfg.whatsapp?.main),status=form.querySelector('.status-message');
   if(!phone){if(status)status.textContent='The enquiry destination is not configured yet. Please use the phone or email contact shown on this page. No message has been sent.';return}
   const url='https://wa.me/'+String(phone).replace(/\D/g,'')+'?text='+encodeURIComponent(message);
   if(status)status.textContent='Opening WhatsApp with your enquiry details. Review the message and press Send. Your enquiry is not confirmed until the team responds.';
