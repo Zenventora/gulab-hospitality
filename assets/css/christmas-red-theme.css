@@ -63,3 +63,21 @@ body{background:var(--ivory);color:var(--ink)}
 .gh-guest-service-grid h3{font-size:1.3rem;color:#641126;margin:12px 0}
 .gh-guest-service-grid p{font-size:.85rem;line-height:1.8;color:#75666a;margin:0}
 @media(max-width:720px){.gh-restaurant-menu-grid{grid-template-columns:1fr}.gh-restaurant-qr-card{max-width:440px;margin-inline:auto;width:100%}.gh-guest-service-grid{grid-template-columns:1fr}}
+
+/* Remaining legacy green panels and overlays across the site */
+.site-header{background:linear-gradient(180deg,rgba(76,8,24,.94),rgba(76,8,24,.62))}
+.nav-dropdown-menu{background:#5b0e22}
+.gallery-lightbox,.gallery-lightbox button{background:#4b0b1b}
+.home-travel,.home-gallery,.portfolio-gallery-section{background:#641126}
+.home-property-tile:after,.home-experience-card:after{background:linear-gradient(0deg,rgba(58,6,19,.92),transparent)}
+.page-editorial-hero:before{background:linear-gradient(90deg,rgba(58,6,19,.92),rgba(91,14,34,.48) 60%,rgba(91,14,34,.18))}
+.property-hero .hero-shade{background:linear-gradient(90deg,rgba(58,6,19,.92),rgba(91,14,34,.46) 65%,rgba(91,14,34,.18))}
+.gh-home-page .hero{background:#641126}
+.gh-home-page .cta-band{background:linear-gradient(115deg,#641126,#9b1d38)}
+.gh-travel-destinations{background:#5b0e22;color:#fff}
+.gh-destination-card{background:linear-gradient(135deg,#7a1730,#a32943)}
+.gh-gallery-hero,.gh-experiences-hero,.gh-gallery-end,.gh-experiences-cta{background:#5b0e22}
+.gh-moment-card{background:#7a1730}
+.contact-hero{background:radial-gradient(ellipse at 78% 15%,rgba(197,160,82,.18),transparent 35%),linear-gradient(125deg,#4b0b1b 0%,#74152c 56%,#9b1d38 100%)}
+.gh-enquiry-dialog .field button{background:#8d1b34}
+.gh-enquiry-dialog .field button:hover{background:#a32943}
