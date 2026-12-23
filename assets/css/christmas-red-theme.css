@@ -1,0 +1,47 @@
+/* Gulab Hospitality festive red theme — overrides only, preserves existing layout and interactions. */
+:root{
+  --forest:#641126;
+  --forest-2:#8d1b34;
+  --sage:#d6a0a8;
+  --gold:#c79b48;
+  --gold-light:#f0d49a;
+  --ivory:#fbf3ef;
+  --paper:#fffdfa;
+  --ink:#2b171b;
+  --muted:#75666a;
+  --line:#e4d4d2;
+  --wine:#8b1830;
+}
+body{background:var(--ivory);color:var(--ink)}
+.site-header.scrolled{background:rgba(73,8,24,.96);border-color:#ffffff22}
+.mobile-nav{background:rgba(73,8,24,.99)}
+.hero,.property-hero{background:#641126}
+.hero-shade{background:linear-gradient(90deg,rgba(52,5,17,.91) 0%,rgba(74,8,24,.69) 43%,rgba(74,8,24,.18) 100%),linear-gradient(0deg,rgba(52,5,17,.48),transparent 45%)}
+.section-dark{background:#641126;color:#fff}
+.cta-band{background:linear-gradient(115deg,#6b1026,#971f39);color:#fff}
+.site-footer{background:#3e0918;color:#f8eeeb}
+.section-soft{background:#f4e5e3}
+.intro-block{background:#fbf3ef}
+.property-story{background:#fbf3ef}
+.room-showcase{background:#f1e4e1}
+.room-showcase.dark{background:#571020;color:#fff}
+.property-faq{background:#fffaf8}
+.split-feature{background:#f0e4df}
+.enquiry-panel,.property-card,.room-card{background:#fffdfa}
+.button,.nav-action{background:#9b1d38;border-color:#c79b48;color:#fff}
+.button:hover,.nav-action:hover{background:#b72b48;color:#fff}
+.button-outline{background:transparent;color:#fff;border-color:#f0d49a}
+.button-outline:hover{background:#fff;color:#641126}
+.text-link{color:#8a1d34;border-color:#c79b48}
+.main-nav a:hover,.main-nav a:focus-visible{color:#f0d49a}
+.site-header .brand-sub{color:#f0d49a}
+.footer-col h3{color:#e8c47e}
+.footer-col a:hover{color:#f0d49a}
+.status-message{background:#f8ece9;border-left-color:#9b1d38}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:#9b1d38;box-shadow:0 0 0 3px #9b1d3820}
+.gh-property-page .site-header.scrolled{background:rgba(73,8,24,.96)}
+.gh-experience-section,.gh-asset-story,.gh-signature-section{background-color:#fbf3ef}
+.gh-experience-card,.gh-asset-card,.gh-signature-card{background:#fffdfa}
+.gh-confirmation-note,.property-trust-note{background:#f6e9e6;border-left-color:#9b1d38;color:#5f454a}
+.page-editorial-hero{background-color:#641126}
+@media(max-width:900px){.mobile-nav{background:rgba(73,8,24,.99)}}
